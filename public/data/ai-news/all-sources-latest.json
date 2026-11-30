@@ -1,9 +1,153 @@
 {
-  "fetch_time": "2026-11-30T14:54:46.097Z",
+  "fetch_time": "2026-11-30T20:39:39.372Z",
   "total_count": 30,
   "sources_count": 6,
   "errors": null,
   "articles": [
+    {
+      "title": "腾讯推出Chatterfly：为何单独做一款语音助手？",
+      "date": "Mon, 30 Nov 2026 16:25:16 GMT",
+      "summary": "11月30日，腾讯发布AI语音助手Chatterfly，上线Windows、macOS、iOS和Android等平台。在电脑上，用户可以按下快捷键口述一条消息，Chatterfly会把整理后的文字填入当前输入框。用户也可以选中一段已有的文字，直接开口要求它删掉重复内容，或把这段话翻译成英文。 “我们内部没有把它锚定为输入法。”腾讯Chatterfly产品负责人肖进在媒体沟通会上说。除了听写，用户还可以选中一段已有的文字，口述修改要求，让助手调整结构、删掉重复内容或翻成英文。这些操作也适用于腾讯生态之外的应用。 此前，腾讯旗下产品如元宝、Workbuddy均具备语音功能，为什么这次还要单独做一款助手？Chatterfly产品负责人肖进表示，元宝和WorkBuddy的语音功能主要服务于各自应用里的问答和办公任务，Chatterfly则可以跟着用户切换应用。比如，用户在微信里回复同事，或是在编程工具里给AI交代需求，都可以用同一个快捷键开始口述，也可以继续使用原来的输入法。 把听写和改稿放在同一款产品里，团队先要解决一个“识别意图”的问题。肖进举例，在微信聊天框里说“你帮我把资料翻译一下”，",
+      "url": "https://36kr.com/p/4092456360837892?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+      "date": "Mon, 30 Nov 2026 15:25:13 GMT",
+      "summary": "越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户需要将 Signal 更新至 v8.35.1 或更高版本。在 iPhone 上，如果运行 iOS 27 和 Signal 8.37 或更高版本，那么 Block Siri AI 功能默认启用了。该功能会阻止在应用内进行截屏或录屏，在 App Switcher 中隐藏该应用。",
+      "url": "https://www.solidot.org/story?sid=86033",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "Where Does Your A ttention Go When AI Does Your Work? Plus: Inside our $17.5 million fundraise, Kevin Roose’s new AI coworkers, and the 10 levels of AI adoption",
+      "url": "https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "We Raised $17.5 Million to Make Y ou and Your Team AI-native Led by IA Ventures with participation by Nicholas Thompson, Betaworks, and others",
+      "url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "On Every",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Google's Neon Is G reat… On a Short Leash Plus: How to make a commercial by directing Claude and why Duet didn't stick",
+      "url": "https://every.to/context-window/google-s-neon-is-great-on-a-short-leash",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Your AI Agents Can M ultitask. Can You? Managing several agents means constant context switching. Here’s how nine people at Every handle it.",
+      "url": "https://every.to/p/your-ai-agents-can-multitask-can-you",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Stop Telling AI How You W rite. Show It. Plus: Our Vibe Checks of GPT-6.2 and Gemini 4 Neon, Satya Nadella’s case for having a model of your own, and what we let agents buy",
+      "url": "https://every.to/context-window/stop-telling-ai-how-you-write-show-it",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "What We L et Our Agents Buy Plus: why AI rollouts fail on people, not models, and how our staff writer built her own word processor",
+      "url": "https://every.to/context-window/what-we-let-our-agents-buy",
+      "date": "2026-11-30T14:54:50.164Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Gemini models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Quantum computing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Developer tools",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
+      "date": "2026-11-30T14:54:48.472Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "罕见基因突变对身高影响最多高达 17 厘米",
+      "date": "Mon, 30 Nov 2026 14:40:02 GMT",
+      "summary": "美国再生元制药公司旗下基因组研究机构在对 140 万人的遗传学数据展开深度分析后发现，某些罕见的基因突变会对人类身高产生巨大影响。成年人身高的差异约有 80%-90% 由遗传决定。此前针对常见基因突变的研究已绘制出数千个可能影响身高的 DNA 变异图谱。然而罕见基因突变如何影响身高，此前尚未得到充分研究。为系统探究罕见突变对身高的作用，研究团队收集了 140 万成年人的测序数据与身高信息，重点分析了 DNA 的蛋白质编码区，并通过一系列测试，找出身高与常见及罕见基因突变之间的非随机关联。通过分析，团队在 207 个基因中发现了罕见突变，平均而言，这些突变与约 2 厘米的身高变化相关。他们还识别出 17 个对身高有极其显著影响的基因，这些基因的变异均会导致蛋白质丧失功能。在这项研究中，有 700 多人至少携带一种此类“功能丧失型”变异。携带这类变异的人，平均比不携带者高或矮约 9 厘米。其中影响最强烈的包括：ACAN 基因变异使身高降低 17 厘米，FBN1 基因变异使身高增加 11 。这些效应的量级，是大多数已知身高相关基因的 50 倍以上。",
+      "url": "https://www.solidot.org/story?sid=86032",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "加纳金融系统在遭网络攻击后限制取款",
+      "date": "Mon, 30 Nov 2026 14:33:21 GMT",
+      "summary": "在金融系统上周末遭到网络攻击之后，加纳央行宣布暂时限制客户从银行账户和移动钱包取款。发动网络攻击的被认为是智能体集群。央行以及网络安全部门表示正在评估局势，致力于恢复各项服务。银行已被要求延长营业时间，以缓解金融机构所面临的压力。受网络攻击影响，数字支付服务中断数日，很多客户无法访问其账户。央行表示，客户资金未遭到篡改，各银行正在密切监控所有交易。",
+      "url": "https://www.solidot.org/story?sid=86031",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
     {
       "title": "西子洁能：拟1亿元至2亿元回购公司股份",
       "date": "Mon, 30 Nov 2026 12:56:06 GMT",
@@ -50,15 +194,6 @@
       "source_name": "36kr"
     },
     {
-      "title": "润和软件：在智能物联业务中，不具备芯片的自主设计研发、生产、制造能力",
-      "date": "Mon, 30 Nov 2026 12:42:38 GMT",
-      "summary": "36氪获悉，润和软件发布异动公告，公司在智能物联业务中，不具备芯片的自主设计研发、生产、制造能力。目前公司相关业务主要为配合客户提供软件技术开发服务，以及参与硬件载体的适配与联调工作。该业务占公司主营业务收入比重较小，尚未对公司经营产生重大影响。敬请广大投资者注意投资风险，理性决策，审慎投资。",
-      "url": "https://36kr.com/newsflashes/4092240825828098?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
       "title": "新百伦日本逾 370 万客户信息泄露",
       "date": "Mon, 30 Nov 2026 11:14:09 GMT",
       "summary": "新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客户：公司绝不会通过电话、电子邮件、短信等通讯方式索要银行账户信息、信用卡信息、PIN 码、验证码、密码或此类敏感信息。它建议客户警惕冒充新百伦的钓鱼邮件。KARTE 的安全事故影响了日本的 570 家企业。",
@@ -86,139 +221,31 @@
       "source_name": "solidot"
     },
     {
-      "title": "RuneScape 用户密码泄露",
-      "date": "Mon, 30 Nov 2026 08:07:47 GMT",
-      "summary": "网游《RuneScape》开发商 Jagex 披露其系统遭到未经授权的访问，玩家的电邮、哈希密码和身份验证令牌泄露。Jagex 未披露有多少玩家受到影响。《RuneScape》系列游戏有逾 3 亿玩家账号。Jagex 称玩家游戏数据和支付信息等敏感信息未泄露。在发现遭到入侵之后，Jagex 短暂关闭了游戏服务器，重置了所有账户的登录身份验证令牌。它建议玩家修改密码（复用密码的账号一并修改），重新设置多因素身份验证，警惕发送至其注册邮箱的可疑邮件。",
-      "url": "https://www.solidot.org/story?sid=86027",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "Startup",
+      "source": "OpenAI News",
+      "source_name": "openai"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "Company",
+      "source": "OpenAI News",
+      "source_name": "openai"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "Where Does Your A ttention Go When AI Does Your Work? Plus: Inside our $17.5 million fundraise, Kevin Roose’s new AI coworkers, and the 10 levels of AI adoption",
-      "url": "https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work?utm_cta_source=newsletter_main_where_does_your_attention_go_when_ai_does_your_work_plus_inside_our_17_5_million_fundraise_kevin_roo_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "We Raised $17.5 Million to Make Y ou and Your Team AI-native Led by IA Ventures with participation by Nicholas Thompson, Betaworks, and others",
-      "url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native?utm_cta_source=newsletter_main_we_raised_17_5_million_to_make_you_and_your_team_ai_nativeled_by_ia_ventures_with_participation_by_n_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "On Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Google's Neon Is G reat… On a Short Leash Plus: How to make a commercial by directing Claude and why Duet didn't stick",
-      "url": "https://every.to/context-window/google-s-neon-is-great-on-a-short-leash?utm_cta_source=newsletter_main_google_s_neon_is_great_on_a_short_leashplus_how_to_make_a_commercial_by_directing_claude_and_why_due_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Your AI Agents Can M ultitask. Can You? Managing several agents means constant context switching. Here’s how nine people at Every handle it.",
-      "url": "https://every.to/p/your-ai-agents-can-multitask-can-you?utm_cta_source=newsletter_main_your_ai_agents_can_multitask_can_you_managing_several_agents_means_constant_context_switching_here_s_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Stop Telling AI How You W rite. Show It. Plus: Our Vibe Checks of GPT-6.2 and Gemini 4 Neon, Satya Nadella’s case for having a model of your own, and what we let agents buy",
-      "url": "https://every.to/context-window/stop-telling-ai-how-you-write-show-it?utm_cta_source=newsletter_main_stop_telling_ai_how_you_write_show_it_plus_our_vibe_checks_of_gpt_6_2_and_gemini_4_neon_satya_nadell_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "What We L et Our Agents Buy Plus: why AI rollouts fail on people, not models, and how our staff writer built her own word processor",
-      "url": "https://every.to/context-window/what-we-let-our-agents-buy?utm_cta_source=newsletter_main_what_we_let_our_agents_buyplus_why_ai_rollouts_fail_on_people_not_models_and_how_our_staff_writer_bu_1",
-      "date": "2026-11-30T07:29:11.095Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-11-30T07:29:00.717Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
-      "date": "Mon, 30 Nov 2026 07:22:51 GMT",
-      "summary": "天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。",
-      "url": "https://www.solidot.org/story?sid=86026",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
-      "date": "Mon, 30 Nov 2026 06:51:00 GMT",
-      "summary": "B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《The Ascent》中的一个问题，但也干扰了 GCC 控制 RGB 灯效的 GPU MCU 通信管线。网友团队利用 AI 工具对 GCC 应用进行了逆向工程，开发出一种迂回方案，成功解决了主显卡驱动与 RGB 灯效控制之间的冲突。当该团队将问题及其解决方案反馈给技嘉中国时，对方回复称由于 GCC 收到的投诉实在太多，技嘉已开除了整个 GCC 开发团队。",
-      "url": "https://www.solidot.org/story?sid=86025",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
+      "source": "OpenAI News",
+      "source_name": "openai"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -244,33 +271,6 @@
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
       "category": "",
-      "source": "OpenAI News",
-      "source_name": "openai"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "category": "",
-      "source": "OpenAI News",
-      "source_name": "openai"
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "category": "",
-      "source": "OpenAI News",
-      "source_name": "openai"
-    },
-    {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "date": "Mon, 23 Nov 2026 21:20:00 GMT",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "category": "Security",
       "source": "OpenAI News",
       "source_name": "openai"
     }
