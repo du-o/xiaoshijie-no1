@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-01T15:22:35.186Z",
+  "fetch_time": "2026-12-01T22:14:22.837Z",
   "articles": [
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "date": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "Company"
+    },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
       "date": "Mon, 30 Nov 2026 08:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "category": "Science"
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "category": ""
     }
   ],
   "status": "success",
