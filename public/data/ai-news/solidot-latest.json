@@ -1,8 +1,36 @@
 {
   "source": "Solidot",
   "source_url": "https://www.solidot.org/index.rss",
-  "fetch_time": "2026-12-02T05:13:06.254Z",
+  "fetch_time": "2026-12-02T09:32:13.313Z",
   "articles": [
+    {
+      "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+      "date": "Wed, 02 Dec 2026 08:45:00 GMT",
+      "summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.90%，俄语用户占 10.22%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 GeForce RTX 5070 显卡和 8GB 显存。玩家使用英特尔 CPU 的比例占 52.05%。AMD 占 47.95%。",
+      "url": "https://www.solidot.org/story?sid=86051",
+      "category": ""
+    },
+    {
+      "title": "亚马逊发布其首个开放权重模型 Ergo",
+      "date": "Wed, 02 Dec 2026 07:13:10 GMT",
+      "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anthropic 的 Claude 或 OpenAI 的 GPT 形成互补，部分用例可选择 Claude，如果需要缩短单次任务耗时并降低单次任务成本可用 Ergo。",
+      "url": "https://www.solidot.org/story?sid=86048",
+      "category": ""
+    },
+    {
+      "title": "沃伦·巴菲特去世，享年 96 岁",
+      "date": "Wed, 02 Dec 2026 06:38:47 GMT",
+      "summary": "伯克希尔·哈撒韦宣布其最大股东和前 CEO 沃伦·巴菲特（Warren Buffett）于 12 月 1 日去世，享年 96 岁。有奥马哈先知（Oracle of Omaha）之称的巴菲特凭借严谨的长期价值投资理念，积累了逾 1600 亿美元的个人财富。他留下的一句广为人知的投资信念是：“我们最喜欢的持有期限是永远。”尽管拥有巨额财富，巴菲特始终保持着简朴生活方式。2010 年他与比尔盖茨共同发起了捐赠誓言（The Giving Pledge），鼓励亿万富翁们捐出自己的财富用于慈善事业。2006 年巴菲特宣布计划捐赠 370 亿美元，主要通过比尔和梅琳达盖茨基金会。到 2021 年辞去盖茨基金会理事职务时他向 5 个基金会捐赠了 410 亿美元的伯克希尔股票。他于 2025 年底从伯克希尔哈撒韦公司 CEO 的职位上退休。",
+      "url": "https://www.solidot.org/story?sid=86047",
+      "category": ""
+    },
+    {
+      "title": "Michael Caine 爵士去世，享年 93 岁",
+      "date": "Wed, 02 Dec 2026 05:48:30 GMT",
+      "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运工，他从 10 岁起就接触表演。",
+      "url": "https://www.solidot.org/story?sid=86046",
+      "category": ""
+    },
     {
       "title": "室内环境富含微塑料和纳米塑料",
       "date": "Tue, 01 Dec 2026 14:45:44 GMT",
@@ -15,34 +43,6 @@
       "date": "Tue, 01 Dec 2026 14:17:12 GMT",
       "summary": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。",
       "url": "https://www.solidot.org/story?sid=86044",
-      "category": ""
-    },
-    {
-      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-      "date": "Tue, 01 Dec 2026 13:10:07 GMT",
-      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
-      "url": "https://www.solidot.org/story?sid=86043",
-      "category": ""
-    },
-    {
-      "title": "中餐进入非遗名单",
-      "date": "Tue, 01 Dec 2026 12:51:43 GMT",
-      "summary": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。",
-      "url": "https://www.solidot.org/story?sid=86042",
-      "category": ""
-    },
-    {
-      "title": "牛津的 2026 年年度单词是 slopaganda",
-      "date": "Tue, 01 Dec 2026 12:49:07 GMT",
-      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了对 AI 在塑造影响力上日益增加的担忧。该单词的使用频率过去一年增长了 1300%。",
-      "url": "https://www.solidot.org/story?sid=86041",
-      "category": ""
-    },
-    {
-      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
-      "date": "Tue, 01 Dec 2026 09:58:26 GMT",
-      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
-      "url": "https://www.solidot.org/story?sid=86040",
       "category": ""
     }
   ],

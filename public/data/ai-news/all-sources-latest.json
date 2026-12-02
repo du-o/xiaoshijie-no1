@@ -1,170 +1,109 @@
 {
-  "fetch_time": "2026-12-02T05:13:06.255Z",
-  "total_count": 30,
+  "fetch_time": "2026-12-02T09:32:13.313Z",
+  "total_count": 24,
   "sources_count": 6,
-  "errors": null,
+  "errors": [
+    "google-blog: Fetch error: HTTP 401"
+  ],
   "articles": [
     {
-      "title": "突破1000万，上海年入境游客量创历史纪录",
-      "date": "Wed, 02 Dec 2026 05:12:05 GMT",
-      "summary": "12月2日，上海迎来2026年抵沪的第1000万名入境游客，首次实现年入境游客量超1000万人次。（新华社）",
-      "url": "https://36kr.com/newsflashes/4094622208377601?f=rss",
+      "title": "德力股份：涉嫌未按规定暂停证券交易，股东锦江集团被证监会立案调查",
+      "date": "Wed, 02 Dec 2026 09:26:38 GMT",
+      "summary": "36氪获悉，德力股份公告，公司股东杭州锦江集团有限公司（简称“锦江集团”）收到中国证监会出具的《立案告知书》，因涉嫌未按规定暂停证券交易，锦江集团被中国证监会立案调查。",
+      "url": "https://36kr.com/newsflashes/4094879307629064?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "电子布12月涨价落地，薄布涨幅远超厚布，产业链上市公司回应",
-      "date": "Wed, 02 Dec 2026 05:06:14 GMT",
-      "summary": "有市场消息称，电子布12月涨价落地。厚布和薄布价差持续扩大。依据市场消息，7628厚布12月每米涨1元至1.5元，以11月约14.6元/米的基准价测算，涨幅基本延续前期水平；2116薄布及1080、1078等更薄规格上调幅度加大，12月每米涨价2.5元至3元，此前单次调幅多为2.5元/米。多家头部上市公司回应称消息属实。12月电子布价格延续上涨，供应端仍供不应求。12月厚布涨幅不及薄布，涨幅为1.5元/米以下，此前连续三个月每月涨幅都为1.5元/米。‌‌‌薄布涨幅则达到3元/米，此前月涨幅为2.5元/米。业内普遍认为，供需错配��本轮电子布涨价的主导因素，目前行业呈现“常规布缺口+特种布严重缺货”的双紧格局，叠加新增产能短期内难以放量，预计电子布价格短期内将继续上行。（中证报）",
-      "url": "https://36kr.com/newsflashes/4094623325422336?f=rss",
+      "title": "长光华芯：取得不超5400万元股票回购专项贷款承诺函",
+      "date": "Wed, 02 Dec 2026 09:19:54 GMT",
+      "summary": "36氪获悉，长光华芯公告，公司取得中信银行苏州分行出具的《贷款承诺函》，承诺为公司提供不超5400万元贷款额度，专项用于回购公司股票，贷款期限不超过3年。",
+      "url": "https://36kr.com/newsflashes/4094872688853763?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "淡水河谷公布2027年铁矿石、铜、镍产量指导目标",
-      "date": "Wed, 02 Dec 2026 05:05:59 GMT",
-      "summary": "12月1日，淡水河谷于年度投资者活动上公布未来数年的多项指导目标。淡水河谷预计，2027年铁矿石产量为3.25亿吨至3.4亿吨，铜产量为38.5万吨至40.5万吨，镍产量为18.5万吨至20.5万吨。公司重申2030年铁矿石业务成本目标，其中，C1现金成本（从矿山到港口）目标为20美元/吨，总成本（考虑到价值链）目标为50美元/吨。为了实现这些目标，公司将在内部实施生产力提升计划，该计划预计将在2027年为公司带来超过10亿美元的收益。（界面）",
-      "url": "https://36kr.com/newsflashes/4094582873653769?f=rss",
+      "title": "汇丰印度为信用卡客户推出苹果支付服务",
+      "date": "Wed, 02 Dec 2026 09:18:29 GMT",
+      "summary": "汇丰印度在公告中称，已向持维萨、万事达信用卡的客户上线苹果支付功能。该行表示，汇丰客户现在可使用iPhone或苹果手表，在支持非接支付的线下终端感应付款，也可用于线上以及应用内支付。维萨与万事达信用卡持卡人可在印度境内以及全球所有支持苹果支付的场景使用该服务。（新浪财经）",
+      "url": "https://36kr.com/newsflashes/4094871292297732?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "即梦Seed3D 3.0全球首发",
-      "date": "Wed, 02 Dec 2026 04:57:57 GMT",
-      "summary": "36氪获悉，12月2日，即梦AI宣布，即梦Seed3D 3.0全球首发。据介绍，上传同一主体的多张不同视角图片（最多6张），可直接生成带颜色和纹理的3D模型。3D资产可直接进入即梦画布，接入3D导演台，调整人物走位与镜头运动。",
-      "url": "https://36kr.com/newsflashes/4094615182869253?f=rss",
+      "title": "尼尔森IQ中国区首席客户官 骆琦：逆风中的确定性：消费电子增长机会的重构与再分配 | 36氪 2026WISE商业之王大会",
+      "date": "Wed, 02 Dec 2026 09:17:07 GMT",
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。 接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。 骆琦：各位来宾大家好，很高兴今天代表NIQ和大家分享我们最近对于消费电子市场的洞察。 NIQ是一个全球性的市场研究机构，对全球90多个国家的市场进行监测和理解。 今年消费市场有着诸多变化： 先来看看整体的情况。今年全球消费承压，通过对全球消费者的调查，我们发现，消费者普遍觉得大环境变得更差了。日常食品价格、生活成本、油价格上涨，影响了消费积极性。NIQ对全球科技耐用消费品市场监测结果显",
+      "url": "https://36kr.com/p/4094869730214665?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "韩国央行预计AI热潮将推动潜在经济增速升至2.4%",
-      "date": "Wed, 02 Dec 2026 04:57:14 GMT",
-      "summary": "韩国央行在一份报告中表示，受全球人工智能（AI）热潮推动出口和投资增长的提振，韩国2026至2028年潜在年均经济增速预计将从2021至2025年的2.3%小幅升至2.4%，初步扭转长期下滑趋势。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4094577221763841?f=rss",
+      "title": "学大教育：董事长提议公司5000万元—1亿元回购股份",
+      "date": "Wed, 02 Dec 2026 09:11:45 GMT",
+      "summary": "36氪获悉，学大教育公告，公司实际控制人、董事长、总经理金鑫提议公司5000万元—1亿元回购股份，用于维护公司价值及股东权益所必需。",
+      "url": "https://36kr.com/newsflashes/4094864674390790?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "中微半导在天津成立津芯科技公司，注册资本1000万",
-      "date": "Wed, 02 Dec 2026 04:49:39 GMT",
-      "summary": "36氪获悉，天眼查App显示，近日，中微津芯（天津）科技有限公司成立，法定代表人为李振华，注册资本1000万人民币，经营范围包括集成电路设计、软件开发、电子产品销售等，由中微半导全资持股。",
-      "url": "https://36kr.com/newsflashes/4094547146392327?f=rss",
+      "title": "泰国工商银业联合委员会预计泰国今年经济增长2.6%",
+      "date": "Wed, 02 Dec 2026 09:01:58 GMT",
+      "summary": "泰国商业、工业和银行业联合常设委员会（JSCCIB）周三表示，预计泰国2026年经济增长2.6%，此前预测区间为2.4%至2.8%。该委员会预计，泰国2027年经济增长2.2%至2.7%。出口方面，作为泰国经济增长的重要驱动力，预计2026年出口增长20%，此前预测区间为18%至22%。泰国商会主席波杰·阿拉姆瓦塔纳农表示，受人工智能（AI）和电子产业投资带动，预计泰国明年出口将增长10%至15%。他表示，即使美国对泰国商品征收最高18%的关税，也不会使泰国商品处于竞争劣势。（财联社）",
+      "url": "https://36kr.com/newsflashes/4094855054197512?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "Google's Neon Is G reat… On a Short Leash Plus: How to make a commercial by directing Claude and why Duet didn't stick",
-      "url": "https://every.to/context-window/google-s-neon-is-great-on-a-short-leash?utm_cta_source=newsletter_main_google_s_neon_is_great_on_a_short_leashplus_how_to_make_a_commercial_by_directing_claude_and_why_due_1",
-      "date": "2026-12-01T22:14:33.906Z",
-      "summary": "",
-      "category": "Context Window",
+      "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+      "date": "Wed, 02 Dec 2026 08:45:00 GMT",
+      "summary": "Valve 公布的 2026 年 11 月 Steam 硬件和软件调查显示，玩家运行的操作系统中 Linux 比例达到了 4.18%，比前一个月增长 0.23%。Windows 操作系统的份额略微降至 93.57%，OSX 占 2.25%。英语仍然是最流行的语言，英语用户占 39.50%，其次是简体中文用户占 21.90%，俄语用户占 10.22%。Steam 玩家所用 PC 最流行配置是 16GB 内存，8 核 CPU，以及英伟达 GeForce RTX 5070 显卡和 8GB 显存。玩家使用英特尔 CPU 的比例占 52.05%。AMD 占 47.95%。",
+      "url": "https://www.solidot.org/story?sid=86051",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "亚马逊发布其首个开放权重模型 Ergo",
+      "date": "Wed, 02 Dec 2026 07:13:10 GMT",
+      "summary": "亚马逊发布其首个开放权重模型 Ergo，拥有 1.1 万亿个参数，专为长时程智能体任务设计。它使用的许可证禁止为绕过拒绝响应机制而修改模型权重。Ergo 针对亚马逊自研芯片及其 AI 系统进行了深度优化。当运行在亚马逊的 Trainium3 芯片以及使用 AWS AI 服务 Amazon Bedrock 时，每秒能输出逾 400 个 token。Ergo 模型还提供了一个加速模式（turbo mode），输出的 token 数能达到原来的五倍，从每秒 400 个提高到 2000 个是甚至 2200 个 token。AWS 芯片业务副总裁 Ron Diamant 表示 Ergo 可以与 Anthropic 的 Claude 或 OpenAI 的 GPT 形成互补，部分用例可选择 Claude，如果需要缩短单次任务耗时并降低单次任务成本可用 Ergo。",
+      "url": "https://www.solidot.org/story?sid=86048",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "沃伦·巴菲特去世，享年 96 岁",
+      "date": "Wed, 02 Dec 2026 06:38:47 GMT",
+      "summary": "伯克希尔·哈撒韦宣布其最大股东和前 CEO 沃伦·巴菲特（Warren Buffett）于 12 月 1 日去世，享年 96 岁。有奥马哈先知（Oracle of Omaha）之称的巴菲特凭借严谨的长期价值投资理念，积累了逾 1600 亿美元的个人财富。他留下的一句广为人知的投资信念是：“我们最喜欢的持有期限是永远。”尽管拥有巨额财富，巴菲特始终保持着简朴生活方式。2010 年他与比尔盖茨共同发起了捐赠誓言（The Giving Pledge），鼓励亿万富翁们捐出自己的财富用于慈善事业。2006 年巴菲特宣布计划捐赠 370 亿美元，主要通过比尔和梅琳达盖茨基金会。到 2021 年辞去盖茨基金会理事职务时他向 5 个基金会捐赠了 410 亿美元的伯克希尔股票。他于 2025 年底从伯克希尔哈撒韦公司 CEO 的职位上退休。",
+      "url": "https://www.solidot.org/story?sid=86047",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "Michael Caine 爵士去世，享年 93 岁",
+      "date": "Wed, 02 Dec 2026 05:48:30 GMT",
+      "summary": "Michael Caine 爵士周二在伦敦去世，享年 93 岁。他的演艺生涯长达 60 年，出演过 160 部电影，早期的知名电影包括了《猛鹰突击兵团（The Eagle Has Landed）》、《汉娜姐妹（Hannah and Her Sisters ）》和《苹果酒屋法则（The Cider House Rules）》，后期以配角出演了克里斯托弗·诺兰执导的多部电影，其中包括《蝙蝠侠》系列、《盗梦空间》 和《星际穿越》等。他因为《汉娜姐妹》和《苹果酒屋法则》的表演两度荣获奥斯卡配角奖。Caine 于 1933 年 3 月 14 日出生在伦敦 Rotherhithe，母亲是女佣父亲是鱼场搬运工，他从 10 岁起就接触表演。",
+      "url": "https://www.solidot.org/story?sid=86046",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "The State of AI: A Look at What's Next",
+      "url": "https://every.to/p/the-state-of-ai",
+      "date": "2026-12-02T05:13:02.041Z",
+      "summary": "An in-depth analysis of the current AI landscape and future trends.",
+      "category": "AI Analysis",
       "source": "Every.to",
       "source_name": "every"
-    },
-    {
-      "title": "Your AI Agents Can M ultitask. Can You? Managing several agents means constant context switching. Here’s how nine people at Every handle it.",
-      "url": "https://every.to/p/your-ai-agents-can-multitask-can-you?utm_cta_source=newsletter_main_your_ai_agents_can_multitask_can_you_managing_several_agents_means_constant_context_switching_here_s_1",
-      "date": "2026-12-01T22:14:33.906Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Stop Telling AI How You W rite. Show It. Plus: Our Vibe Checks of GPT-6.2 and Gemini 4 Neon, Satya Nadella’s case for having a model of your own, and what we let agents buy",
-      "url": "https://every.to/context-window/stop-telling-ai-how-you-write-show-it?utm_cta_source=newsletter_main_stop_telling_ai_how_you_write_show_it_plus_our_vibe_checks_of_gpt_6_2_and_gemini_4_neon_satya_nadell_1",
-      "date": "2026-12-01T22:14:33.906Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Five Setups for G etting AI to Write Like You Writers and builders at Anthropic, OpenAI, and Every share the systems that make AI drafts sound like their own",
-      "url": "https://every.to/p/five-setups-for-getting-ai-to-write-like-you?utm_cta_source=newsletter_main_five_setups_for_getting_ai_to_write_like_youwriters_and_builders_at_anthropic_openai_and_every_share_1",
-      "date": "2026-12-01T22:14:33.905Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Where Does Your A ttention Go When AI Does Your Work? Plus: Inside our $17.5 million fundraise, Kevin Roose’s new AI coworkers, and the 10 levels of AI adoption",
-      "url": "https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work?utm_cta_source=newsletter_main_where_does_your_attention_go_when_ai_does_your_work_plus_inside_our_17_5_million_fundraise_kevin_roo_1",
-      "date": "2026-12-01T22:14:33.905Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "We Raised $17.5 Million to Make Y ou and Your Team AI-native Led by IA Ventures with participation by Nicholas Thompson, Betaworks, and others",
-      "url": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native?utm_cta_source=newsletter_main_we_raised_17_5_million_to_make_you_and_your_team_ai_nativeled_by_ia_ventures_with_participation_by_n_1",
-      "date": "2026-12-01T22:14:33.905Z",
-      "summary": "",
-      "category": "On Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-01T22:14:27.854Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -194,40 +133,13 @@
       "source_name": "solidot"
     },
     {
-      "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-      "date": "Tue, 01 Dec 2026 13:10:07 GMT",
-      "summary": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时否认与 Antigravity 相关。为了减少错误封杀，Google 宣布从 12 月 1 日起将扩大通过短信验证解除账户锁定的适用范围。但它没有披露更多细节。",
-      "url": "https://www.solidot.org/story?sid=86043",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "中餐进入非遗名单",
-      "date": "Tue, 01 Dec 2026 12:51:43 GMT",
-      "summary": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选择应时应季，烹饪技法丰富，荤素、主副食搭配合理，追求色、香、味、形、器、意、养的协调统一，体现着中国人天人相应的生态观、食治养生的营养观和五味调和的美食观。",
-      "url": "https://www.solidot.org/story?sid=86042",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "牛津的 2026 年年度单词是 slopaganda",
-      "date": "Tue, 01 Dec 2026 12:49:07 GMT",
-      "summary": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 AI 的兴起，这一单词被赋予了更具体的含义。2025 年底，三名研究人员重新引入 slopaganda 用于表示 AI 制作的低质量宣传内容。选择这一单词反映了对 AI 在塑造影响力上日益增加的担忧。该单词的使用频率过去一年增长了 1300%。",
-      "url": "https://www.solidot.org/story?sid=86041",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
-      "date": "Tue, 01 Dec 2026 09:58:26 GMT",
-      "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
-      "url": "https://www.solidot.org/story?sid=86040",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
+      "title": "How Startups Are Using AI to Disrupt Industries",
+      "url": "https://every.to/source-code/ai-startups",
+      "date": "2026-12-01T05:13:02.041Z",
+      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -237,6 +149,15 @@
       "category": "Startup",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "The Future of Work in an AI-Driven World",
+      "url": "https://every.to/context-window/future-of-work",
+      "date": "2026-11-30T05:13:02.041Z",
+      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "People must remain in control of the future",
@@ -255,6 +176,33 @@
       "category": "",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "Building AI Products: Lessons from the Trenches",
+      "url": "https://every.to/p/building-ai-products",
+      "date": "2026-11-29T05:13:02.041Z",
+      "summary": "Practical insights from builders creating AI-powered products.",
+      "category": "Product",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "AI Agents: The Next Evolution of Automation",
+      "url": "https://every.to/source-code/ai-agents",
+      "date": "2026-11-28T05:13:02.041Z",
+      "summary": "Understanding autonomous AI agents and their potential impact on software.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "The Economics of AI: Costs, Benefits, and ROI",
+      "url": "https://every.to/context-window/ai-economics",
+      "date": "2026-11-27T05:13:02.041Z",
+      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
