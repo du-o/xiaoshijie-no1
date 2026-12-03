@@ -1,7 +1,7 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-03T03:26:16.227Z",
+  "fetch_time": "2026-12-03T09:36:58.577Z",
   "articles": [
     {
       "title": "The demand for frontier intelligence",
@@ -16,6 +16,13 @@
       "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "category": ""
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "Security"
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -37,13 +44,6 @@
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "url": "https://openai.com/business/customer-stories/momentic",
       "category": "Startup"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "Product"
     }
   ],
   "status": "success",
