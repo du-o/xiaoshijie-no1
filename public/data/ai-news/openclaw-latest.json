@@ -1,8 +1,18 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-03T13:55:20.849Z",
+  "fetch_time": "2026-12-04T00:40:31.320Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.2",
+      "date": "2026-12-03T20:44:28Z",
+      "summary": "## 2026.12.2\n\n### Highlights\n\n- **Updates finish on tight disks and service installs.** In-place updates no longer demand a full copy of your state, plugin advisories can no longer stall update finali...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.2",
+      "downloadCount": 347
+    },
     {
       "title": "openclaw 2026.12.1",
       "date": "2026-12-02T05:55:13Z",
@@ -11,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1",
-      "downloadCount": 12042
+      "downloadCount": 15798
     },
     {
       "title": "openclaw 2026.12.1-beta.4",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1-beta.4",
-      "downloadCount": 91
+      "downloadCount": 139
     },
     {
       "title": "openclaw 2026.12.1-beta.3",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1-beta.3",
-      "downloadCount": 153
+      "downloadCount": 194
     },
     {
       "title": "openclaw 2026.11.13",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.11.13",
-      "downloadCount": 9092
+      "downloadCount": 9206
     },
     {
       "title": "openclaw 2026.11.12",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.11.12",
-      "downloadCount": 14292
-    },
-    {
-      "title": "openclaw 2026.12.1-beta.2",
-      "date": "2026-11-29T18:58:37Z",
-      "summary": "## 2026.12.1-beta.2\n\n### Highlights\n\n- Email triggers now require the authenticated sender mailbox to match the allowlisted address. (#206758) Thanks @daniel-lxs.\n- Recover the end of oversized tool r...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.1-beta.2",
-      "downloadCount": 123
+      "downloadCount": 14354
     }
   ],
   "status": "success",

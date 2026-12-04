@@ -1,8 +1,29 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-03T13:54:55.823Z",
+  "fetch_time": "2026-12-04T00:40:22.478Z",
   "articles": [
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": ""
+    },
+    {
+      "title": "How we measure alignment",
+      "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "Safety and Alignment"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "category": ""
+    },
     {
       "title": "The demand for frontier intelligence",
       "date": "Wed, 02 Dec 2026 20:00:00 GMT",
@@ -23,27 +44,6 @@
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "category": "Security"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "date": "Wed, 02 Dec 2026 01:05:00 GMT",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "category": "Company"
-    },
-    {
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "category": ""
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "category": "Startup"
     }
   ],
   "status": "success",

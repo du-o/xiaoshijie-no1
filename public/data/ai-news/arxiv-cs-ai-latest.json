@@ -1,8 +1,68 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-03T13:55:09.311Z",
-  "articles": [],
-  "status": "error",
-  "error": "HTTP 403"
+  "fetch_time": "2026-12-04T00:40:22.631Z",
+  "articles": [
+    {
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claud",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "category": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LO"
+      ]
+    },
+    {
+      "title": "A possible path towards intelligence",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information pr",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "category": [
+        "cs.AI",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "cs.NE"
+      ]
+    },
+    {
+      "title": "Language models as blind estimators of real-world health data",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering p",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "category": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "Multimodal AI Detection In Two Words",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt",
+      "url": "https://arxiv.org/abs/2612.02621",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Detecting Abliteration as a Projection of the Base Weights",
+      "date": "Thu, 03 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.02704v1 Announce Type: new Abstract: Abliteration is a cheap and common way to remove refusal behavior from open-weight language models. Since it removes parts of the weight matrix by projection, the difference in base and abliterated weights is a projection of the base weights. Thus, we propose a statistic that detects abliteration by measuring how far this difference is from a projection of the base weights. Evaluated on 72 labeled public derivatives of five base models, it separate",
+      "url": "https://arxiv.org/abs/2612.02704",
+      "category": "cs.AI"
+    }
+  ],
+  "status": "success",
+  "error": null
 }
