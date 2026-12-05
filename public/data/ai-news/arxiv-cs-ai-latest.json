@@ -1,7 +1,7 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-04T19:56:56.770Z",
+  "fetch_time": "2026-12-05T07:02:09.252Z",
   "articles": [
     {
       "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
@@ -63,6 +63,6 @@
       "category": "cs.AI"
     }
   ],
-  "status": "success",
-  "error": null
+  "status": "error",
+  "error": "Request timeout"
 }
