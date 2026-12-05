@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-05T16:41:50.421Z",
+  "fetch_time": "2026-12-05T19:35:56.729Z",
   "articles": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "Security"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "date": "Fri, 04 Dec 2026 16:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "category": ""
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "date": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "category": "Research"
     }
   ],
   "status": "success",
