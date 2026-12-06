@@ -1,9 +1,29 @@
 {
-  "fetch_time": "2026-12-06T12:53:30.696Z",
-  "total_count": 30,
+  "fetch_time": "2026-12-06T16:43:13.068Z",
+  "total_count": 24,
   "sources_count": 6,
-  "errors": null,
+  "errors": [
+    "google-blog: Fetch error: HTTP 401"
+  ],
   "articles": [
+    {
+      "title": "Linux 5.x 系列内核终止支持",
+      "date": "Sun, 06 Dec 2026 15:46:29 GMT",
+      "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。",
+      "url": "https://www.solidot.org/story?sid=86089",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "The State of AI: A Look at What's Next",
+      "url": "https://every.to/p/the-state-of-ai",
+      "date": "2026-12-06T12:53:24.145Z",
+      "summary": "An in-depth analysis of the current AI landscape and future trends.",
+      "category": "AI Analysis",
+      "source": "Every.to",
+      "source_name": "every"
+    },
     {
       "title": "科氪|科技深马，敢想敢不同，2026荣耀深圳马拉松今日开跑",
       "date": "Sun, 06 Dec 2026 09:47:26 GMT",
@@ -59,114 +79,6 @@
       "source_name": "36kr"
     },
     {
-      "title": "Why Jason Fried Isn’t Buying the S aaSpocalypse Basecamp's cofounder says established software companies will be fine. Launching a new one is the hard part.",
-      "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Podcast",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "DSPy: The U ltimate Guide How to stop handwriting prompts, start measuring them, and let AI rewrite them for you",
-      "url": "https://every.to/guides/dspy-the-ultimate-guide",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "What Happens When Everyone Is a M ember of Technical Staff? OpenAI adopted the title to put mission ahead of rank. A decade later, the company has changed, and so has the meaning of the title.",
-      "url": "https://every.to/p/what-happens-when-everyone-is-a-member-of-technical-staff",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Claude Code Projects Makes Everyone a D irector Plus: Amazon’s open-weights coding model and a skill for an AI leadership coach",
-      "url": "https://every.to/context-window/claude-code-projects-makes-everyone-a-director",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Five Setups for G etting AI to Write Like You Writers and builders at Anthropic, OpenAI, and Every share the systems that make AI drafts sound like their own",
-      "url": "https://every.to/p/five-setups-for-getting-ai-to-write-like-you",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Where Does Your A ttention Go When AI Does Your Work? Plus: Inside our $17.5 million fundraise, Kevin Roose’s new AI coworkers, and the 10 levels of AI adoption",
-      "url": "https://every.to/context-window/where-does-your-attention-go-when-ai-does-your-work",
-      "date": "2026-12-06T06:52:26.842Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-06T06:52:25.359Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
       "title": "比特币币值跌至 4.1 万美元左右",
       "date": "Sat, 05 Dec 2026 14:02:35 GMT",
       "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
@@ -192,6 +104,15 @@
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
+    },
+    {
+      "title": "How Startups Are Using AI to Disrupt Industries",
+      "url": "https://every.to/source-code/ai-startups",
+      "date": "2026-12-05T12:53:24.145Z",
+      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
@@ -221,15 +142,6 @@
       "source_name": "openai"
     },
     {
-      "title": "Bernie Sanders 呼吁对亿万富翁征税",
-      "date": "Fri, 04 Dec 2026 17:06:06 GMT",
-      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲大陆底层 50% 人口的财富总和。",
-      "url": "https://www.solidot.org/story?sid=86083",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
       "title": "Expanding AI access for California’s public servants",
       "date": "Fri, 04 Dec 2026 16:00:00 GMT",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -237,6 +149,15 @@
       "category": "Global Affairs",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "The Future of Work in an AI-Driven World",
+      "url": "https://every.to/context-window/future-of-work",
+      "date": "2026-12-04T12:53:24.145Z",
+      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -257,6 +178,15 @@
       "source_name": "openai"
     },
     {
+      "title": "Building AI Products: Lessons from the Trenches",
+      "url": "https://every.to/p/building-ai-products",
+      "date": "2026-12-03T12:53:24.145Z",
+      "summary": "Practical insights from builders creating AI-powered products.",
+      "category": "Product",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
       "title": "How we measure alignment",
       "date": "Thu, 03 Dec 2026 12:00:00 GMT",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
@@ -273,6 +203,24 @@
       "category": "",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "AI Agents: The Next Evolution of Automation",
+      "url": "https://every.to/source-code/ai-agents",
+      "date": "2026-12-02T12:53:24.145Z",
+      "summary": "Understanding autonomous AI agents and their potential impact on software.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "The Economics of AI: Costs, Benefits, and ROI",
+      "url": "https://every.to/context-window/ai-economics",
+      "date": "2026-12-01T12:53:24.145Z",
+      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     }
   ]
 }

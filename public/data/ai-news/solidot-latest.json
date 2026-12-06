@@ -1,8 +1,15 @@
 {
   "source": "Solidot",
   "source_url": "https://www.solidot.org/index.rss",
-  "fetch_time": "2026-12-06T12:53:30.696Z",
+  "fetch_time": "2026-12-06T16:43:13.067Z",
   "articles": [
+    {
+      "title": "Linux 5.x 系列内核终止支持",
+      "date": "Sun, 06 Dec 2026 15:46:29 GMT",
+      "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS 文件系统的 2038 年问题，支持将内存页迁移至持久内存，等等。两个 LTS 版本都于 2026 年 12 月 1 日释出最后一个版本，之后停止更新。剩下的四个仍然维护的 LTS 版本都属于 Linux 6.x 系列：Linux 6.1 LTS、Linux 6.6 LTS、Linux 6.12 LTS 和 Linux 6.18 LTS。Linux 7.x 系列即将迎来第一个 LTS 版本。",
+      "url": "https://www.solidot.org/story?sid=86089",
+      "category": ""
+    },
     {
       "title": "比特币币值跌至 4.1 万美元左右",
       "date": "Sat, 05 Dec 2026 14:02:35 GMT",
@@ -36,13 +43,6 @@
       "date": "Sat, 05 Dec 2026 11:21:36 GMT",
       "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如果 TikTok、YouTube 和 Snap 也同意采取相同的限制措施，Meta 将进一步收紧部分限制。目前其它社交平台尚未采取类似行动。",
       "url": "https://www.solidot.org/story?sid=86084",
-      "category": ""
-    },
-    {
-      "title": "Bernie Sanders 呼吁对亿万富翁征税",
-      "date": "Fri, 04 Dec 2026 17:06:06 GMT",
-      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲大陆底层 50% 人口的财富总和。",
-      "url": "https://www.solidot.org/story?sid=86083",
       "category": ""
     }
   ],
