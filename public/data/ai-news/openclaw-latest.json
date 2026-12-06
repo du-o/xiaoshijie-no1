@@ -1,7 +1,7 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-05T19:36:14.219Z",
+  "fetch_time": "2026-12-06T06:52:28.209Z",
   "articles": [
     {
       "title": "openclaw 2026.12.3",
@@ -11,7 +11,17 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.3",
-      "downloadCount": 5767
+      "downloadCount": 9778
+    },
+    {
+      "title": "openclaw 2026.10.35",
+      "date": "2026-12-06T00:11:19Z",
+      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of October 2026, plus critical security updates, reliability and perform...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.10.35",
+      "downloadCount": 42
     },
     {
       "title": "openclaw 2026.12.6-beta.1",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6-beta.1",
-      "downloadCount": 68
+      "downloadCount": 105
     },
     {
       "title": "openclaw 2026.12.2",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.2",
-      "downloadCount": 11994
+      "downloadCount": 12091
     },
     {
       "title": "openclaw 2026.12.1",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1",
-      "downloadCount": 16947
+      "downloadCount": 16996
     },
     {
       "title": "openclaw 2026.12.1-beta.4",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1-beta.4",
-      "downloadCount": 217
-    },
-    {
-      "title": "openclaw 2026.12.1-beta.3",
-      "date": "2026-11-30T21:45:01Z",
-      "summary": "## 2026.12.1-beta.3\n\n### Highlights\n\n### Changes\n\n### Fixes\n\n- Gateway recovery: Keep webhook deliveries available while crash-loop safe mode pauses channels. (#208356) Related #208355 Thanks @brandon...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.1-beta.3",
-      "downloadCount": 270
+      "downloadCount": 235
     }
   ],
   "status": "success",
