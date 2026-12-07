@@ -1,17 +1,27 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-06T19:32:33.852Z",
+  "fetch_time": "2026-12-07T07:24:20.904Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.4",
+      "date": "2026-12-07T00:27:40Z",
+      "summary": "## 2026.12.4\n\n### Highlights\n\n- **Safer restart recovery in shared chats.** If the original requester was not saved and someone else has joined the session, interrupted work no longer resumes with the...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.4",
+      "downloadCount": 1264
+    },
     {
       "title": "openclaw 2026.12.3",
       "date": "2026-12-05T02:39:46Z",
-      "summary": "## 2026.12.3\n\n### Highlights\n\n- **Plugin install safety.** A plugin from an interrupted install cannot load until its capabilities have been approved. (#211376) Thanks @obviyus.\n- **Messaging access r...",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.3\n\n284 commits · 259 pull requests · 83 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.3",
-      "downloadCount": 14530
+      "downloadCount": 17424
     },
     {
       "title": "openclaw 2026.10.35",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.10.35",
-      "downloadCount": 92
+      "downloadCount": 123
     },
     {
       "title": "openclaw 2026.12.6-beta.1",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6-beta.1",
-      "downloadCount": 152
+      "downloadCount": 175
     },
     {
       "title": "openclaw 2026.12.2",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.2",
-      "downloadCount": 12248
+      "downloadCount": 12297
     },
     {
       "title": "openclaw 2026.12.1",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.1",
-      "downloadCount": 17050
-    },
-    {
-      "title": "openclaw 2026.12.1-beta.4",
-      "date": "2026-12-02T15:33:33Z",
-      "summary": "## 2026.12.1-beta.4\n\n### Highlights\n\n- **Gateway restarts and reconnects:** Accepted messages stay queued across graceful restarts, retry notices warn when earlier work may already have run, and chann...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.4",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.1-beta.4",
-      "downloadCount": 263
+      "downloadCount": 17076
     }
   ],
   "status": "success",
