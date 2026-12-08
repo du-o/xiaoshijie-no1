@@ -1,17 +1,47 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-08T00:51:28.223Z",
+  "fetch_time": "2026-12-08T10:32:34.670Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.6-beta.3",
+      "date": "2026-12-08T07:59:03Z",
+      "summary": "## 2026.12.6-beta.3\n\n### Highlights\n\n- **More reliable sessions.** Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists retu...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.6-beta.3",
+      "downloadCount": 15
+    },
+    {
+      "title": "openclaw 2026.12.5",
+      "date": "2026-12-08T10:31:27Z",
+      "summary": "## 2026.12.5\n\n### Highlights\n\n- **Gateway certificate renewals keep clients connected.** The Gateway keeps serving its last usable certificate while a replacement chain is not yet valid, has expired, ...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.5",
+      "downloadCount": 0
+    },
+    {
+      "title": "openclaw 2026.12.6-beta.2",
+      "date": "2026-12-08T05:37:21Z",
+      "summary": "## 2026.12.6-beta.2\n\n### Highlights\n\n- **Keep chats going through a restart.** OpenClaw preserves acknowledged follow-ups and child-agent results, and resumed work stays within the original requester'...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.6-beta.2",
+      "downloadCount": 18
+    },
     {
       "title": "openclaw 2026.12.4",
       "date": "2026-12-07T00:27:40Z",
-      "summary": "## 2026.12.4\n\n### Highlights\n\n- **Safer restart recovery in shared chats.** If the original requester was not saved and someone else has joined the session, interrupted work no longer resumes with the...",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.4\n\n204 commits · 167 pull requests · 46 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.4",
-      "downloadCount": 6291
+      "downloadCount": 10209
     },
     {
       "title": "openclaw 2026.12.3",
@@ -21,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.3",
-      "downloadCount": 19180
+      "downloadCount": 19205
     },
     {
       "title": "openclaw 2026.10.35",
@@ -31,37 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.10.35",
-      "downloadCount": 139
-    },
-    {
-      "title": "openclaw 2026.12.6-beta.1",
-      "date": "2026-12-05T03:15:52Z",
-      "summary": "## 2026.12.6-beta.1\n\n### Highlights\n\n- **Share a session without sharing everything.** Invite people to read, suggest, or send in an individual session within their role limits, and manage their acces...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.6-beta.1",
-      "downloadCount": 191
-    },
-    {
-      "title": "openclaw 2026.12.2",
-      "date": "2026-12-03T20:44:28Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.2\n\n108 commits · 65 pull requests · 38 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain t...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.2",
-      "downloadCount": 12316
-    },
-    {
-      "title": "openclaw 2026.12.1",
-      "date": "2026-12-02T05:55:13Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.1\n\n3,466 commits · 3,184 pull requests · 180 contributors\n\n### Changes included in this release\n\nThe release notes and changelog con...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.1",
-      "downloadCount": 17127
+      "downloadCount": 146
     }
   ],
   "status": "success",
