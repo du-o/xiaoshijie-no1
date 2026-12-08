@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-08T10:32:25.007Z",
+  "fetch_time": "2026-12-08T15:11:07.660Z",
   "articles": [
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "category": "Company"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "date": "Sat, 05 Dec 2026 09:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "url": "https://openai.com/index/how-we-measure-alignment",
       "category": "Safety and Alignment"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "category": ""
     }
   ],
   "status": "success",
