@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-08T15:11:07.660Z",
+  "fetch_time": "2026-12-08T19:54:35.354Z",
   "articles": [
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "Startup"
+    },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
       "date": "Tue, 08 Dec 2026 05:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "url": "https://openai.com/business/customer-stories/intuit",
       "category": ""
-    },
-    {
-      "title": "How we measure alignment",
-      "date": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "category": "Safety and Alignment"
     }
   ],
   "status": "success",
