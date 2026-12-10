@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-09T22:57:14.806Z",
+  "fetch_time": "2026-12-10T01:48:36.906Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.9-beta.2",
+      "date": "2026-12-09T23:49:32Z",
+      "summary": "## 2026.12.9-beta.2\n\n### Highlights\n\n- Git reinstall keeps your unpushed commits when you reinstall from a branch (#216574, #216559) Thanks @RomneyDa and @daniel-lxs.\n- Package updates restore the pre...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.9-beta.2",
+      "downloadCount": 17
+    },
+    {
+      "title": "openclaw 2026.12.7",
+      "date": "2026-12-09T23:57:15Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.7\n\n209 commits · 178 pull requests · 50 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.7",
+      "downloadCount": 259
+    },
     {
       "title": "openclaw 2026.12.6",
       "date": "2026-12-09T05:44:48Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6",
-      "downloadCount": 2719
+      "downloadCount": 3603
     },
     {
       "title": "openclaw 2026.12.6-beta.3",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6-beta.3",
-      "downloadCount": 317
+      "downloadCount": 331
     },
     {
       "title": "openclaw 2026.12.5",
@@ -31,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.5",
-      "downloadCount": 11833
+      "downloadCount": 12026
     },
     {
       "title": "openclaw 2026.12.6-beta.2",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6-beta.2",
-      "downloadCount": 281
-    },
-    {
-      "title": "openclaw 2026.12.4",
-      "date": "2026-12-07T00:27:40Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.4\n\n204 commits · 167 pull requests · 46 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.4",
-      "downloadCount": 13477
-    },
-    {
-      "title": "openclaw 2026.12.3",
-      "date": "2026-12-05T02:39:46Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.3\n\n284 commits · 259 pull requests · 83 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.3",
-      "downloadCount": 19585
+      "downloadCount": 295
     }
   ],
   "status": "success",
