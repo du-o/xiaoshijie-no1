@@ -1,8 +1,22 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-11T14:31:26.791Z",
+  "fetch_time": "2026-12-11T20:28:09.025Z",
   "articles": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "Product"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": ""
+    },
     {
       "title": "Investing in San Francisco",
       "date": "Thu, 10 Dec 2026 15:00:00 GMT",
@@ -30,20 +44,6 @@
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "category": "Research"
-    },
-    {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "date": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "category": "Safety and Alignment"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "date": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "category": "AI Adoption"
     }
   ],
   "status": "success",
