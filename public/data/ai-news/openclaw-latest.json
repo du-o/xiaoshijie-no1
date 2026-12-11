@@ -1,7 +1,7 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-11T04:49:27.724Z",
+  "fetch_time": "2026-12-11T14:31:38.549Z",
   "articles": [
     {
       "title": "openclaw 2026.12.9-beta.3",
@@ -11,7 +11,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.9-beta.3",
-      "downloadCount": 82
+      "downloadCount": 140
     },
     {
       "title": "openclaw 2026.12.8",
@@ -21,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.8",
-      "downloadCount": 1211
+      "downloadCount": 5372
     },
     {
       "title": "openclaw 2026.12.9-beta.2",
@@ -31,7 +31,17 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.9-beta.2",
-      "downloadCount": 225
+      "downloadCount": 276
+    },
+    {
+      "title": "openclaw 2026.12.9-beta.1",
+      "date": "2026-12-11T05:14:12Z",
+      "summary": "## 2026.12.9-beta.1\n\n### Highlights\n\n- Installed agents: sign in to Antigravity without leaving OpenClaw, and see why the sign-in stopped if it fails. (#210956, #212366) Thanks @obviyus and @daniel-lx...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.9-beta.1",
+      "downloadCount": 0
     },
     {
       "title": "openclaw 2026.12.7",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.7",
-      "downloadCount": 10515
+      "downloadCount": 10783
     },
     {
       "title": "openclaw 2026.12.6",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.6",
-      "downloadCount": 4458
-    },
-    {
-      "title": "openclaw 2026.12.6-beta.3",
-      "date": "2026-12-08T07:59:03Z",
-      "summary": "## 2026.12.6-beta.3\n\n### Highlights\n\n- **More reliable sessions.** Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists retu...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.6-beta.3",
-      "downloadCount": 479
+      "downloadCount": 4558
     }
   ],
   "status": "success",
