@@ -1,7 +1,7 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-10T19:14:13.883Z",
+  "fetch_time": "2026-12-11T00:53:15.001Z",
   "articles": [
     {
       "title": "Investing in San Francisco",
@@ -18,6 +18,20 @@
       "category": "Global Affairs"
     },
     {
+      "title": "Additional privacy information for Australian users",
+      "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "category": ""
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "Research"
+    },
+    {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "date": "Wed, 09 Dec 2026 18:00:00 GMT",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
@@ -30,20 +44,6 @@
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "category": "AI Adoption"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "date": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "category": "Global Affairs"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "category": "Security"
     }
   ],
   "status": "success",
