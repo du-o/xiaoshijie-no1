@@ -1,69 +1,8 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-12T14:21:43.821Z",
-  "articles": [
-    {
-      "title": "openclaw 2026.12.10",
-      "date": "2026-12-12T03:48:37Z",
-      "summary": "## 2026.12.10\n\n### Highlights\n\n- **Chat with GPT-6.3 Astra on a ChatGPT subscription.** The bundled Codex runtime now recognizes GPT-6.3 Astra, so turns no longer fail with a \"needs a newer Codex\" err...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.10",
-      "downloadCount": 1868
-    },
-    {
-      "title": "openclaw 2026.12.12-beta.1",
-      "date": "2026-12-12T02:44:01Z",
-      "summary": "## 2026.12.12-beta.1\n\n### Highlights\n\n- Knowledge can learn from Notion pages through the Learn from Notion scribe (#214877; related #206845) Thanks @gisk0, @jalehman, and @chapati23.\n- Google AI Ultr...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.12-beta.1",
-      "downloadCount": 72
-    },
-    {
-      "title": "openclaw 2026.12.9",
-      "date": "2026-12-11T21:59:42Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.9\n\n2,752 commits · 1,745 pull requests in the contribution record · 201 credited accounts\n\n### Changes included in this release\n\nThe...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.9",
-      "downloadCount": 1397
-    },
-    {
-      "title": "openclaw 2026.12.9-beta.3",
-      "date": "2026-12-10T18:01:45Z",
-      "summary": "## 2026.12.9-beta.3\n\n### Highlights\n\n- Application previews stay separate from the Gateway (#217182) Thanks @joshavant.\n- Only administrators can create device setup codes (#215520) Thanks @joshavant....",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.9-beta.3",
-      "downloadCount": 248
-    },
-    {
-      "title": "openclaw 2026.12.8",
-      "date": "2026-12-10T21:49:18Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.8\n\n150 commits · 115 pull requests · 37 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.8",
-      "downloadCount": 11862
-    },
-    {
-      "title": "openclaw 2026.12.9-beta.2",
-      "date": "2026-12-09T23:49:32Z",
-      "summary": "## 2026.12.9-beta.2\n\n### Highlights\n\n- Git reinstall keeps your unpushed commits when you reinstall from a branch (#216574, #216559) Thanks @RomneyDa and @daniel-lxs.\n- Package updates restore the pre...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.9-beta.2",
-      "downloadCount": 366
-    }
-  ],
-  "status": "success",
-  "error": null
+  "fetch_time": "2026-12-12T19:17:41.377Z",
+  "articles": [],
+  "status": "error",
+  "error": "GitHub API 请求失败: 403"
 }
