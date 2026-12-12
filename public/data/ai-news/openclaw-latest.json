@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-12T00:59:31.978Z",
+  "fetch_time": "2026-12-12T04:36:40.923Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.10",
+      "date": "2026-12-12T03:48:37Z",
+      "summary": "## 2026.12.10\n\n### Highlights\n\n- **Chat with GPT-6.3 Astra on a ChatGPT subscription.** The bundled Codex runtime now recognizes GPT-6.3 Astra, so turns no longer fail with a \"needs a newer Codex\" err...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.10",
+      "downloadCount": 49
+    },
+    {
+      "title": "openclaw 2026.12.12-beta.1",
+      "date": "2026-12-12T02:44:01Z",
+      "summary": "## 2026.12.12-beta.1\n\n### Highlights\n\n- Knowledge can learn from Notion pages through the Learn from Notion scribe (#214877; related #206845) Thanks @gisk0, @jalehman, and @chapati23.\n- Google AI Ultr...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12-beta.1",
+      "downloadCount": 18
+    },
     {
       "title": "openclaw 2026.12.9",
       "date": "2026-12-11T21:59:42Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.9",
-      "downloadCount": 289
+      "downloadCount": 342
     },
     {
       "title": "openclaw 2026.12.9-beta.3",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.9-beta.3",
-      "downloadCount": 195
+      "downloadCount": 209
     },
     {
       "title": "openclaw 2026.12.8",
@@ -31,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.8",
-      "downloadCount": 9367
+      "downloadCount": 10351
     },
     {
       "title": "openclaw 2026.12.9-beta.2",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.9-beta.2",
-      "downloadCount": 316
-    },
-    {
-      "title": "openclaw 2026.12.9-beta.1",
-      "date": "2026-12-11T05:14:12Z",
-      "summary": "## 2026.12.9-beta.1\n\n### Highlights\n\n- Installed agents: sign in to Antigravity without leaving OpenClaw, and see why the sign-in stopped if it fails. (#210956, #212366) Thanks @obviyus and @daniel-lx...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.9-beta.1",
-      "downloadCount": 0
-    },
-    {
-      "title": "openclaw 2026.12.7",
-      "date": "2026-12-09T23:57:15Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.7\n\n209 commits · 178 pull requests · 50 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain ...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.7",
-      "downloadCount": 10893
+      "downloadCount": 328
     }
   ],
   "status": "success",
