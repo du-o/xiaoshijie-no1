@@ -1,69 +1,177 @@
 {
-  "fetch_time": "2026-12-14T02:42:12.581Z",
-  "total_count": 30,
+  "fetch_time": "2026-12-14T13:26:50.295Z",
+  "total_count": 36,
   "sources_count": 6,
-  "errors": [
-    "arxiv: HTTP 403"
-  ],
+  "errors": null,
   "articles": [
     {
-      "title": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
-      "date": "Mon, 14 Dec 2026 02:36:30 GMT",
-      "summary": "作者&nbsp;|&nbsp;乔钰杰 编辑&nbsp;|&nbsp;袁斯来 本文约5200字，建议阅读13分钟&nbsp; 硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。 微面科技聚焦人类感知与理解基座模型的研发，让AI不仅能理解人说了什么，还能通过面部视频、身体动作等非接触式信号，实时感知人的生理状态、情绪乃至意图，实现主动式交互。 简单来说，微面科技做的是“扫脸读心术”：用户面对手机或电脑上的普通摄像头，最快3至5秒即可得到首次心率结果，随后持续输出呼吸率、心率变异性等生理指标，并可进一步判断情绪和注意力状态，全程无需佩戴任何设备。 FacePhys“扫脸测心率”产品效果展示 具体而言，微面科技的技术路线始于rPPG（远程光电容积描记）技术。rPPG是一种通过摄像头捕捉人体面部皮肤颜色的细微变化，进而反推出心率、呼吸等生理指标的非接触式检测技术。此前，光照变化、头部运动等噪声，一直是 rPPG 生理感知技术商业化落地的关键难题。 为此，微面科技构建了万人级临",
-      "url": "https://36kr.com/p/4111461511071235?f=rss",
+      "title": "字节发布3D生成大模型Seed3D3.0",
+      "date": "Mon, 14 Dec 2026 12:58:45 GMT",
+      "summary": "字节今晚发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分辨率和8K的纹理分辨率，同时Seed3D 3.0针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。",
+      "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "快手旗下可灵AI变更为股份公司",
-      "date": "Mon, 14 Dec 2026 02:35:08 GMT",
-      "summary": "36氪获悉，天眼查App显示，近日，可灵AI关联公司北京可灵智能科技有限公司发生工商变更，企业名称变更为北京可灵智能科技股份有限公司。北京可灵智能科技股份有限公司成立于2020年8月，法定代表人为盖坤，注册资本约8745万元人民币，经营范围包括计算机系统服务、软件开发、人工智能基础软件开发等。股东信息显示，该公司由福创科技有限公司、盖坤、北京星初企业管理合伙企业（有限合伙）等共同持股。",
-      "url": "https://36kr.com/newsflashes/4111461722572550?f=rss",
+      "title": "古麒绒材：拟发行不超8.3亿元可转债，用于全品类羽绒羽毛绿色制造项目等",
+      "date": "Mon, 14 Dec 2026 12:56:51 GMT",
+      "summary": "36氪获悉，古麒绒材公告，公司拟向不特定对象发行可转��公司债券，募集资金总额不超过8.3亿元，扣除发行费用后拟用于全品类羽绒羽毛绿色制造项目、低碳改造及数字智能化提升项目及补充流动资金。",
+      "url": "https://36kr.com/newsflashes/4112072893728520?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "36氪首发丨清华无锡研究院孵化，半导体量检测设备商完成千万级种子轮融资，已交付设备",
-      "date": "Mon, 14 Dec 2026 02:33:34 GMT",
-      "summary": "作者&nbsp;|&nbsp;乔钰杰 编辑&nbsp;|&nbsp;袁斯来 本文约2900字，建议阅读7分钟&nbsp; 硬氪获悉，半导体量检测设备公司「清智光微」近日完成千万级种子轮融资，由清智资本领投。本轮融资将主要用于高速纳米级晶圆量检测设备的迭代研发及市场渠道拓展。 清智光微成立于2026年，聚焦半导体量检测设备的研发与产业化，产品主要面向先进封装、第三代半导体及新型显示等领域。 随着HBM、CoWoS等先进封装技术发展，晶圆堆叠、凸点（Bump）等工艺对检测精度和效率提出了更高要求。 根据行业数据，2025年全球半导体量测与检测市场规模约为162.4亿美元，中国市场约为52.2亿美元，市场年复合增长率超过10%。但目前国内高端量检测设备仍主要由海外厂商占据，以Camtek为代表的进口设备在国内市场具有较高份额，国产替代仍有较大空间。 清智光微创始人王赛在泛半导体装备领域拥有多年研发及创业经验，曾先后在上海微电子装备集团、景焱智能负责半导体量检测设备研发，之后联合创办霍夫纳格智能科技并担任CTO，负责工业视觉智能设备的研发、量产及团队管理。 王赛表示，半导体量检测设备的核心竞争",
-      "url": "https://36kr.com/p/4111459037169160?f=rss",
+      "title": "热门中概股美股盘前多数上涨，名创优品涨超4%",
+      "date": "Mon, 14 Dec 2026 12:52:02 GMT",
+      "summary": "36氪获悉，热门中概股美股盘前多数上涨，截至发稿，名创优品涨超4%，蔚来涨超3%，哔哩哔哩涨超2%，理想汽车、小鹏集团涨超1%；拼多多跌超2%，百度跌0.23%。",
+      "url": "https://36kr.com/newsflashes/4112068153804549?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "Anthropic CEO称公司尚无危险到无法发布的AI模型",
-      "date": "Mon, 14 Dec 2026 02:26:42 GMT",
-      "summary": "当地时间12月13日，人工智能公司Anthropic首席执行官达里奥·阿莫代伊在接受采访时表示，公司目前没有认为危险性或不可预测性高到无法发布的模型。公司会持续评估模型的能力和行为，以权衡开发更先进AI系统所带来的风险。（界面）",
-      "url": "https://36kr.com/newsflashes/4111453423355397?f=rss",
+      "title": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
+      "date": "Mon, 14 Dec 2026 12:50:12 GMT",
+      "summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，特斯拉涨超1%，奈飞涨0.45%，谷歌涨0.42%，亚马逊涨0.38%，苹果涨0.25%；Anthropic跌超3%，英伟达跌0.24%，微软跌0.23%，英特尔跌0.22%，Meta跌0.14%。",
+      "url": "https://36kr.com/newsflashes/4112066351417092?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "重要企业动态与行业资讯，这里持续更新｜36氪企业全情报社群招募",
-      "date": "Mon, 14 Dec 2026 02:26:24 GMT",
-      "summary": "企业消息、行业新闻、市场热点、政策变化……每天都有大量信息涌现。 信息越来越多，获取渠道越来越分散，真正的难题已经不只是找到信息，而是如何更快发现重要变化，减少无效浏览，把时间留给真正值得关注的事情。 36氪「企业全情报」持续开放社群招募，希望通过专业资讯、AI辅助整理和社群交流，为关注企业、行业及资本市场的用户提供一个高效的信息获取渠道。 &nbsp; 一、从海量信息中，找到值得关注的动态 36氪联合红麦聚信打造「企业全情报」，依托多年大数据积累，7×24小时追踪全网信息，覆盖权威媒体、社交平台、行业论坛等多个渠道。 围绕企业动态、行业舆情、市场资讯等内容，持续捕捉重要信息，帮助用户及时了解企业变化、行业趋势与市场热点。 从上市公司经营动态到热门赛道变化，从行业新闻到市场舆情，让分散的信息更集中，让重要动态更容易被发现。 &nbsp; 二、加入社群，获取哪些实用信息？ 1. 每日A股早报，快速了解市场动态 每日分享A股早报及重点市场资讯，结合AI辅助整理，提炼市场热点、重要消息和重点关注方向，帮助大家快速了解当日市场信息。 2. 企业资讯追踪，关注公司最新变化 持续分享上市公司、重点",
-      "url": "https://36kr.com/p/4111450810484481?f=rss",
+      "title": "vivo S70系列正式发布，3399元起售",
+      "date": "Mon, 14 Dec 2026 12:44:01 GMT",
+      "summary": "36氪获悉，12月14日，vivo正式发布S70系列手机，包括标准版和旗舰版两款产品，售价分别为3399元起和3999元起。",
+      "url": "https://36kr.com/newsflashes/4112060282308099?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "“微面科技”完成超亿元天使轮融资",
-      "date": "Mon, 14 Dec 2026 02:18:19 GMT",
-      "summary": "36氪获悉，“微面科技”近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。微面科技全栈自研的面部基座模型FacePhys VLM，可从普通摄像头视频中实时提取超过120项指标，覆盖心率、心率变异性（HRV）、呼吸率、面部动作单元、眼动特征、情绪维度及语音特征等。",
-      "url": "https://36kr.com/newsflashes/4111445181499139?f=rss",
+      "title": "上纬新材：拟增加与智元创新2026年度日常关联交易额度350万元",
+      "date": "Mon, 14 Dec 2026 12:40:57 GMT",
+      "summary": "36氪获悉，上纬新材公告，根据业务开展和实际生产经营需要，公司拟增加与智元创新（上海）科技股份有限公司（简称“智元创新”）2026年度的日常关联交易额度共计350万元，主要为公司向智元创新销售机器人脚掌组件、躯干缓冲层等产品。",
+      "url": "https://36kr.com/newsflashes/4112057260214022?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
+    },
+    {
+      "title": "比特币的知名投资者纷纷退出",
+      "date": "Mon, 14 Dec 2026 12:28:15 GMT",
+      "summary": "在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术足够先进到能破解加密技术后决定退出。虽然 NSA 强调 AI 目前还不会构成直接威胁，尽管如此数天内有很多多年来一直没有移动的比特币进行了转移，其中包括 2009 年的比特币。库班（Mark Cuban）接受采访时表示，他是在 2020 年左右首次买入比特币，将其视为一种容易转移的数字黄金。很多投资者都认为在地缘政治或金融动荡时期人们更可能转向比特币。库班指出，当动荡真的发生时，比特币的表现和其它高风险投资基本一致，它仍然更多受到供需的驱动，库班认为这偏离了其初衷。Anthony Adams 是在 2016 年首次参与比特币投资，当时比特币的价格只有 400 美元，他已经卖掉了自己持有的加密货币资产，一个月前彻底退出，他认为区块链技术彻底失败了。他说，比特币让人一夜暴富的时代已经过去了，现在有比比特币更好的投资选择。他如今经营着一家 AI 公司。",
+      "url": "https://www.solidot.org/story?sid=86161",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "法国计划新建 14 座核反应堆",
+      "date": "Mon, 14 Dec 2026 09:10:09 GMT",
+      "summary": "法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。",
+      "url": "https://www.solidot.org/story?sid=86160",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "调查显示 92% 的 Web 开发者使用 AI ",
+      "date": "Mon, 14 Dec 2026 07:59:52 GMT",
+      "summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 工具的回答中表现更好而改变了内容。受访者更青睐 Statamic、Craft CMS 和 October CMS 等小型 CMS，WordPress 正在大量流失用户，离开它的受访者人数远多于选择使用它的人数。还有很多受访者不使用 CMS 而是建立静态网站或使用 AI 构建的网站。",
+      "url": "https://www.solidot.org/story?sid=86159",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "Meta 旗下服务发生大规模宕机",
+      "date": "Mon, 14 Dec 2026 07:35:46 GMT",
+      "summary": "根据 Downdetector.com 的报告，Meta 旗下服务 Instagram、Facebook、WhatsApp 以及 AI 智能体 Muse 在美国发生大规模宕机事故。截至 12 月 14 日 12:32 a.m. ET (0532 GMT) 逾25,800 名用户报告 Instagram 出现访问问题，而 12 月 13 日的 11:36 p.m. ET 报告故障的用户数超过 32,900。Meta 同时发生故障的还包括商业服务如 WhatsApp Business Platform 和 Facebook Ads Manager。",
+      "url": "https://www.solidot.org/story?sid=86158",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "微软 Azure 云储存服务宕机 11 小时",
+      "date": "Mon, 14 Dec 2026 07:19:39 GMT",
+      "summary": "微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。故障始于 12 月 13 日 17:30 UTC 左右。受影响的服务包括：Azure Backup、Azure Container Registry、Azure Cosmos DB、Azure Data Explorer、Azure SQL Database、EventHubs、KeyVault、Logic Apps、Service Bus、Virtual Machines、Virtual Machine Scale Sets 以及 Web Apps。除中国外，所有 Azure 区域都受到宕机影响。问题的根源可能是最近的一处软件或配置变更引入了 Bug。到 12 月 14 日 04:30 UTC 微软宣布问题已经修复服务恢复正常。",
+      "url": "https://www.solidot.org/story?sid=86157",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "category": [
+        "cs.AI",
+        "cs.LO"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, wh",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when obser",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) und",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "category": [
+        "cs.AI",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "date": "Mon, 14 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tra",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "category": [
+        "cs.AI",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
     },
     {
       "title": "Why Your AI S kills Don't Scale Plus: Our Vibe Check of GPT-6.3 Astra, why context is your job now, and a debate over AI valuations",
-      "url": "https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/context-window/why-your-ai-skills-don-t-scale-63b77ffd-fc87-4eaf-bff1-c4e2da94f490?utm_cta_source=newsletter_main_why_your_ai_skills_don_t_scaleplus_our_vibe_check_of_gpt_6_3_astra_why_context_is_your_job_now_and_a_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Context Window",
       "source": "Every.to",
@@ -71,8 +179,8 @@
     },
     {
       "title": "Vibe Check: GPT-6.3 Astra Is Good. That’s Still Not Enough. It took OpenAI all of three weeks to fix most of what we hated about GPT-6.2 Astra. Most of us still aren’t switching back.",
-      "url": "https://every.to/vibe-check/gpt-6-3",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/vibe-check/gpt-6-3?utm_cta_source=newsletter_main_vibe_check_gpt_6_3_astra_is_good_that_s_still_not_enough_it_took_openai_all_of_three_weeks_to_fix_mo_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Vibe Check",
       "source": "Every.to",
@@ -80,8 +188,8 @@
     },
     {
       "title": "Let’s Think B igger About Personal Software I used AI to build my dream music production app. Soon, more professionals will be able to do the same.",
-      "url": "https://every.to/source-code/personal-software-with-ai-build-your-own-daw",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/source-code/personal-software-with-ai-build-your-own-daw?utm_cta_source=newsletter_main_let_s_think_bigger_about_personal_softwarei_used_ai_to_build_my_dream_music_production_app_soon_more_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Source Code",
       "source": "Every.to",
@@ -89,8 +197,8 @@
     },
     {
       "title": "The NSA Asked AI L abs to Please Stop Plus: A Sequoia partner and a hedge fund CEO on whether AI is overvalued, agents that pick their own work, and the apps our team runs them in",
-      "url": "https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/context-window/the-nsa-asked-ai-labs-to-please-stop-2b942ad8-dc9d-4fd3-8d4e-aa93f636714c?utm_cta_source=newsletter_main_the_nsa_asked_ai_labs_to_please_stopplus_a_sequoia_partner_and_a_hedge_fund_ceo_on_whether_ai_is_ove_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Context Window",
       "source": "Every.to",
@@ -98,8 +206,8 @@
     },
     {
       "title": "This Is What the F uture of Work Will Look Like If AI can learn any job done remotely, your job becomes gathering what never gets written down",
-      "url": "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/also-true-for-humans/this-is-what-the-future-of-work-will-look-like?utm_cta_source=newsletter_main_this_is_what_the_future_of_work_will_look_likeif_ai_can_learn_any_job_done_remotely_your_job_becomes_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Also True for Humans",
       "source": "Every.to",
@@ -107,17 +215,26 @@
     },
     {
       "title": "The Secrets to Getting Your C ompany to Adopt AI Pairing skeptics with evangelists, agreeing on a common definition of ‘good enough,’ and building an AI library can help organizations run more efficiently",
-      "url": "https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai",
-      "date": "2026-12-13T23:21:19.666Z",
+      "url": "https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai?utm_cta_source=newsletter_main_the_secrets_to_getting_your_company_to_adopt_aipairing_skeptics_with_evangelists_agreeing_on_a_commo_1",
+      "date": "2026-12-14T02:42:19.924Z",
       "summary": "",
       "category": "Article",
       "source": "Every.to",
       "source_name": "every"
     },
     {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2026-12-14T02:42:15.659Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
       "title": "Google Research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-13T23:21:18.045Z",
+      "date": "2026-12-14T02:42:15.659Z",
       "summary": "",
       "category": "Innovation & AI",
       "source": "Google Blog",
@@ -126,7 +243,7 @@
     {
       "title": "Google Labs",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-13T23:21:18.045Z",
+      "date": "2026-12-14T02:42:15.659Z",
       "summary": "",
       "category": "Innovation & AI",
       "source": "Google Blog",
@@ -135,7 +252,7 @@
     {
       "title": "Gemini models",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-13T23:21:18.045Z",
+      "date": "2026-12-14T02:42:15.659Z",
       "summary": "",
       "category": "Innovation & AI",
       "source": "Google Blog",
@@ -144,7 +261,7 @@
     {
       "title": "Quantum computing",
       "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-13T23:21:18.045Z",
+      "date": "2026-12-14T02:42:15.659Z",
       "summary": "",
       "category": "Innovation & AI",
       "source": "Google Blog",
@@ -153,18 +270,9 @@
     {
       "title": "Developer tools",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-13T23:21:18.045Z",
+      "date": "2026-12-14T02:42:15.659Z",
       "summary": "",
       "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-13T23:21:18.044Z",
-      "summary": "",
-      "category": "Google",
       "source": "Google Blog",
       "source_name": "google-blog"
     },
@@ -173,51 +281,6 @@
       "date": "Sun, 13 Dec 2026 16:41:46 GMT",
       "summary": "家犬和家猫是人类最亲密的动物伴侣，但它们的演化历史和社会组织结构都存在显著差异。犬是从一个高度社会化的祖先驯化而来，而猫的祖先则是独居物种，它们与人类的互动关系存在显著差异。研究人员训练了 68 只犬和 65 只猫，学会从一个装置中获取食物，随后又将装置设为无法获取食物的状态，观察它们如何做出反应。结果显示，犬和猫首先都会自己试图解决问题，但当无法解决时，它们会转向人类求助。家犬和家猫在尝试解决问题时所花费的时间都差不多，当无法解决时狗转向主人的时间点更早，持续时间也更长。犬采取了一种主动的社会策略。",
       "url": "https://www.solidot.org/story?sid=86156",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "家里的生态系统",
-      "date": "Sun, 13 Dec 2026 15:29:49 GMT",
-      "summary": "人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫及其他生物。在排名前十的物种中，有 5 种昆虫、4 种蜘蛛和 1 种蜈蚣。亚洲瓢虫（Harmonia axyridis）位居榜首，这是一种带斑点的小型昆虫，常在冬季寻找室内避寒。数据来自名为“永不独居”（Never Home Alone）的社区科学项目，项目邀请志愿者提交室内野生动植物观测记录至 iNaturalist 平台。iNaturalist 是一个在线平台兼移动应用，用户可记录并标注所遇到的野生动物、植物及其他生物。研究将“室内野生生物”定义为并非由人类刻意带入室内的所有生物，因此不包括宠物和盆栽植物。",
-      "url": "https://www.solidot.org/story?sid=86155",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "OpenAI 发布扩展黎曼猜想证明",
-      "date": "Sun, 13 Dec 2026 12:56:10 GMT",
-      "summary": "OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在三周前公布了黎曼猜想的证明，但其结果晦涩难懂，相比下 OpenAI 的结果则简单易懂多了。OpenAI 的扩展黎曼猜想证明是基于张量理论（tensor theory），与 Anthropic 的方法存在显著差异。",
-      "url": "https://www.solidot.org/story?sid=86154",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "德州拟建数据中心项目大部分未找到客户",
-      "date": "Sat, 12 Dec 2026 16:55:09 GMT",
-      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
-      "url": "https://www.solidot.org/story?sid=86153",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "OpenWrt 项目缩短稳定版本的支持时间",
-      "date": "Sat, 12 Dec 2026 16:37:25 GMT",
-      "summary": "OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新稳定版本发布之后还会继续支持旧版本 6 个月时间。新的政策取消了继续支持 6 个月。OpenWrt 项目将只支持当前的稳定版本和正在开发的版本。OpenWrt 17.01、18.06、19.07、21.02、22.03 和 23.05 已停止支持，OpenWrt 24.10 于 2026 年 9 月停止支持，OpenWrt 25.12 是目前唯一支持的稳定版本，将一直支持到 2027 年 2 月新稳定版本的发布。",
-      "url": "https://www.solidot.org/story?sid=86152",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "捷克政府因网络攻击关闭 IT 系统",
-      "date": "Sat, 12 Dec 2026 16:07:24 GMT",
-      "summary": "捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。",
-      "url": "https://www.solidot.org/story?sid=86151",
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
