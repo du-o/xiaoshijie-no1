@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-15T08:59:29.583Z",
+  "fetch_time": "2026-12-15T19:08:24.142Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.15-beta.1",
+      "date": "2026-12-15T13:53:21Z",
+      "summary": "## 2026.12.15-beta.1\n\n### Highlights\n\n- On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting the agent’s work. (#220405) Related #220404 Thanks @vy...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.1",
+      "downloadCount": 35
+    },
+    {
+      "title": "openclaw 2026.12.12",
+      "date": "2026-12-15T13:08:53Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.12\n\n2,017 commits · 1,278 pull requests · 200 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12",
+      "downloadCount": 2202
+    },
     {
       "title": "openclaw 2026.12.12-beta.3",
       "date": "2026-12-14T05:30:00Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.12-beta.3",
-      "downloadCount": 99
+      "downloadCount": 112
     },
     {
       "title": "openclaw 2026.12.11",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.11",
-      "downloadCount": 7529
+      "downloadCount": 10817
     },
     {
       "title": "openclaw 2026.11.33",
@@ -31,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.11.33",
-      "downloadCount": 84
+      "downloadCount": 94
     },
     {
       "title": "openclaw 2026.12.12-beta.2",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.12-beta.2",
-      "downloadCount": 234
-    },
-    {
-      "title": "openclaw 2026.12.10",
-      "date": "2026-12-12T03:48:37Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.10\n\n12 commits · 9 pull requests · 6 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.10",
-      "downloadCount": 20713
-    },
-    {
-      "title": "openclaw 2026.12.12-beta.1",
-      "date": "2026-12-12T02:44:01Z",
-      "summary": "## 2026.12.12-beta.1\n\n### Highlights\n\n- Knowledge can learn from Notion pages through the Learn from Notion scribe (#214877; related #206845) Thanks @gisk0, @jalehman, and @chapati23.\n- Google AI Ultr...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.12-beta.1",
-      "downloadCount": 228
+      "downloadCount": 239
     }
   ],
   "status": "success",
