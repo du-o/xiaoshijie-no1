@@ -1,8 +1,69 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-15T04:15:23.725Z",
-  "articles": [],
-  "status": "error",
-  "error": "GitHub API 请求失败: 403"
+  "fetch_time": "2026-12-15T08:59:29.583Z",
+  "articles": [
+    {
+      "title": "openclaw 2026.12.12-beta.3",
+      "date": "2026-12-14T05:30:00Z",
+      "summary": "## 2026.12.12-beta.3\n\n### Highlights\n\n- Persistent reasoning: Keep GPT-6.3 Astra chats responding when switching Persistent reasoning on or off, restore the deadline when reopening a compacted convers...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12-beta.3",
+      "downloadCount": 99
+    },
+    {
+      "title": "openclaw 2026.12.11",
+      "date": "2026-12-14T10:47:42Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.11\n\n226 commits · 164 pull requests · 67 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.11",
+      "downloadCount": 7529
+    },
+    {
+      "title": "openclaw 2026.11.33",
+      "date": "2026-12-14T04:02:51Z",
+      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and perfor...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.11.33",
+      "downloadCount": 84
+    },
+    {
+      "title": "openclaw 2026.12.12-beta.2",
+      "date": "2026-12-12T21:04:23Z",
+      "summary": "## 2026.12.12-beta.2\n\n### Highlights\n\n- Use GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on supported OpenClaw routes. OpenClaw keeps Astra’s supported context and spee...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12-beta.2",
+      "downloadCount": 234
+    },
+    {
+      "title": "openclaw 2026.12.10",
+      "date": "2026-12-12T03:48:37Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.10\n\n12 commits · 9 pull requests · 6 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.10",
+      "downloadCount": 20713
+    },
+    {
+      "title": "openclaw 2026.12.12-beta.1",
+      "date": "2026-12-12T02:44:01Z",
+      "summary": "## 2026.12.12-beta.1\n\n### Highlights\n\n- Knowledge can learn from Notion pages through the Learn from Notion scribe (#214877; related #206845) Thanks @gisk0, @jalehman, and @chapati23.\n- Google AI Ultr...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12-beta.1",
+      "downloadCount": 228
+    }
+  ],
+  "status": "success",
+  "error": null
 }

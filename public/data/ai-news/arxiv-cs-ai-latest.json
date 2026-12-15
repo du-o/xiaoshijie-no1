@@ -1,7 +1,7 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-15T04:15:13.601Z",
+  "fetch_time": "2026-12-15T08:59:16.119Z",
   "articles": [
     {
       "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
@@ -57,6 +57,6 @@
       ]
     }
   ],
-  "status": "success",
-  "error": null
+  "status": "error",
+  "error": "HTTP 403"
 }
