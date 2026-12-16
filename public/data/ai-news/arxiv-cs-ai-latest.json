@@ -1,7 +1,7 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-16T03:20:35.745Z",
+  "fetch_time": "2026-12-16T05:17:43.282Z",
   "articles": [
     {
       "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
@@ -63,6 +63,6 @@
       "category": "cs.AI"
     }
   ],
-  "status": "success",
-  "error": null
+  "status": "error",
+  "error": "Request timeout"
 }
