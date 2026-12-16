@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-16T05:18:07.390Z",
+  "fetch_time": "2026-12-16T11:30:37.829Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.15-beta.2",
+      "date": "2026-12-16T05:30:18Z",
+      "summary": "## 2026.12.15-beta.2\n\n### Highlights\n- If a delivery check is still retrying, OpenClaw waits for the result instead of sending you a second copy of the reply. (#201525) Thanks @etzelm.\n- Scheduled job...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.2",
+      "downloadCount": 37
+    },
+    {
+      "title": "openclaw 2026.12.13",
+      "date": "2026-12-16T09:43:38Z",
+      "summary": "## 2026.12.13\n\n### Highlights\n\n- Custom log redaction patterns now work alongside built-in credential masking instead of replacing it (#218066; related #218030) Thanks @anmol0b and @jesse-merhi.\n- Mai...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.13",
+      "downloadCount": 151
+    },
     {
       "title": "openclaw 2026.12.15-beta.1",
       "date": "2026-12-15T13:53:21Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.15-beta.1",
-      "downloadCount": 61
+      "downloadCount": 68
     },
     {
       "title": "openclaw 2026.12.12",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.12",
-      "downloadCount": 6629
+      "downloadCount": 9459
     },
     {
       "title": "openclaw 2026.12.12-beta.3",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.11",
-      "downloadCount": 10878
-    },
-    {
-      "title": "openclaw 2026.11.33",
-      "date": "2026-12-14T04:02:51Z",
-      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and perfor...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.11.33",
-      "downloadCount": 99
-    },
-    {
-      "title": "openclaw 2026.12.12-beta.2",
-      "date": "2026-12-12T21:04:23Z",
-      "summary": "## 2026.12.12-beta.2\n\n### Highlights\n\n- Use GPT-6.3 Astra with the bundled Codex runtime and select Persistent reasoning on supported OpenClaw routes. OpenClaw keeps Astra’s supported context and spee...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.12-beta.2",
-      "downloadCount": 240
+      "downloadCount": 10937
     }
   ],
   "status": "success",

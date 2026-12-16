@@ -1,68 +1,72 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-16T05:17:43.282Z",
+  "fetch_time": "2026-12-16T11:30:28.670Z",
   "articles": [
     {
-      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often mod",
-      "url": "https://arxiv.org/abs/2612.19048",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather ",
+      "url": "https://arxiv.org/abs/2612.22966",
       "category": [
         "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must",
-      "url": "https://arxiv.org/abs/2612.19057",
-      "category": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present",
-      "url": "https://arxiv.org/abs/2612.19067",
-      "category": [
-        "cs.AI",
-        "cs.LG",
         "cs.MA"
       ]
     },
     {
-      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19157v1 Announce Type: new Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarchi",
-      "url": "https://arxiv.org/abs/2612.19157",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner",
+      "url": "https://arxiv.org/abs/2612.22969",
       "category": [
         "cs.AI",
-        "cs.LG",
-        "physics.flu-dyn"
+        "cs.CL"
       ]
     },
     {
-      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstr",
-      "url": "https://arxiv.org/abs/2612.19200",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification",
+      "url": "https://arxiv.org/abs/2612.22981",
       "category": [
         "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related exp",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "category": [
+        "cs.AI",
+        "cs.LG",
+        "cs.LO"
+      ]
+    },
+    {
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play ",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "category": [
+        "cs.AI",
+        "cs.CL",
         "cs.LG"
       ]
     },
     {
-      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
-      "date": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.19215v1 Announce Type: new Abstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-g",
-      "url": "https://arxiv.org/abs/2612.19215",
-      "category": "cs.AI"
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A post",
+      "url": "https://arxiv.org/abs/2612.23011",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ]
     }
   ],
-  "status": "error",
-  "error": "Request timeout"
+  "status": "success",
+  "error": null
 }
