@@ -1,72 +1,75 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-17T05:23:18.093Z",
+  "fetch_time": "2026-12-17T10:46:31.141Z",
   "articles": [
     {
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather ",
-      "url": "https://arxiv.org/abs/2612.22966",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and tas",
+      "url": "https://arxiv.org/abs/2612.25152",
       "category": [
         "cs.AI",
         "cs.MA"
       ]
     },
     {
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner",
-      "url": "https://arxiv.org/abs/2612.22969",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding ",
+      "url": "https://arxiv.org/abs/2612.25160",
       "category": [
         "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "category": [
-        "cs.AI",
+        "cs.CE",
         "cs.CL",
-        "cs.CV"
+        "cs.LG",
+        "cs.MA",
+        "cs.MM"
       ]
     },
     {
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related exp",
-      "url": "https://arxiv.org/abs/2612.22994",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-f",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workfl",
+      "url": "https://arxiv.org/abs/2612.25198",
       "category": [
         "cs.AI",
         "cs.LG",
-        "cs.LO"
+        "cs.SE"
       ]
     },
     {
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because it cannot be used for post-hoc rationalization. We find that this optimistic view often does not play ",
-      "url": "https://arxiv.org/abs/2612.22997",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-el",
+      "url": "https://arxiv.org/abs/2612.25217",
       "category": [
         "cs.AI",
-        "cs.CL",
-        "cs.LG"
+        "cond-mat.mtrl-sci",
+        "physics.app-ph"
       ]
     },
     {
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "date": "Wed, 16 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe before advice, allows only prior exclusions from the quality count, and treats missing proof as unknown, not known failure. It locks the engineering result and keeps that result apart from money. A post",
-      "url": "https://arxiv.org/abs/2612.23011",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid developm",
+      "url": "https://arxiv.org/abs/2612.25247",
       "category": [
         "cs.AI",
-        "cs.LG"
+        "cs.RO"
       ]
     }
   ],
-  "status": "error",
-  "error": "Request timeout"
+  "status": "success",
+  "error": null
 }
