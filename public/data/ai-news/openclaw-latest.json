@@ -1,8 +1,18 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-16T20:27:42.803Z",
+  "fetch_time": "2026-12-17T05:23:47.203Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.15-beta.3",
+      "date": "2026-12-17T04:36:11Z",
+      "summary": "## 2026.12.15-beta.3\n\n### Highlights\n- The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. (#223582) (#218343) Related #218309 Authored b...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.3",
+      "downloadCount": 12
+    },
     {
       "title": "openclaw 2026.12.15-beta.2",
       "date": "2026-12-16T05:30:18Z",
@@ -11,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.15-beta.2",
-      "downloadCount": 61
+      "downloadCount": 75
     },
     {
       "title": "openclaw 2026.12.13",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.13",
-      "downloadCount": 4286
+      "downloadCount": 7901
     },
     {
       "title": "openclaw 2026.12.15-beta.1",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.15-beta.1",
-      "downloadCount": 74
+      "downloadCount": 80
     },
     {
       "title": "openclaw 2026.12.12",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.12",
-      "downloadCount": 10179
+      "downloadCount": 10239
     },
     {
       "title": "openclaw 2026.12.12-beta.3",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.12-beta.3",
-      "downloadCount": 124
-    },
-    {
-      "title": "openclaw 2026.12.11",
-      "date": "2026-12-14T10:47:42Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.11\n\n226 commits · 164 pull requests · 67 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.11",
-      "downloadCount": 11015
+      "downloadCount": 130
     }
   ],
   "status": "success",
