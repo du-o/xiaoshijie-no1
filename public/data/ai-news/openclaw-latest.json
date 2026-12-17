@@ -1,8 +1,69 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-17T14:46:15.793Z",
-  "articles": [],
-  "status": "error",
-  "error": "GitHub API 请求失败: 403"
+  "fetch_time": "2026-12-17T17:22:28.601Z",
+  "articles": [
+    {
+      "title": "openclaw 2026.12.15-beta.3",
+      "date": "2026-12-17T04:36:11Z",
+      "summary": "## 2026.12.15-beta.3\n\n### Highlights\n- The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. (#223582) (#218343) Related #218309 Authored b...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.3",
+      "downloadCount": 50
+    },
+    {
+      "title": "openclaw 2026.12.14",
+      "date": "2026-12-17T07:45:32Z",
+      "summary": "## 2026.12.14\n\n### Highlights\n\n- Deleting a session now removes the exact key you selected, even when another session differs only in capitalization (#223781) Thanks @vincentkoc.\n- If a chat’s saved r...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.14",
+      "downloadCount": 3524
+    },
+    {
+      "title": "openclaw 2026.12.15-beta.2",
+      "date": "2026-12-16T05:30:18Z",
+      "summary": "## 2026.12.15-beta.2\n\n### Highlights\n- If a delivery check is still retrying, OpenClaw waits for the result instead of sending you a second copy of the reply. (#201525) Thanks @etzelm.\n- Scheduled job...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.2",
+      "downloadCount": 90
+    },
+    {
+      "title": "openclaw 2026.12.13",
+      "date": "2026-12-16T09:43:38Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.13\n\n162 commits · 121 pull requests · 49 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.13",
+      "downloadCount": 10828
+    },
+    {
+      "title": "openclaw 2026.12.15-beta.1",
+      "date": "2026-12-15T13:53:21Z",
+      "summary": "## 2026.12.15-beta.1\n\n### Highlights\n\n- On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting the agent’s work. (#220405) Related #220404 Thanks @vy...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15-beta.1",
+      "downloadCount": 86
+    },
+    {
+      "title": "openclaw 2026.12.12",
+      "date": "2026-12-15T13:08:53Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.12\n\n2,017 commits · 1,278 pull requests · 200 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.12",
+      "downloadCount": 10319
+    }
+  ],
+  "status": "success",
+  "error": null
 }
