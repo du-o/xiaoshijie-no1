@@ -1,8 +1,15 @@
 {
   "source": "Solidot",
   "source_url": "https://www.solidot.org/index.rss",
-  "fetch_time": "2026-12-17T10:46:34.801Z",
+  "fetch_time": "2026-12-17T14:46:01.707Z",
   "articles": [
+    {
+      "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+      "date": "Thu, 17 Dec 2026 11:28:14 GMT",
+      "summary": "面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 Photoshop 2027。生成式 AI 开关已提供给 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1。Illustrator 和 InDesign 以及 Premiere 和 After Effects 也将在未来几个月提供该选项。Adobe 应用仍然默认启用生成式 AI 功能。Generative Fill 已是 Photoshop 最常用的五大功能之一，Lightroom 用户近三分之一在编辑工作流程中会用到生成式 AI。部分摄影师乐于使用 AI 工具，但新闻摄影师等则无法使用，且必须避免因意外而触发生成式 AI 操作。",
+      "url": "https://www.solidot.org/story?sid=86197",
+      "category": ""
+    },
     {
       "title": "几乎没多少人吃了足够的水果",
       "date": "Thu, 17 Dec 2026 09:05:45 GMT",
@@ -36,13 +43,6 @@
       "date": "Thu, 17 Dec 2026 07:30:50 GMT",
       "summary": "电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍数，无法被 25 整除，播放此类内容时会出现帧显示时长不一致，导致画面抖动产生不流畅感觉。LG 电视固件被发现包含了一段代码 RTINGS pattern(%u) 25to60(%u) 5554(%u)，当 RTINGS 使用标准的抖动测试程序测试 LG G6 时，电视会调整视频帧节奏减少在 60 Hz 下播放 25 fps 内容时产生的抖动。LG 的改动只针对测试并没有改善实际的抖动性能，也就是它是为了应付测试。在被 RTINGS 发现之后，LG 已经更新了电视固件，移除了 RTINGS 相关代码，改进了真实的抖动性能。对于海信电视固件中的 RTINGS 相关代码，海信回应称是工程注释，并非是某种针对性优化的激活开关。TCL 尚未做出回应。",
       "url": "https://www.solidot.org/story?sid=86192",
-      "category": ""
-    },
-    {
-      "title": "Google 将允许美国学校退出 AI Mode",
-      "date": "Thu, 17 Dec 2026 06:41:06 GMT",
-      "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overviews，家长同时也将有权禁用其 AI 聊天机器人 Gemini。FTC 指控 Google 未经家长同意以误导性方式向 13 岁以下儿童推送 Gemini 服务。Google 官方博客在一份声明中表示，K-12 学校的管理员可以选择一种不包含 AI Mode、AI Overviews 或 Google Lens 功能的搜索版本。Phillips 在博文中表示：我们明确听取了教育工作者、家长和政策制定者的意见，了解到学校和家庭希望在学生使用 AI 产品时拥有更多的控制权。",
-      "url": "https://www.solidot.org/story?sid=86191",
       "category": ""
     }
   ],
