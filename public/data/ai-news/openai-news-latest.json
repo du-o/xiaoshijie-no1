@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-17T17:22:05.678Z",
+  "fetch_time": "2026-12-18T04:49:04.180Z",
   "articles": [
+    {
+      "title": "Global post-election report",
+      "date": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "category": "Global Affairs"
+    },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
       "date": "Thu, 17 Dec 2026 00:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "category": "Research"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "date": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "category": ""
     }
   ],
   "status": "success",
