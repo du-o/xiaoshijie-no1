@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-18T04:49:29.725Z",
+  "fetch_time": "2026-12-18T10:20:38.295Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.18-beta.1",
+      "date": "2026-12-18T07:57:16Z",
+      "summary": "## 2026.12.18-beta.1\n\n### Highlights\n\n- Switch to Knowledge and import saved memories for every agent in one pass, or import LanceDB memories for just the selected agent. (#223912) (#215320) Thanks @d...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.18-beta.1",
+      "downloadCount": 30
+    },
+    {
+      "title": "openclaw 2026.12.15",
+      "date": "2026-12-18T08:53:34Z",
+      "summary": "## 2026.12.15\n\n### Highlights\n\n- On iPhone, open Side Chat to ask about a saved conversation without interrupting the agent’s work. (#220405) Related #220404 Thanks @vyctorbrzezowski.\n- Send a correct...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.15",
+      "downloadCount": 126
+    },
     {
       "title": "openclaw 2026.12.15-beta.3",
       "date": "2026-12-17T04:36:11Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.15-beta.3",
-      "downloadCount": 72
+      "downloadCount": 76
     },
     {
       "title": "openclaw 2026.12.14",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.14",
-      "downloadCount": 7770
+      "downloadCount": 9845
     },
     {
       "title": "openclaw 2026.12.15-beta.2",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.13",
-      "downloadCount": 10873
-    },
-    {
-      "title": "openclaw 2026.12.15-beta.1",
-      "date": "2026-12-15T13:53:21Z",
-      "summary": "## 2026.12.15-beta.1\n\n### Highlights\n\n- On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting the agent’s work. (#220405) Related #220404 Thanks @vy...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.15-beta.1",
-      "downloadCount": 86
-    },
-    {
-      "title": "openclaw 2026.12.12",
-      "date": "2026-12-15T13:08:53Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.12\n\n2,017 commits · 1,278 pull requests · 200 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.12",
-      "downloadCount": 10363
+      "downloadCount": 10900
     }
   ],
   "status": "success",

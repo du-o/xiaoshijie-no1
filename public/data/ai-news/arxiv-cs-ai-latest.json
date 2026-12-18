@@ -1,73 +1,64 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-18T04:49:04.344Z",
+  "fetch_time": "2026-12-18T10:20:15.072Z",
   "articles": [
     {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and tas",
-      "url": "https://arxiv.org/abs/2612.25152",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report da",
+      "url": "https://arxiv.org/abs/2612.27260",
       "category": [
         "cs.AI",
-        "cs.MA"
+        "stat.AP",
+        "stat.ME"
       ]
     },
     {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding ",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "category": [
-        "cs.AI",
-        "cs.CE",
-        "cs.CL",
-        "cs.LG",
-        "cs.MA",
-        "cs.MM"
-      ]
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-f",
-      "url": "https://arxiv.org/abs/2612.25177",
+      "title": "Reliable Activation Steering under Sampling",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and f",
+      "url": "https://arxiv.org/abs/2612.27282",
       "category": [
         "cs.AI",
         "cs.LG"
       ]
     },
     {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workfl",
-      "url": "https://arxiv.org/abs/2612.25198",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conf",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of rea",
+      "url": "https://arxiv.org/abs/2612.27331",
       "category": [
         "cs.AI",
         "cs.LG",
-        "cs.SE"
+        "stat.AP",
+        "stat.ME"
       ]
     },
     {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-el",
-      "url": "https://arxiv.org/abs/2612.25217",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a frame",
+      "url": "https://arxiv.org/abs/2612.27408",
       "category": [
         "cs.AI",
-        "cond-mat.mtrl-sci",
-        "physics.app-ph"
+        "cs.CL"
       ]
     },
     {
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "date": "Thu, 17 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid developm",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "category": [
-        "cs.AI",
-        "cs.RO"
-      ]
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-",
+      "url": "https://arxiv.org/abs/2612.27429",
+      "category": "cs.AI"
     }
   ],
   "status": "success",
