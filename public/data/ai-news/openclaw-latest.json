@@ -1,69 +1,8 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-19T04:41:02.443Z",
-  "articles": [
-    {
-      "title": "openclaw 2026.12.18-beta.1",
-      "date": "2026-12-18T07:57:16Z",
-      "summary": "## 2026.12.18-beta.1\n\n### Highlights\n\n- Switch to Knowledge and import saved memories for every agent in one pass, or import LanceDB memories for just the selected agent. (#223912) (#215320) Thanks @d...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.1",
-      "downloadCount": 98
-    },
-    {
-      "title": "openclaw 2026.12.15",
-      "date": "2026-12-18T08:53:34Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.15\n\n3,788 commits · 2,925 pull requests · 226 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.15",
-      "downloadCount": 4523
-    },
-    {
-      "title": "openclaw 2026.12.15-beta.3",
-      "date": "2026-12-17T04:36:11Z",
-      "summary": "## 2026.12.15-beta.3\n\n### Highlights\n- The Gateway starts reliably with large session stores and when background prewarming interrupts model preparation. (#223582) (#218343) Related #218309 Authored b...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.15-beta.3",
-      "downloadCount": 97
-    },
-    {
-      "title": "openclaw 2026.12.14",
-      "date": "2026-12-17T07:45:32Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.14\n\n177 commits · 104 pull requests · 44 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.14",
-      "downloadCount": 12772
-    },
-    {
-      "title": "openclaw 2026.12.15-beta.2",
-      "date": "2026-12-16T05:30:18Z",
-      "summary": "## 2026.12.15-beta.2\n\n### Highlights\n- If a delivery check is still retrying, OpenClaw waits for the result instead of sending you a second copy of the reply. (#201525) Thanks @etzelm.\n- Scheduled job...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.15-beta.2",
-      "downloadCount": 101
-    },
-    {
-      "title": "openclaw 2026.12.13",
-      "date": "2026-12-16T09:43:38Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.13\n\n162 commits · 121 pull requests · 49 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.13",
-      "downloadCount": 10970
-    }
-  ],
-  "status": "success",
-  "error": null
+  "fetch_time": "2026-12-19T09:52:41.382Z",
+  "articles": [],
+  "status": "error",
+  "error": "GitHub API 请求失败: 403"
 }

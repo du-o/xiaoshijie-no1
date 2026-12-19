@@ -1,66 +1,8 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-19T04:40:38.060Z",
-  "articles": [
-    {
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report da",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "category": [
-        "cs.AI",
-        "stat.AP",
-        "stat.ME"
-      ]
-    },
-    {
-      "title": "Reliable Activation Steering under Sampling",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and f",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "category": [
-        "cs.AI",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conf",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of rea",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "category": [
-        "cs.AI",
-        "cs.LG",
-        "stat.AP",
-        "stat.ME"
-      ]
-    },
-    {
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a frame",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "category": [
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "date": "Fri, 18 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-",
-      "url": "https://arxiv.org/abs/2612.27429",
-      "category": "cs.AI"
-    }
-  ],
+  "fetch_time": "2026-12-19T09:52:32.141Z",
+  "articles": [],
   "status": "success",
   "error": null
 }
