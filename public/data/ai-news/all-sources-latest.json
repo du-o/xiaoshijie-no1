@@ -1,9 +1,29 @@
 {
-  "fetch_time": "2026-12-20T09:55:45.520Z",
-  "total_count": 30,
+  "fetch_time": "2026-12-20T13:57:20.170Z",
+  "total_count": 24,
   "sources_count": 6,
-  "errors": null,
+  "errors": [
+    "google-blog: Fetch error: HTTP 401"
+  ],
   "articles": [
+    {
+      "title": "大部分 985 高校研究生新生人数超过本科",
+      "date": "Sun, 20 Dec 2026 12:24:18 GMT",
+      "summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模的综合大学。山东大学、吉林大学、四川大学、武汉大学等一向以本科规模见长的综合性大学，今年研究生新生集体超过本科生。高等教育管理数据研究机构麦可思指出，对部分学科而言，读研不只是个人对更高学历的追求，而是已成为职业发展的现实需要。技术密集型产业，尤其是人工智能、集成电路等新兴产业的部分岗位，对研究生学历的需求均较为突出。",
+      "url": "https://www.solidot.org/story?sid=86214",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "The State of AI: A Look at What's Next",
+      "url": "https://every.to/p/the-state-of-ai",
+      "date": "2026-12-20T09:55:42.073Z",
+      "summary": "An in-depth analysis of the current AI landscape and future trends.",
+      "category": "AI Analysis",
+      "source": "Every.to",
+      "source_name": "every"
+    },
     {
       "title": "中通回应“海外直邮实为青岛发货”：配合调查，暂停涉事网点国际业务",
       "date": "Sun, 20 Dec 2026 07:30:15 GMT",
@@ -59,114 +79,6 @@
       "source_name": "36kr"
     },
     {
-      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
-      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
-      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Shift: A stra 6.3's Persistence Won Us Over Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.",
-      "url": "https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027?utm_cta_source=newsletter_main_vibe_shift_astra_6_3_s_persistence_won_us_overplus_compound_packs_and_dan_s_conversation_with_jev_cr_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "The Browser Company’s Next Act Josh Miller earned a cult following for reinventing the browser, then a backlash when he killed it. Can he take his new AI browser mainstream and still make it feel like art?",
-      "url": "https://every.to/p/the-browser-companys-next-act?utm_cta_source=newsletter_main_the_browser_company_s_next_actjosh_miller_earned_a_cult_following_for_reinventing_the_browser_then_a_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Check: Dia Makes a Better B rowser Than an AI Assistant Dia is the best-designed browser we've tried, and its AI has moments of magic. But for now, it's a promising browser, not an AI assistant we'd pay for",
-      "url": "https://every.to/vibe-check/vibe-check-dia-update?utm_cta_source=newsletter_main_vibe_check_dia_makes_a_better_browser_than_an_ai_assistantdia_is_the_best_designed_browser_we_ve_tri_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Vibe Check",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Check: Skydive L ets ChatGPT Operate Your Mac at the Speed of Conversation You can talk your way through a task on your Mac and change your mind as you watch ChatGPT do it",
-      "url": "https://every.to/vibe-check/vibe-check-open-ai-skydive?utm_cta_source=newsletter_main_vibe_check_skydive_lets_chatgpt_operate_your_mac_at_the_speed_of_conversationyou_can_talk_your_way_t_1",
-      "date": "2026-12-20T04:29:56.096Z",
-      "summary": "",
-      "category": "Vibe Check",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-20T04:29:39.590Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
       "title": "中国开始允许大学师生合规访问 Google 等网站",
       "date": "Sat, 19 Dec 2026 17:09:46 GMT",
       "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。",
@@ -203,19 +115,19 @@
       "source_name": "solidot"
     },
     {
+      "title": "How Startups Are Using AI to Disrupt Industries",
+      "url": "https://every.to/source-code/ai-startups",
+      "date": "2026-12-19T09:55:42.073Z",
+      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
       "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
       "date": "Fri, 18 Dec 2026 15:46:54 GMT",
       "summary": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利用漏洞后，攻击者能导致设备崩溃，从而造成拒绝服务（DoS）；也可能以 root 权限执行任意代码，导致受影响设备被完全控制。安全情报公司 Censys 称，目前在线的 ASA 和 FTD 主机逾 13.2 万台，但无法评估其中有多少台存在该漏洞。",
       "url": "https://www.solidot.org/story?sid=86209",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "苹果限制账号换区",
-      "date": "Fri, 18 Dec 2026 15:36:26 GMT",
-      "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必须关联一个 +86 电话号码。验证码将发送至该号码。将国家或地区更改为中国大陆后，你必须等待 90 天才能再次更改你所在的地点。”",
-      "url": "https://www.solidot.org/story?sid=86208",
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
@@ -228,6 +140,15 @@
       "category": "Research",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "The Future of Work in an AI-Driven World",
+      "url": "https://every.to/context-window/future-of-work",
+      "date": "2026-12-18T09:55:42.073Z",
+      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -273,6 +194,33 @@
       "category": "Product",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "Building AI Products: Lessons from the Trenches",
+      "url": "https://every.to/p/building-ai-products",
+      "date": "2026-12-17T09:55:42.073Z",
+      "summary": "Practical insights from builders creating AI-powered products.",
+      "category": "Product",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "AI Agents: The Next Evolution of Automation",
+      "url": "https://every.to/source-code/ai-agents",
+      "date": "2026-12-16T09:55:42.073Z",
+      "summary": "Understanding autonomous AI agents and their potential impact on software.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "The Economics of AI: Costs, Benefits, and ROI",
+      "url": "https://every.to/context-window/ai-economics",
+      "date": "2026-12-15T09:55:42.073Z",
+      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     }
   ]
 }
