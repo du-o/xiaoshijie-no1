@@ -1,69 +1,8 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-21T17:25:48.776Z",
-  "articles": [
-    {
-      "title": "openclaw 2026.12.18-beta.3",
-      "date": "2026-12-21T08:31:10Z",
-      "summary": "## 2026.12.18-beta.3\n\n### Highlights\n\n- When a model runs out of quota, a compatible fallback can continue from recorded tool results without repeating completed work or losing track of delegated task...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.3",
-      "downloadCount": 49
-    },
-    {
-      "title": "openclaw 2026.12.17",
-      "date": "2026-12-21T11:27:51Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.17\n\n241 commits · 199 pull requests · 88 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.17",
-      "downloadCount": 1674
-    },
-    {
-      "title": "openclaw 2026.12.18-beta.2",
-      "date": "2026-12-19T09:22:26Z",
-      "summary": "## 2026.12.18-beta.2\n\n### Highlights\n\n- Select Gemini Helium with `google/gemini-helium` using a Google API key or the Google AI Ultra plan, with thinking levels from `minimal` through `xhigh`. (#2274...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.2",
-      "downloadCount": 131
-    },
-    {
-      "title": "openclaw 2026.12.16",
-      "date": "2026-12-19T08:42:08Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.16\n\n288 commits · 239 pull requests · 66 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.16",
-      "downloadCount": 15067
-    },
-    {
-      "title": "openclaw 2026.12.18-beta.1",
-      "date": "2026-12-18T07:57:16Z",
-      "summary": "## 2026.12.18-beta.1\n\n### Highlights\n\n- Switch to Knowledge and import saved memories for every agent in one pass, or import LanceDB memories for just the selected agent. (#223912) (#215320) Thanks @d...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.1",
-      "downloadCount": 137
-    },
-    {
-      "title": "openclaw 2026.12.15",
-      "date": "2026-12-18T08:53:34Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.15\n\n3,788 commits · 2,925 pull requests · 226 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.15",
-      "downloadCount": 12307
-    }
-  ],
-  "status": "success",
-  "error": null
+  "fetch_time": "2026-12-21T20:29:31.281Z",
+  "articles": [],
+  "status": "error",
+  "error": "GitHub API 请求失败: 403"
 }
