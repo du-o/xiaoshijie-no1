@@ -1,7 +1,7 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-21T20:29:18.068Z",
+  "fetch_time": "2026-12-22T06:12:33.658Z",
   "articles": [
     {
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -55,6 +55,6 @@
       "category": "cs.AI"
     }
   ],
-  "status": "success",
-  "error": null
+  "status": "error",
+  "error": "Request timeout"
 }

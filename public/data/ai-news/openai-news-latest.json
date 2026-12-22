@@ -1,7 +1,7 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-21T20:29:17.934Z",
+  "fetch_time": "2026-12-22T06:11:54.131Z",
   "articles": [
     {
       "title": "Introducing OpenAI Voyager",
@@ -25,25 +25,25 @@
       "category": "Publication"
     },
     {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "Startup"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "Product"
+    },
+    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "date": "Fri, 18 Dec 2026 11:30:00 GMT",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
       "category": "Research"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "category": "Engineering"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "category": "Release"
     }
   ],
   "status": "success",
