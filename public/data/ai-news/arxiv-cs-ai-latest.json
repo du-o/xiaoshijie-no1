@@ -1,60 +1,61 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-22T11:00:27.093Z",
+  "fetch_time": "2026-12-22T15:26:31.297Z",
   "articles": [
     {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "category": "cs.AI"
-    },
-    {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent ",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_",
-      "url": "https://arxiv.org/abs/2612.29654",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials scien",
+      "url": "https://arxiv.org/abs/2612.31364",
       "category": [
         "cs.AI",
-        "cs.CC",
-        "cs.CR",
-        "cs.DS",
-        "cs.SC"
+        "cond-mat.mtrl-sci"
       ]
     },
     {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, sel",
-      "url": "https://arxiv.org/abs/2612.29685",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minim",
+      "url": "https://arxiv.org/abs/2612.31382",
       "category": [
         "cs.AI",
-        "cs.CL"
+        "cs.CY",
+        "cs.HC"
       ]
     },
     {
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must",
-      "url": "https://arxiv.org/abs/2612.29693",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-S",
+      "url": "https://arxiv.org/abs/2612.31455",
       "category": "cs.AI"
     },
     {
-      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "date": "Mon, 21 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, a",
-      "url": "https://arxiv.org/abs/2612.29697",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered tax",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of a",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "category": [
+        "cs.AI",
+        "cs.HC"
+      ]
+    },
+    {
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mult",
+      "url": "https://arxiv.org/abs/2612.31537",
       "category": "cs.AI"
     }
   ],
-  "status": "error",
-  "error": "Request timeout"
+  "status": "success",
+  "error": null
 }
