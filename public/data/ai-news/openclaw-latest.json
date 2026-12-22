@@ -1,8 +1,28 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-22T15:26:47.827Z",
+  "fetch_time": "2026-12-22T18:23:02.618Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.21-beta.1",
+      "date": "2026-12-22T16:56:09Z",
+      "summary": "## 2026.12.21-beta.1\n\n### Highlights\n\n- OpenClaw ID: opt into v2 from the Control UI, keep your claw’s address when upgrading remote access, and save a readable recovery kit to 1Password. (#227612) (#...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21-beta.1",
+      "downloadCount": 15
+    },
+    {
+      "title": "openclaw 2026.12.18",
+      "date": "2026-12-22T17:47:28Z",
+      "summary": "## 2026.12.18\n\n### Highlights\n\n- When you switch to Knowledge, you can import saved memories for all agents at once or bring in LanceDB memories for just one agent. (#223912) (#215320) Thanks @daniel-...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.18",
+      "downloadCount": 67
+    },
     {
       "title": "openclaw 2026.12.18-beta.3",
       "date": "2026-12-21T08:31:10Z",
@@ -11,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18-beta.3",
-      "downloadCount": 107
+      "downloadCount": 113
     },
     {
       "title": "openclaw 2026.12.17",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.17",
-      "downloadCount": 11047
+      "downloadCount": 12237
     },
     {
       "title": "openclaw 2026.11.34",
@@ -31,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.11.34",
-      "downloadCount": 91
+      "downloadCount": 97
     },
     {
       "title": "openclaw 2026.12.18-beta.2",
@@ -42,26 +62,6 @@
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18-beta.2",
       "downloadCount": 149
-    },
-    {
-      "title": "openclaw 2026.12.16",
-      "date": "2026-12-19T08:42:08Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.16\n\n288 commits · 239 pull requests · 66 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.16",
-      "downloadCount": 15472
-    },
-    {
-      "title": "openclaw 2026.12.18-beta.1",
-      "date": "2026-12-18T07:57:16Z",
-      "summary": "## 2026.12.18-beta.1\n\n### Highlights\n\n- Switch to Knowledge and import saved memories for every agent in one pass, or import LanceDB memories for just the selected agent. (#223912) (#215320) Thanks @d...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.1",
-      "downloadCount": 140
     }
   ],
   "status": "success",
