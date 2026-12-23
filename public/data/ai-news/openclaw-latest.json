@@ -1,8 +1,18 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-23T11:10:11.954Z",
+  "fetch_time": "2026-12-23T15:22:34.814Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.21-beta.2",
+      "date": "2026-12-23T14:11:07Z",
+      "summary": "## 2026.12.21-beta.2\n\n### Highlights\n\n- If a failed upgrade rolls back after importing older chats, you can still read those chats on the previous version and keep them when you retry. Related #230341...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21-beta.2",
+      "downloadCount": 20
+    },
     {
       "title": "openclaw 2026.12.21-beta.1",
       "date": "2026-12-22T16:56:09Z",
@@ -11,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21-beta.1",
-      "downloadCount": 44
+      "downloadCount": 54
     },
     {
       "title": "openclaw 2026.12.18",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18",
-      "downloadCount": 5031
+      "downloadCount": 7114
     },
     {
       "title": "openclaw 2026.12.18-beta.3",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18-beta.3",
-      "downloadCount": 115
+      "downloadCount": 121
     },
     {
       "title": "openclaw 2026.12.17",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.17",
-      "downloadCount": 13714
+      "downloadCount": 13766
     },
     {
       "title": "openclaw 2026.11.34",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.11.34",
-      "downloadCount": 126
-    },
-    {
-      "title": "openclaw 2026.12.18-beta.2",
-      "date": "2026-12-19T09:22:26Z",
-      "summary": "## 2026.12.18-beta.2\n\n### Highlights\n\n- Select Gemini Helium with `google/gemini-helium` using a Google API key or the Google AI Ultra plan, with thinking levels from `minimal` through `xhigh`. (#2274...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.18-beta.2",
-      "downloadCount": 152
+      "downloadCount": 138
     }
   ],
   "status": "success",
