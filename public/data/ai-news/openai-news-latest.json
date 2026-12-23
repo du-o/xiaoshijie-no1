@@ -1,8 +1,15 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-23T15:22:22.237Z",
+  "fetch_time": "2026-12-23T18:16:45.760Z",
   "articles": [
+    {
+      "title": "Animating worlds",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "Research"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "date": "Tue, 22 Dec 2026 19:00:00 GMT",
@@ -37,13 +44,6 @@
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "url": "https://openai.com/index/gpt-ada-physics",
       "category": "Science"
-    },
-    {
-      "title": "The next generation of game development",
-      "date": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "category": "Publication"
     }
   ],
   "status": "success",
