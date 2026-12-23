@@ -1,61 +1,8 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-22T18:22:48.999Z",
-  "articles": [
-    {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials scien",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "category": [
-        "cs.AI",
-        "cond-mat.mtrl-sci"
-      ]
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minim",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "category": [
-        "cs.AI",
-        "cs.CY",
-        "cs.HC"
-      ]
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-S",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "category": "cs.AI"
-    },
-    {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered tax",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "category": "cs.AI"
-    },
-    {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of a",
-      "url": "https://arxiv.org/abs/2612.31511",
-      "category": [
-        "cs.AI",
-        "cs.HC"
-      ]
-    },
-    {
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "date": "Tue, 22 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mult",
-      "url": "https://arxiv.org/abs/2612.31537",
-      "category": "cs.AI"
-    }
-  ],
+  "fetch_time": "2026-12-23T05:33:45.316Z",
+  "articles": [],
   "status": "success",
   "error": null
 }

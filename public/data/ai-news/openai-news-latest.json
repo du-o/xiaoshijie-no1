@@ -1,8 +1,22 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-22T18:22:48.775Z",
+  "fetch_time": "2026-12-23T05:33:45.199Z",
   "articles": [
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "Product"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "date": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "Safety and Alignment"
+    },
     {
       "title": "Opening an OpenAI Office in Canada",
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
@@ -30,20 +44,6 @@
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "url": "https://openai.com/index/next-generation-game-development",
       "category": "Publication"
-    },
-    {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "category": "Startup"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "category": "Product"
     }
   ],
   "status": "success",
