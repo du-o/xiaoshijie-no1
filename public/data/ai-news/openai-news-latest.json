@@ -1,7 +1,7 @@
 {
   "source": "OpenAI News",
   "source_url": "https://openai.com/news/rss.xml",
-  "fetch_time": "2026-12-23T18:16:45.760Z",
+  "fetch_time": "2026-12-24T05:38:35.348Z",
   "articles": [
     {
       "title": "Animating worlds",
@@ -9,6 +9,13 @@
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
       "category": "Research"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "date": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "Safety and Alignment"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -37,13 +44,6 @@
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "url": "https://openai.com/index/voyager",
       "category": "Release"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "date": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "category": "Science"
     }
   ],
   "status": "success",

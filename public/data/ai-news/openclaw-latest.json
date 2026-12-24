@@ -1,7 +1,7 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-23T18:17:00.096Z",
+  "fetch_time": "2026-12-24T05:38:47.512Z",
   "articles": [
     {
       "title": "openclaw 2026.12.21-beta.2",
@@ -11,7 +11,17 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21-beta.2",
-      "downloadCount": 32
+      "downloadCount": 68
+    },
+    {
+      "title": "openclaw 2026.12.19",
+      "date": "2026-12-23T23:44:06Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.19\n\n295 commits · 273 pull requests · 98 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.19",
+      "downloadCount": 1301
     },
     {
       "title": "openclaw 2026.12.21-beta.1",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21-beta.1",
-      "downloadCount": 59
+      "downloadCount": 76
     },
     {
       "title": "openclaw 2026.12.18",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18",
-      "downloadCount": 8463
+      "downloadCount": 11329
     },
     {
       "title": "openclaw 2026.12.18-beta.3",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.18-beta.3",
-      "downloadCount": 126
+      "downloadCount": 141
     },
     {
       "title": "openclaw 2026.12.17",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.17",
-      "downloadCount": 13795
-    },
-    {
-      "title": "openclaw 2026.11.34",
-      "date": "2026-12-21T23:55:41Z",
-      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and perfor...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.11.34",
-      "downloadCount": 138
+      "downloadCount": 13944
     }
   ],
   "status": "success",
