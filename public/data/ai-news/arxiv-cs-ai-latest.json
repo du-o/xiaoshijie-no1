@@ -1,8 +1,63 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-24T17:58:23.395Z",
-  "articles": [],
+  "fetch_time": "2026-12-25T05:26:35.729Z",
+  "articles": [
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "category": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "category": [
+        "cs.AI",
+        "cs.CR"
+      ]
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions ",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entail",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "category": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "category": "cs.AI"
+    }
+  ],
   "status": "success",
   "error": null
 }

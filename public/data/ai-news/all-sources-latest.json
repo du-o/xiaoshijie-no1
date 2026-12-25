@@ -1,9 +1,237 @@
 {
-  "fetch_time": "2026-12-24T17:58:26.006Z",
-  "total_count": 26,
+  "fetch_time": "2026-12-25T05:26:38.299Z",
+  "total_count": 36,
   "sources_count": 6,
   "errors": null,
   "articles": [
+    {
+      "title": "机构：预计Chiplet将逐步成为网络通信ASIC的重要设计方向",
+      "date": "Fri, 25 Dec 2026 05:18:57 GMT",
+      "summary": "36氪获悉，根据TrendForce集邦咨询最新通信产业研究，AI数据中心持续扩建，带动网络通信芯片朝高带宽、低延迟及低功耗方向升级。交换机ASIC的交换容量已由51.2T进入102.4T世代，SerDes单通道传输速率同步提升至200G/224G，并朝204.8T与400G/lane的下一世代演进，造成传统单晶粒（Die）架构在芯片面积、功耗密度及制程良率面临更高限制。TrendForce集邦咨询预期，Chiplet将逐步成为网络通信ASIC的重要设计方向，并推动芯片架构、高速互连及先进封装技术的转型。",
+      "url": "https://36kr.com/newsflashes/4127194108533257?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "土耳其飞马航空决议为6架空客A321neo飞机安排融资，预计2027年交付",
+      "date": "Fri, 25 Dec 2026 05:18:09 GMT",
+      "summary": "据土耳其廉价航空公司飞马航空（Pegasus Airlines）提交的交易所文件，该公司已通过决议，将为计划于2027年交付的6架空客A321neo飞机进行融资。该批飞机属于其2012年空客订单的一部分。飞马航空管理层将通过征求建议书（RFP）程序，为整批或部分待交付飞机确定具体的融资方式、条款及贷款机构。（新浪财经）",
+      "url": "https://36kr.com/newsflashes/4127193324903177?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "“深海一号”船起航，执行中国大洋101航次科学考察任务",
+      "date": "Fri, 25 Dec 2026 05:17:27 GMT",
+      "summary": "今天（12月25日），“深海一号”综合调查船携“蛟龙”号载人潜水器从深圳蛇口码头起航，执行中国大洋101航次科学考察任务，赴中印度洋开展深海典型生境和生态环境综合调查。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4127192639789830?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "科创50指数跌幅扩大至3%",
+      "date": "Fri, 25 Dec 2026 05:12:39 GMT",
+      "summary": "记者从国家电网了解到，今天，四川阿坝至成都东1000千伏特高压交流工程正式建成投运，阿坝地区的清洁能源外送能力进一步增强。此次投运的四川阿坝至成都东特高压工程，是川渝特高压网架的重要组成部分，工程总投资约145亿元，途经四川阿坝、绵阳、德阳、资阳4个市（州），线路全长734.8公里，新建铁塔1400多座，其中，近四成的铁塔位于海拔3000米以上的高原。工程投运后，川西地区丰富的水、风、光等清洁电能可在更大范围内优化配置。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4127187916823040?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "科创50指数跌幅扩大至3%",
+      "date": "Fri, 25 Dec 2026 05:11:04 GMT",
+      "summary": "36氪获悉，科创50指数跌幅扩大至3%。",
+      "url": "https://36kr.com/newsflashes/4127186369993224?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "稀土板块迎多重利好，24只概念股获3家及以上机构评级",
+      "date": "Fri, 25 Dec 2026 05:02:31 GMT",
+      "summary": "近日，摩根士丹利具身智能团队发布《2027机器人年鉴》第一卷，预测到2050年，减速器需求增长323倍，稀土磁材需求增长502倍。此外，稀土板块整合消息频出。A股稀土永磁概念股中有24股获3家及以上机构评级。其中，格林美、领益智造、新莱福、天通股份等个股机构一致预测2027年、2028年净利增速均超30%。从股价表现来看，正海磁材、金力永磁等个股12月以来均涨超15%，立中集团、苏美达、安泰科技等个股均涨超5%。（证券时报）",
+      "url": "https://36kr.com/newsflashes/4127177951009286?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "category": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "category": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions ",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entail",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "category": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
+      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
+      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Vibe Check",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
+      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
+      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Every",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Vibe Shift: A stra 6.3's Persistence Won Us Over Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.",
+      "url": "https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027?utm_cta_source=newsletter_main_vibe_shift_astra_6_3_s_persistence_won_us_overplus_compound_packs_and_dan_s_conversation_with_jev_cr_1",
+      "date": "2026-12-24T17:58:34.461Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
+      "date": "2026-12-24T17:58:28.509Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
+      "date": "2026-12-24T17:58:28.509Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Gemini models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "date": "2026-12-24T17:58:28.509Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Quantum computing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
+      "date": "2026-12-24T17:58:28.509Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Developer tools",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
+      "date": "2026-12-24T17:58:28.509Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2026-12-24T17:58:28.508Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
     {
       "title": "Anthropic 新模型拒绝回答数学问题",
       "date": "Thu, 24 Dec 2026 16:22:35 GMT",
@@ -39,132 +267,6 @@
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
-    },
-    {
-      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
-      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
-      "date": "2026-12-24T15:16:35.551Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
-      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
-      "date": "2026-12-24T15:16:35.551Z",
-      "summary": "",
-      "category": "Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Shift: A stra 6.3's Persistence Won Us Over Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.",
-      "url": "https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027?utm_cta_source=newsletter_main_vibe_shift_astra_6_3_s_persistence_won_us_overplus_compound_packs_and_dan_s_conversation_with_jev_cr_1",
-      "date": "2026-12-24T15:16:35.551Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
-      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
-      "date": "2026-12-24T15:16:35.550Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
-      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
-      "date": "2026-12-24T15:16:35.550Z",
-      "summary": "",
-      "category": "Vibe Check",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
-      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
-      "date": "2026-12-24T15:16:35.550Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Google Fitbit Air _’_ s",
-      "url": "https://blog.google/intl/en-au/products/devices-services/introducing-the-all-new-fitbit-air/",
-      "date": "2026-12-24T15:16:18.626Z",
-      "summary": "",
-      "category": "Products",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "date": "2026-12-24T15:16:18.626Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "华发股份：完成向控股股东110亿元永续债权融资",
-      "date": "Thu, 24 Dec 2026 12:55:48 GMT",
-      "summary": "36氪获悉，华发股份公告，公司与控股股东华发集团签署《永续债权投资协议》，将110亿元存量直接借款转换为永续债权，转换日为12月24日。本次融资已获股东会及国资监管单位批准，有利于优化资产负债结构，改善财务状况。",
-      "url": "https://36kr.com/newsflashes/4126227630463745?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "热门中概股美股盘前多数上涨，小鹏集团涨超3%",
-      "date": "Thu, 24 Dec 2026 12:55:19 GMT",
-      "summary": "36氪获悉，热门中概股美股盘前多数上涨，截至发稿，小鹏集团涨超3%，理想汽车涨超2%，京东涨超1%，百度涨0.59%，阿里巴巴涨0.56%，拼多多涨0.43%，微博、哔哩哔哩跌超1%。",
-      "url": "https://36kr.com/newsflashes/4126227155475207?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "ST易购：12月24日股票收盘价首次低于1元，存在终止上市风险",
-      "date": "Thu, 24 Dec 2026 12:53:40 GMT",
-      "summary": "36氪获悉，ST易购公告，公司股票2026年12月24日收盘价为0.99元/股，首次低于1元，存在因股价低于面值被终止上市的风险。公司已审议通过回购方案，拟回购资金不低于1.5亿元且不超过2.5亿元。公司经营正常，前三季度易采云收入同比增长15.18%，出海业务销售规模同比增长21.42%。",
-      "url": "https://36kr.com/newsflashes/4126179505281537?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "美股大型科技股盘前涨跌不一，SK海力士跌超1%",
-      "date": "Thu, 24 Dec 2026 12:52:13 GMT",
-      "summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，SK海力士跌超1%，英伟达跌0.44%，Meta跌0.14%，微软涨0.93%，特斯拉涨0.61%，亚马逊涨0.5%，谷歌涨0.49%，苹果涨0.36%。",
-      "url": "https://36kr.com/newsflashes/4126224113769225?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元",
-      "date": "Thu, 24 Dec 2026 12:45:36 GMT",
-      "summary": "英特尔CEO陈立武正在成立一家风险投资公司，进一步扩大自己的投资版图。据报道，这家创投机构名为Salience Capital，由陈立武和他的儿子安德鲁（Andrew），及两名合伙人Abhay Parasnis和Amarjit Gill共同创立。该机构最早计划募资5,000万美元，后来据称已获得超8,000万美元出资承诺。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4126217612745224?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "北京太空算力创新中心与中国能源研究会签署战略合作协议",
-      "date": "Thu, 24 Dec 2026 12:42:34 GMT",
-      "summary": "36氪获悉，北京太空算力创新中心与中国能源研究会举行战略合作协议签约仪式。未来，双方将依托中国能源研究会标准工作体系，联合推进“太空算力+能源”术语、数据、测评等标准建设；聚焦新能源场站智能运维与功率预测、电网及输电通道天基巡检、油气长输管道与海洋平台监测、荒漠戈壁光伏基地生态监测、重点用能单位碳排放监测核算、零碳园区与绿色算力中心等典型场景开展示范项目建设；联合推动绿色低碳先进技术示范工程等重点项目；建立会员单位与产业链企业供需对接机制，推动“能源企业+算力企业”双向赋能。",
-      "url": "https://36kr.com/newsflashes/4126174529198848?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
     },
     {
       "title": "数百篇论文包含随机生成的数据",
