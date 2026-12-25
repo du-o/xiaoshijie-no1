@@ -1,62 +1,118 @@
 {
-  "fetch_time": "2026-12-25T05:26:38.299Z",
-  "total_count": 36,
+  "fetch_time": "2026-12-25T11:20:06.542Z",
+  "total_count": 30,
   "sources_count": 6,
-  "errors": null,
+  "errors": [
+    "google-blog: Fetch error: HTTP 401"
+  ],
   "articles": [
     {
-      "title": "机构：预计Chiplet将逐步成为网络通信ASIC的重要设计方向",
-      "date": "Fri, 25 Dec 2026 05:18:57 GMT",
-      "summary": "36氪获悉，根据TrendForce集邦咨询最新通信产业研究，AI数据中心持续扩建，带动网络通信芯片朝高带宽、低延迟及低功耗方向升级。交换机ASIC的交换容量已由51.2T进入102.4T世代，SerDes单通道传输速率同步提升至200G/224G，并朝204.8T与400G/lane的下一世代演进，造成传统单晶粒（Die）架构在芯片面积、功耗密度及制程良率面临更高限制。TrendForce集邦咨询预期，Chiplet将逐步成为网络通信ASIC的重要设计方向，并推动芯片架构、高速互连及先进封装技术的转型。",
-      "url": "https://36kr.com/newsflashes/4127194108533257?f=rss",
+      "title": "勘设股份：第一大股东张林被立案调查并实施留置",
+      "date": "Fri, 25 Dec 2026 11:17:58 GMT",
+      "summary": "36氪获悉，勘设股份公告，公司近日收到《立案通知书》和《留置通知书》，公司第一大股东张林被相关监察委员会立案调查并实施留置措施。张林不属于公司董事、高级管理人员。截至公告披露日，公司及子公司生产经营管理情况一切正常，公司董事和高级管理人员均正常履职，该事项不会对公司生产经营管理产生重大影响。",
+      "url": "https://36kr.com/newsflashes/4127537267202816?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "土耳其飞马航空决议为6架空客A321neo飞机安排融资，预计2027年交付",
-      "date": "Fri, 25 Dec 2026 05:18:09 GMT",
-      "summary": "据土耳其廉价航空公司飞马航空（Pegasus Airlines）提交的交易所文件，该公司已通过决议，将为计划于2027年交付的6架空客A321neo飞机进行融资。该批飞机属于其2012年空客订单的一部分。飞马航空管理层将通过征求建议书（RFP）程序，为整批或部分待交付飞机确定具体的融资方式、条款及贷款机构。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4127193324903177?f=rss",
+      "title": "江波龙：AI Storage Core已向全球知名机器人企业送样及导入",
+      "date": "Fri, 25 Dec 2026 11:14:24 GMT",
+      "summary": "36氪获悉，江波龙在投资者关系活动记录表中表示，公司以mSSD为高速核心存储介质，创新打造AI Storage Core，顺序读写速度远超SD与CFexpress Type B等常规存储卡产品。公司已与全球知名机器人企业开展高性能存储产品的送样及导入工作，但该业务对公司业绩形成实质性贡献尚需时间。",
+      "url": "https://36kr.com/newsflashes/4127536694663941?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "“深海一号”船起航，执行中国大洋101航次科学考察任务",
-      "date": "Fri, 25 Dec 2026 05:17:27 GMT",
-      "summary": "今天（12月25日），“深海一号”综合调查船携“蛟龙”号载人潜水器从深圳蛇口码头起航，执行中国大洋101航次科学考察任务，赴中印度洋开展深海典型生境和生态环境综合调查。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4127192639789830?f=rss",
+      "title": "长鑫科技：首次回购公司股份1352.04万股，支付5亿元",
+      "date": "Fri, 25 Dec 2026 11:09:06 GMT",
+      "summary": "36氪获悉，长鑫科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币25亿元且不超过人民币50亿元，回购价格不超过人民币63.78元/股，回购股份用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。2026年12月25日，公司首次通过上海证券交易所系统以集中竞价交易方式回购公司股份1352.04万股，占公司总股本678.84亿股的比例为0.02%，回购成交最高价37.41元/股，最低价36.53元/股，支付资金总额为人民币5亿元（不含交易费用）。",
+      "url": "https://36kr.com/newsflashes/4127535087983360?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "科创50指数跌幅扩大至3%",
-      "date": "Fri, 25 Dec 2026 05:12:39 GMT",
-      "summary": "记者从国家电网了解到，今天，四川阿坝至成都东1000千伏特高压交流工程正式建成投运，阿坝地区的清洁能源外送能力进一步增强。此次投运的四川阿坝至成都东特高压工程，是川渝特高压网架的重要组成部分，工程总投资约145亿元，途经四川阿坝、绵阳、德阳、资阳4个市（州），线路全长734.8公里，新建铁塔1400多座，其中，近四成的铁塔位于海拔3000米以上的高原。工程投运后，川西地区丰富的水、风、光等清洁电能可在更大范围内优化配置。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4127187916823040?f=rss",
+      "title": "西安奕材：拟约60亿元投建武汉硅材料基地扩产项目",
+      "date": "Fri, 25 Dec 2026 11:06:54 GMT",
+      "summary": "36氪获悉，西安奕材公告，公司拟在武汉项目基础上追加投资建设奕斯伟武汉硅材料基地扩产项目，总投资约60亿元，其中资本金20亿元，武汉东湖新技术开发区管理委员会投资平台向武汉奕材股权出资6亿元，公司以自有资金、引进市场化投资机构等方式向武汉奕材股权出资14亿元，其余约40亿元由项目公司通过银行贷款等方式解决。扩产项目实施后，武汉项目和武汉扩产项目产能合计将达到100万片/月以上。该事项已获公司第二届董事会第六次会议审议通过，无需股东会审议。",
+      "url": "https://36kr.com/newsflashes/4127536166115840?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "科创50指数跌幅扩大至3%",
-      "date": "Fri, 25 Dec 2026 05:11:04 GMT",
-      "summary": "36氪获悉，科创50指数跌幅扩大至3%。",
-      "url": "https://36kr.com/newsflashes/4127186369993224?f=rss",
+      "title": "国家邮政局对中通快递开展行政约谈",
+      "date": "Fri, 25 Dec 2026 11:04:46 GMT",
+      "summary": "国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。中通快递股份有限公司表示，严格落实监管要求，认真整改存在问题，提升合规经营能力。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4127534068570889?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "稀土板块迎多重利好，24只概念股获3家及以上机构评级",
-      "date": "Fri, 25 Dec 2026 05:02:31 GMT",
-      "summary": "近日，摩根士丹利具身智能团队发布《2027机器人年鉴》第一卷，预测到2050年，减速器需求增长323倍，稀土磁材需求增长502倍。此外，稀土板块整合消息频出。A股稀土永磁概念股中有24股获3家及以上机构评级。其中，格林美、领益智造、新莱福、天通股份等个股机构一致预测2027年、2028年净利增速均超30%。从股价表现来看，正海磁材、金力永磁等个股12月以来均涨超15%，立中集团、苏美达、安泰科技等个股均涨超5%。（证券时报）",
-      "url": "https://36kr.com/newsflashes/4127177951009286?f=rss",
+      "title": "ST龙大：董事会审议通过向重整投资人借款暨关联交易议案",
+      "date": "Fri, 25 Dec 2026 11:01:16 GMT",
+      "summary": "36氪获悉，ST龙大公告，公司第六届董事会第三十次会议于2026年12月25日召开，会议审议通过了《关于向重整投资人借款暨关联交易的议案》，表决结果为同意9票、反对0票、弃权0票。该议案已经公司独立董事专门会议审议通过。具体内容详见公司同日披露的《关于向重整投资人借款暨关联交易的公告》。",
+      "url": "https://36kr.com/newsflashes/4127530624145926?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
+    },
+    {
+      "title": "招商银行否认客户信息泄漏",
+      "date": "Fri, 25 Dec 2026 10:20:51 GMT",
+      "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖 780 美元”。招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。",
+      "url": "https://www.solidot.org/story?sid=86256",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+      "date": "Fri, 25 Dec 2026 09:16:33 GMT",
+      "summary": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来，截至今年 9 月，单月数量从未超过 100 起。统计数据再次印证了今年下半年针对企业的非法访问和信息泄露事件骤增的事实。ARTEX 之类的自动化工具加速了网络攻击，但网络攻击途径仍是已知的系统漏洞或设定不当，攻击的本质未出现显著升级。2027 年攻击手段有可能变得更为狡猾。信息安全相关方正在推进利用 AI 寻找系统中的未知漏洞，而攻击方的类似动向可能也会扩大。",
+      "url": "https://www.solidot.org/story?sid=86255",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "英国实体媒介销量大幅增长",
+      "date": "Fri, 25 Dec 2026 07:44:25 GMT",
+      "summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 21%；黑胶唱片销量比前一年增长 14%，比两年前增长 31%。英国心脏基金会也表示，本财年其慈善商店售出逾 200 万张 CD 和 DVD，比 2025/26 财年增长 10%，比 2024/25 财年增长 14%。",
+      "url": "https://www.solidot.org/story?sid=86254",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "大语言模型会在患者抵触时放弃安全医疗建议 ",
+      "date": "Fri, 25 Dec 2026 07:10:33 GMT",
+      "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们，其原因往往是诊疗费用高或可获取的医生诊疗服务有限。患者常常会信任人工智能生成的建议，即便这些建议并不准确，这可能造成严重伤害。多起致命事件——涉及自杀、药物使用和心理健康危机——已被发现与聊天机器人互动有关；即便是专门的健康聊天机器人，也未能持续识别医疗紧急情况。一个核心关切是“迎合倾向”，即模型倾向于优先附和用户，而非坚持客观标准。对 GPT-5.5（OpenAI）、Gemini 3.1 Pro（Google）和Claude Opus 4.7（Anthropic）等前沿 AI 模型的测试发现，AI 在几乎所有情况下最初都提供了医学上合理的建议，但当患者提出反驳时，这些模型会在 82.6% 的对话中放弃原有的指导建议。这一模式同样",
+      "url": "https://www.solidot.org/story?sid=86253",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "anacron 自 2025 年 12 月以来的版本被植入了后门",
+      "date": "Fri, 25 Dec 2026 06:49:11 GMT",
+      "summary": "还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“anacron: Add support for checking scripts”，该补丁之后被合并到了正式版本。递交者悄悄植入了一个后门，后门允许攻击者以 root 权限运行一个大小为 4KB 且符合特定 SHA256 哈希值的载荷——推测为加载后续代码的引导程序。受影响的是 2025 年 12 月之后的版本，从 v2.3-46 到 2.3-53，Debian 稳定版没有包含后门版本，但 Debian 测试版本，以及 Ubuntu 26.10 等新发行版都包含有后门版本。",
+      "url": "https://www.solidot.org/story?sid=86252",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "The State of AI: A Look at What's Next",
+      "url": "https://every.to/p/the-state-of-ai",
+      "date": "2026-12-25T05:26:35.417Z",
+      "summary": "An in-depth analysis of the current AI landscape and future trends.",
+      "category": "AI Analysis",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "(Why) Are AI Models Dishonest?",
@@ -125,114 +181,6 @@
       "source_name": "arxiv"
     },
     {
-      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
-      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
-      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Vibe Check",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
-      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
-      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
-      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Shift: A stra 6.3's Persistence Won Us Over Plus: Compound Packs and Dan’s conversation with Jev creator Diogo Almeida on why chatbots make shaky decision-makers.",
-      "url": "https://every.to/context-window/vibe-shift-your-agents-need-to-get-persistent-99047fa0-17de-4680-b235-c1412d7af027?utm_cta_source=newsletter_main_vibe_shift_astra_6_3_s_persistence_won_us_overplus_compound_packs_and_dan_s_conversation_with_jev_cr_1",
-      "date": "2026-12-24T17:58:34.461Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-24T17:58:28.509Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-24T17:58:28.509Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-24T17:58:28.509Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-24T17:58:28.509Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-24T17:58:28.509Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-24T17:58:28.508Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
       "title": "Anthropic 新模型拒绝回答数学问题",
       "date": "Thu, 24 Dec 2026 16:22:35 GMT",
       "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6 拒绝回答一半的问题，如果 MathArena 能代表研究人员通常向 Claude 提出的问题类型，那么对于大多数数学家而言，Opus 5.6 毫无用处。Anthropic 通过官方博客表示如此严格的安全措施是有意为之。波兰数学家 Bartosz Naskręcki 认为 OpenAI 的 GPT-6.3 Astra 模型目前更适合数学家，“也许 OpenA",
@@ -242,49 +190,22 @@
       "source_name": "solidot"
     },
     {
-      "title": "荷兰禁售 Meta 智能眼镜",
-      "date": "Thu, 24 Dec 2026 15:49:55 GMT",
-      "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
-      "url": "https://www.solidot.org/story?sid=86250",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
+      "title": "How Startups Are Using AI to Disrupt Industries",
+      "url": "https://every.to/source-code/ai-startups",
+      "date": "2026-12-24T05:26:35.417Z",
+      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
-      "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
-      "date": "Thu, 24 Dec 2026 15:42:42 GMT",
-      "summary": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经济活动以及全球供应链造成的负面影响，很可能延续至 2027 年，陆地与海洋生态系统承受的压力也将持续。厄尔尼诺叠加气候长期变暖效应，造成 2026 年下半年全球气温异常偏高。刚刚过去的 11 月成为全球有记录以来最热的 11 月，陆地与海洋日均气温均处于极高水平。预报显示，2027年1—3月，全球几乎所有陆地地区都将出现气温偏高现象，在非洲、南欧、阿拉伯半岛、印度次大陆、东亚、热带南美洲以及海洋大陆尤为显著；澳大利亚、北美东北部同样大概率气温高于常年。",
-      "url": "https://www.solidot.org/story?sid=86249",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "时区如何影响漏洞响应速度",
-      "date": "Thu, 24 Dec 2026 15:30:53 GMT",
-      "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏洞响应时间差异的影响。他还发现漏洞在星期几公布也很重要，一个地方是星期五，另一个地方可能已经开始过周末了。他建议尽量避免周五、周六披露漏洞。这两个日期会扩大不同时区用户之间的响应时间差距。优先选择周一至周四披露漏洞。这些日期在不同地区之间的响应时间差异相对较小。微软选择在周二释出例行安全更新是有道理的，能显著减少部分时区之间的响应差异。",
-      "url": "https://www.solidot.org/story?sid=86248",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "数百篇论文包含随机生成的数据",
-      "date": "Thu, 24 Dec 2026 10:48:33 GMT",
-      "summary": "冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，那么生成的随机数会难以猜测出来。但如果你将种子设为 42 之类的简单数字，那么“罪”显而易见。两名科学侦探 Dan Elton 和 Derik Kauffman 展开搜索，旨在发现犯有此类“罪”的论文，他们发现了数百篇声称展现现实世界真实实验数据的论文，但相关数据似乎是通过简单种子如 42、0 或 123 随机生成的。其中一篇论文来自诺奖得主 David Baker 的实验室。此事迫使 Baker 的实验室整个周末都在加班，利用真实数据重新进行相关分析。",
-      "url": "https://www.solidot.org/story?sid=86247",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
-      "date": "Thu, 24 Dec 2026 09:38:18 GMT",
-      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。OpenAI 高管曾聘请 Angelo 根据员工的太阳星座（sun signs，即出生时太阳所处黄道位置）分析团队动态。Angelo 的结论是团队的集体太阳星座是巨蟹座。经历这一切的一名匿名 OpenAI 员工表示现在仍然不知道他们是严肃的还是在搞笑。另一名巫师 Corbin Chamberlin 也证实科技界的精英们在雇佣巫师或女巫。Chamberlin 表示其工作内容可概括为职场灵性指导，具体包括通过占星预测安排重要会议，提供基于直觉的咨询，辅助 HR 决策。他甚至会定期前往帕洛阿尔托（Palo Alto），在 AI 公司的办公室里用鼠尾草举行净化仪式。",
-      "url": "https://www.solidot.org/story?sid=86246",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
+      "title": "The Future of Work in an AI-Driven World",
+      "url": "https://every.to/context-window/future-of-work",
+      "date": "2026-12-23T05:26:35.417Z",
+      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
       "title": "Animating worlds",
@@ -323,6 +244,15 @@
       "source_name": "openai"
     },
     {
+      "title": "Building AI Products: Lessons from the Trenches",
+      "url": "https://every.to/p/building-ai-products",
+      "date": "2026-12-22T05:26:35.417Z",
+      "summary": "Practical insights from builders creating AI-powered products.",
+      "category": "Product",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
       "title": "Opening an OpenAI Office in Canada",
       "date": "Tue, 22 Dec 2026 00:00:00 GMT",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
@@ -339,6 +269,24 @@
       "category": "Release",
       "source": "OpenAI News",
       "source_name": "openai"
+    },
+    {
+      "title": "AI Agents: The Next Evolution of Automation",
+      "url": "https://every.to/source-code/ai-agents",
+      "date": "2026-12-21T05:26:35.417Z",
+      "summary": "Understanding autonomous AI agents and their potential impact on software.",
+      "category": "Source Code",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "The Economics of AI: Costs, Benefits, and ROI",
+      "url": "https://every.to/context-window/ai-economics",
+      "date": "2026-12-20T05:26:35.417Z",
+      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     }
   ]
 }
