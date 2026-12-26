@@ -1,61 +1,64 @@
 {
   "source": "arXiv CS.AI",
   "source_url": "https://export.arxiv.org/rss/cs.AI",
-  "fetch_time": "2026-12-25T17:58:58.375Z",
+  "fetch_time": "2026-12-26T05:22:33.232Z",
   "articles": [
     {
-      "title": "(Why) Are AI Models Dishonest?",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1",
-      "url": "https://arxiv.org/abs/2612.37768",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward pass",
+      "url": "https://arxiv.org/abs/2612.39780",
       "category": [
         "cs.AI",
-        "cs.LG"
+        "q-bio.QM"
       ]
     },
     {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "category": [
-        "cs.AI",
-        "cs.SE"
-      ]
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "category": [
-        "cs.AI",
-        "cs.CR"
-      ]
-    },
-    {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions ",
-      "url": "https://arxiv.org/abs/2612.37875",
+      "title": "Safe Automated Research",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capa",
+      "url": "https://arxiv.org/abs/2612.39815",
       "category": "cs.AI"
     },
     {
-      "title": "Rethinking Abstraction in AI",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entail",
-      "url": "https://arxiv.org/abs/2612.37879",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "category": "cs.AI"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cache",
+      "url": "https://arxiv.org/abs/2612.39826",
       "category": [
         "cs.AI",
-        "cs.CL"
+        "cs.CV"
       ]
     },
     {
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal",
-      "url": "https://arxiv.org/abs/2612.37882",
-      "category": "cs.AI"
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmar",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "category": [
+        "cs.AI",
+        "cs.DC",
+        "cs.MA",
+        "cs.PF",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pa",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "category": [
+        "cs.AI",
+        "cond-mat.mtrl-sci"
+      ]
     }
   ],
   "status": "success",
