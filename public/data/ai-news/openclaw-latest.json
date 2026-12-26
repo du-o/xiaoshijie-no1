@@ -1,8 +1,69 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-26T05:22:39.854Z",
-  "articles": [],
-  "status": "error",
-  "error": "GitHub API 请求失败: 403"
+  "fetch_time": "2026-12-26T10:49:24.709Z",
+  "articles": [
+    {
+      "title": "openclaw 2026.12.24-beta.1",
+      "date": "2026-12-25T19:32:36Z",
+      "summary": "## 2026.12.24-beta.1\n\n### Highlights\n\n- If an upgrade fails, rolling back now preserves your chats and restores `HEARTBEAT.md`. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BO...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.1",
+      "downloadCount": 71
+    },
+    {
+      "title": "openclaw 2026.12.21",
+      "date": "2026-12-25T23:17:27Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.21\n\n3,361 commits · 1,894 pull requests · 157 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21",
+      "downloadCount": 976
+    },
+    {
+      "title": "openclaw 2026.12.21-beta.3",
+      "date": "2026-12-24T09:58:30Z",
+      "summary": "## 2026.12.21-beta.3\n\n### Highlights\n\n- Shell approvals stay tied to the program and script that run, and now also cover standalone assignments and arithmetic loops. (#230695) (#230699) (#230900) Than...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21-beta.3",
+      "downloadCount": 121
+    },
+    {
+      "title": "openclaw 2026.12.20",
+      "date": "2026-12-24T13:03:28Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.20\n\n171 commits · 156 pull requests · 67 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.20",
+      "downloadCount": 13671
+    },
+    {
+      "title": "openclaw 2026.12.21-beta.2",
+      "date": "2026-12-23T14:11:07Z",
+      "summary": "## 2026.12.21-beta.2\n\n### Highlights\n\n- If a failed upgrade rolls back after importing older chats, you can still read those chats on the previous version and keep them when you retry. Related #230341...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21-beta.2",
+      "downloadCount": 127
+    },
+    {
+      "title": "openclaw 2026.12.19",
+      "date": "2026-12-23T23:44:06Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.19\n\n295 commits · 273 pull requests · 98 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.19",
+      "downloadCount": 6402
+    }
+  ],
+  "status": "success",
+  "error": null
 }
