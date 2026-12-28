@@ -1,62 +1,197 @@
 {
-  "fetch_time": "2026-12-28T12:48:52.686Z",
+  "fetch_time": "2026-12-28T18:20:41.728Z",
   "total_count": 30,
   "sources_count": 6,
   "errors": null,
   "articles": [
     {
-      "title": "直真科技：公司算力服务重点面向大模型厂商、互联网厂商及电信运营商等客户进行拓展",
-      "date": "Mon, 28 Dec 2026 12:47:47 GMT",
-      "summary": "36氪获悉，直真科技发布投资者关系活动记录表，在客户结构方面，公司算力服务重点面向大模型厂商、互联网厂商及电信运营商等客户进行拓展，并围绕上述客户群体持续深化服务。在发展路径方面，公司目前坚持以内生式发展为主，聚焦自身具备优势的业务方向，暂无并购计划。如未来涉及并购重组等重大事项，公司将按照相关规定及时履行信息披露义务。",
-      "url": "https://36kr.com/newsflashes/4131870626670339?f=rss",
+      "title": "OpenSSH 10.7 释出",
+      "date": "Mon, 28 Dec 2026 15:54:00 GMT",
+      "summary": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并新增了对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。",
+      "url": "https://www.solidot.org/story?sid=86280",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "科学家识别蜜蜂食物中缺少的营养",
+      "date": "Mon, 28 Dec 2026 15:26:19 GMT",
+      "summary": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏蜜蜂所需的特定甾醇组合。研究团队通过基因工程改造了酵母菌 Yarrowia lipolytica，合成精确比例平衡的六种甾醇。实验显示，食用改良酵母的蜂群成功发育至蛹期的幼虫数量最高可达对照组蜂群的 15 倍。",
+      "url": "https://www.solidot.org/story?sid=86279",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
+      "date": "Mon, 28 Dec 2026 13:18:56 GMT",
+      "summary": "作者｜黄楠 编辑｜袁斯来 近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。 多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。 库卡中国工业自动化总经理高云对此解释，汽车等标准化赛道自动化成熟度高，但多品种小批量场景完全不同，“每个工件都要人拿着示教器编程，效率低，自动化投入的经济效益算不过来。”叠加风电轮毂、船舶构件这类大型铸件吊装转运难度大、成本高的痛点，进一步抬高了后处理自动化的落地门槛。 库卡中国工业自动化总经理高云（图源/企业） 基于这一现状，整套工作站依托移动平台，可以打破固定工位的空间约束，集成了重载机械臂、3D视觉模块、AARS物理信息AI系统、恒力打磨执行工具、移动承载平台及线缆支撑结构。 硬件层面搭载库卡KR210R2700‑2工业机器人，负载210公斤，工作半径270",
+      "url": "https://36kr.com/p/4131904196486665?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "光线传媒：董事兼高管侯俊因个人原因离任",
-      "date": "Mon, 28 Dec 2026 12:39:03 GMT",
-      "summary": "36氪获悉，光线传媒公告，公司近日收到侯俊提交的书面辞职报告，其因个人原因辞去公司董事、董事会秘书、投资总经理职务，辞职后不再担任公司及控股子公司任何职务，辞职自送达公司及董事会之日起生效。侯俊原定任期至第六届董事会任期届满之日止，其辞职不会导致公司董事会人数低于法定最低人数，不会影响公司董事会正常运作。在未正式聘任新的董事会秘书期间，暂由公司董事长兼总经理王长田代行董事会秘书职责，公司将尽快完成相关补选事宜。",
-      "url": "https://36kr.com/newsflashes/4131864751842818?f=rss",
+      "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+      "date": "Mon, 28 Dec 2026 13:18:23 GMT",
+      "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp 和 VibePhotosSqlPool.cpp。微软用 WinUI 3 重构了照片编辑器，但新的图库功能使用的仍然是 Edge WebView2。",
+      "url": "https://www.solidot.org/story?sid=86278",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "海辰储能助力千安时级长时储能构网型储能项目成功并网",
+      "date": "Mon, 28 Dec 2026 13:03:42 GMT",
+      "summary": "36氪获悉，近日，由海辰储能提供储能系统一体化解决方案的阿日善300MW/1200MWh独立储能电站顺利实现全面并网。项目重点搭配了搭载海辰储能∞Cell 1175Ah的∞Power 6.25MWh 4小时长时储能系统，全站采用100%构网型设计。作为全球首款量产的千安时级长时储能大电芯，1175Ah是海辰储能面向4小时长时储能场景专用设计的创新产品，此次项目并网进一步拓展了其在GWh级大型构网型储能场景中的规模化应用。",
+      "url": "https://36kr.com/newsflashes/4131897711355395?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
-      "date": "Mon, 28 Dec 2026 12:35:07 GMT",
-      "summary": "36氪获悉，秦川机床发布股票交易异常波动公告，公司目前主要从事工业机器人关节减速器相关产品的业务，暂未直接生产销售人形机器人关节产品。公司的机床产品及零部件产品在机器人领域的应用场景与已披露的《2026年半年度报告》相比，未发生重大变化。",
-      "url": "https://36kr.com/newsflashes/4131863767934721?f=rss",
+      "title": "热门中概股美股盘前集体走弱，哔哩哔哩跌超6%",
+      "date": "Mon, 28 Dec 2026 12:57:06 GMT",
+      "summary": "36氪获悉，热门中概股美股盘前集体走弱，截至发稿，哔哩哔哩跌超6%，小鹏集团、蔚来跌超4%，百度、理想汽车跌超3%，阿里巴巴跌超2%，拼多多、网易跌超1%。",
+      "url": "https://36kr.com/newsflashes/4131891228976644?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-      "date": "Mon, 28 Dec 2026 12:32:42 GMT",
-      "summary": "36氪获悉，*ST英飞公告，公司为执行重整计划转增的13.19亿股股票已全部转增完毕，总股本由11.99亿股增至25.17亿股。鉴于股权登记日（12月28日）股票停牌，收盘价按前一交易日（12月25日）4.94元/股计算，高于转增平均价2.87元/股，12月29日开盘参考价调整为3.85元/股。公司股票将于12月29日开市起复牌。",
-      "url": "https://36kr.com/newsflashes/4131858481096201?f=rss",
+      "title": "美股大型科技股盘前普跌，闪迪跌超4%",
+      "date": "Mon, 28 Dec 2026 12:51:56 GMT",
+      "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，闪迪、SK海力士跌超4%，美光科技跌超3%，英伟达跌超2%，Meta、谷歌、特斯拉跌超1%，亚马逊跌0.92%，微软跌0.79%。",
+      "url": "https://36kr.com/newsflashes/4131886146397697?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "ST如意澄清：截至目前，如意科技破产事项尚未确定重整投资人",
-      "date": "Mon, 28 Dec 2026 12:28:50 GMT",
-      "summary": "36氪获悉，ST如意公告，公司关注到网络平台出现关于控股股东及实际控制人变更、国资接盘等传闻。近期，债权人伊藤忠商以如意科技经人民法院强制执行无法清偿到期债务且明显缺乏清偿能力为由，向济宁高新区法院申请对如意科技进行破产清算；债权人济宁高新区开发建设投资有限责任公司以如意科技无法清偿到期债务，向济宁高新区法院申请对如意科技进行重整。截至本公告披露日，如意科技尚未收到法院破产清算及重整的相关裁定文件，本次申请尚在审查阶段，法院最终裁决如何均存在不确定性。目前，国有企业济宁高新区开发建设投资有限责任公司仅以债权人身份向法院申请如意科技重整。截至目前，如意科技破产事项尚未确定重整投资人。",
-      "url": "https://36kr.com/newsflashes/4131856485836294?f=rss",
+      "title": "科氪 | 同档最耐摔的手机，OPPO 正式发布新一代耐用传奇 A7 Ultra",
+      "date": "Mon, 28 Dec 2026 12:51:40 GMT",
+      "summary": "2026 年 12 月 24 日，中国 · 深圳 —— OPPO&nbsp;A&nbsp;系列再添一员，全新一代「耐用传奇」OPPO A7 Ultra&nbsp;正式发布。作为A系列史上最强一代，A7 Ultra 升级为全新超抗摔天穹架构，搭配超抗摔晶钻玻璃、超抗摔晶纤背板，实现正反都抗摔，并在万米高空投落挑战中创造新的吉尼斯世界纪录™。续航方面，搭载 OPPO 史上最大的 12000mAh 七年长寿大电池，以 95% 以上得电率把标称容量变成真正用得上的电量；设计方面通过 3D&nbsp;浮光工艺，呈现出&nbsp;Ultra&nbsp;级精致设计的 3D 雪花纹样；配合 OPPO 最潮影像玩法，为用户带来耐用、好用更好看的新一代耐用传奇。 官方图片 正反超抗摔 从容应对意外跌落 耐用是 A 系列的底色，针对日常脱手磕碰、跌落滚落等意外损坏场景，OPPO A7 Ultra 搭载全新超抗摔天穹架构，正面配置超抗摔晶钻玻璃，背面配备同档独有的超抗摔晶纤背板，正反超抗摔。整机完成 40000 次微跌、50 米土地跌落等严苛测试，花岗岩、水泥地面跌落均可从容应对，并在万米高空投落抗摔挑战中，",
+      "url": "https://36kr.com/p/4131885737567744?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "绿地控股：第三大股东上海城投12月24日～12月28日耗资2388万元增持2800万股，增持计划实施完毕",
-      "date": "Mon, 28 Dec 2026 12:23:02 GMT",
-      "summary": "36氪获悉，绿地控股公告，公司第三大股东上海城投（集团）有限公司增持计划已实施完毕。2026年12月24日～2026年12月28日，上海城投通过集中竞价交易方式累计增持公司股份2800万股，占公司总股本的0.20%，累计增持金额2387.5万元，已超增持计划下限。本次增持完成后，上海城投持股比例由20.55%增至20.75%。",
-      "url": "https://36kr.com/newsflashes/4131857727678213?f=rss",
+      "title": "华统股份：控股股东拟增持9000万元至1.8亿元",
+      "date": "Mon, 28 Dec 2026 12:49:20 GMT",
+      "summary": "36氪获悉，华统股份公告，公司控股股东华统集团计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于9000万元且不超过1.8亿元。",
+      "url": "https://36kr.com/newsflashes/4131883587577352?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
+    },
+    {
+      "title": "Claude Wrote M ost of an IRS App",
+      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app?utm_cta_source=newsletter_main_claude_wrote_most_of_an_irs_app_1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
+      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
+      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Vibe Check",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
+      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
+      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
+      "date": "2026-12-28T12:49:01.388Z",
+      "summary": "",
+      "category": "Every",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Gemini models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Quantum computing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Developer tools",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
+      "date": "2026-12-28T12:48:56.905Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
     },
     {
       "title": "人工钻石颠覆全球钻石行业",
@@ -84,141 +219,6 @@
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
-    },
-    {
-      "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
-      "date": "Mon, 28 Dec 2026 07:39:54 GMT",
-      "summary": "科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T 细胞能维持更长时间的活性，增殖速度更快，且能更有效锁定并攻击癌细胞。这种转化不一定需要进行基因改造。药物可诱导代谢转变，为未来癌症疗法开发提供了一条更具实际应用前景的途径。",
-      "url": "https://www.solidot.org/story?sid=86273",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "日本丙午年迷信如何在几十年后产生影响",
-      "date": "Mon, 28 Dec 2026 06:58:18 GMT",
-      "summary": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人上大学时会面临更低的竞争压力，他们普遍的教育水平会更高，教育水平和健康相关，因此他们的健康状况也会更好。",
-      "url": "https://www.solidot.org/story?sid=86272",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "Claude 客户端包含类木马的功能",
-      "date": "Mon, 28 Dec 2026 06:24:26 GMT",
-      "summary": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。Anthropic 工程师 Addy Osmani 通过社交媒体回应了这一发现，声称是针对部分 Claude Desktop 账号进行的测试，目的是帮助识别违反其政策的账号农场以及转售 Claude 访问权限的账号。他表示该功能没有读取用户的聊天记录，该测试目前已经关闭。",
-      "url": "https://www.solidot.org/story?sid=86271",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "Claude Wrote M ost of an IRS App",
-      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app?utm_cta_source=newsletter_main_claude_wrote_most_of_an_irs_app_1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
-      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
-      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Vibe Check",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
-      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
-      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Article",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
-      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
-      "date": "2026-12-28T05:41:31.767Z",
-      "summary": "",
-      "category": "Every",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Skip to main content",
-      "url": "https://blog.google/#jump-content",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Google",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Google Labs",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Gemini models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Quantum computing",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
-    },
-    {
-      "title": "Developer tools",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
-      "date": "2026-12-28T05:41:26.356Z",
-      "summary": "",
-      "category": "Innovation & AI",
-      "source": "Google Blog",
-      "source_name": "google-blog"
     },
     {
       "title": "Animating worlds",
