@@ -1,8 +1,18 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-27T17:32:07.219Z",
+  "fetch_time": "2026-12-28T05:41:33.093Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.22",
+      "date": "2026-12-28T05:32:38Z",
+      "summary": "## 2026.12.22\n\n### Highlights\n\n- Long chats keep their first message when summarized, and forks preserve the rewritten history. (#232860) (#232837) Thanks @daniel-lxs.\n- Codex chats can continue after...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.22",
+      "downloadCount": 4
+    },
     {
       "title": "openclaw 2026.12.24-beta.1",
       "date": "2026-12-25T19:32:36Z",
@@ -11,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24-beta.1",
-      "downloadCount": 137
+      "downloadCount": 143
     },
     {
       "title": "openclaw 2026.12.21",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21",
-      "downloadCount": 7473
+      "downloadCount": 12008
     },
     {
       "title": "openclaw 2026.12.21-beta.3",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.20",
-      "downloadCount": 17863
+      "downloadCount": 17951
     },
     {
       "title": "openclaw 2026.12.21-beta.2",
@@ -52,16 +62,6 @@
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21-beta.2",
       "downloadCount": 131
-    },
-    {
-      "title": "openclaw 2026.12.19",
-      "date": "2026-12-23T23:44:06Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.19\n\n295 commits · 273 pull requests · 98 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.19",
-      "downloadCount": 6474
     }
   ],
   "status": "success",
