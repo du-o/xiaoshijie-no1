@@ -1,17 +1,37 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-28T18:20:44.703Z",
+  "fetch_time": "2026-12-28T21:44:33.879Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.24-beta.3",
+      "date": "2026-12-28T20:38:42Z",
+      "summary": "## 2026.12.24-beta.3\n\n### Highlights\n\n- On a shared Gateway, reconnecting clears the previous account’s saved chats and New Session shows only your own recent sessions. Fixes #233714. (#233776) (#1787...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.3",
+      "downloadCount": 19
+    },
+    {
+      "title": "openclaw 2026.12.24-beta.2",
+      "date": "2026-12-28T19:23:37Z",
+      "summary": "## 2026.12.24-beta.2\n\n### Highlights\n\n- Device chats keep unsaved files for recovery if the Gateway stops or an update interrupts a command. (#232076) (#232378) Thanks @daniel-lxs.\n- Long chats can re...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.2",
+      "downloadCount": 38
+    },
     {
       "title": "openclaw 2026.12.22",
       "date": "2026-12-28T05:32:38Z",
-      "summary": "## 2026.12.22\n\n### Highlights\n\n- Long chats keep their first message when summarized, and forks preserve the rewritten history. (#232860) (#232837) Thanks @daniel-lxs.\n- Codex chats can continue after...",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.22\n\n292 commits · 259 pull requests · 82 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.22",
-      "downloadCount": 2689
+      "downloadCount": 3267
     },
     {
       "title": "openclaw 2026.12.24-beta.1",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24-beta.1",
-      "downloadCount": 148
+      "downloadCount": 150
     },
     {
       "title": "openclaw 2026.12.21",
@@ -31,37 +51,17 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.21",
-      "downloadCount": 15245
+      "downloadCount": 15806
     },
     {
-      "title": "openclaw 2026.12.21-beta.3",
-      "date": "2026-12-24T09:58:30Z",
-      "summary": "## 2026.12.21-beta.3\n\n### Highlights\n\n- Shell approvals stay tied to the program and script that run, and now also cover standalone assignments and arithmetic loops. (#230695) (#230699) (#230900) Than...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3",
+      "title": "openclaw 2026.11.35",
+      "date": "2026-12-28T20:28:40Z",
+      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and perfor...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35",
       "category": "Release",
       "author": "github-actions[bot]",
-      "tagName": "v2026.12.21-beta.3",
-      "downloadCount": 135
-    },
-    {
-      "title": "openclaw 2026.12.20",
-      "date": "2026-12-24T13:03:28Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.20\n\n171 commits · 156 pull requests · 67 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.20",
-      "downloadCount": 18029
-    },
-    {
-      "title": "openclaw 2026.12.21-beta.2",
-      "date": "2026-12-23T14:11:07Z",
-      "summary": "## 2026.12.21-beta.2\n\n### Highlights\n\n- If a failed upgrade rolls back after importing older chats, you can still read those chats on the previous version and keep them when you retry. Related #230341...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.21-beta.2",
-      "downloadCount": 131
+      "tagName": "v2026.11.35",
+      "downloadCount": 16
     }
   ],
   "status": "success",
