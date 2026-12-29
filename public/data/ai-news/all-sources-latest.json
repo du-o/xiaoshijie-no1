@@ -1,64 +1,206 @@
 {
-  "fetch_time": "2026-12-29T12:00:42.940Z",
-  "total_count": 24,
+  "fetch_time": "2026-12-29T16:05:47.451Z",
+  "total_count": 30,
   "sources_count": 6,
-  "errors": [
-    "google-blog: Fetch error: HTTP 401"
-  ],
+  "errors": null,
   "articles": [
     {
-      "title": "启明星辰：AI安全业务尚处于起步阶段，相关业务收入占比较小",
-      "date": "Tue, 29 Dec 2026 11:59:29 GMT",
-      "summary": "36氪获悉，启明星辰发布异动公告，公司注意到近期媒体报道称人工智能工具被用于网络攻击，引发市场对网络与数据安全风险的讨论，网络安全相关板块关注度随之提升。公司围绕“AI赋能安全”与“AI应用及智能体安全”两条主线开展产品布局和场景化落地，部分产品已在运营商、金融、能源、政务等行业形成应用案例。公司的AI安全业务尚处于起步阶段，相关业务收入占公司营业收入的比例较小，预计不会对公司当期经营业绩产生重大影响。",
-      "url": "https://36kr.com/newsflashes/4133213017040646?f=rss",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "date": "Tue, 29 Dec 2026 15:02:49 GMT",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+      "url": "https://www.solidot.org/story?sid=86291",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "中国在 2026 年完成 99 次发射",
+      "date": "Tue, 29 Dec 2026 14:45:10 GMT",
+      "summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，有效提升中国进出太空的能力。",
+      "url": "https://www.solidot.org/story?sid=86290",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+      "date": "Tue, 29 Dec 2026 13:16:11 GMT",
+      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19 日之间的 13,743 篇评论文章的分析显示：5.5% 的文章被标记为 AI 或混合（如用 AI 润色），352 篇文章完全由 AI 生成，其中包括 Druckenmiller 的专栏文章。标记为 AI 的比例从 2025 年秋季的 2.1% 上升至 2026 年春季的 4.2%，但近几个月有所下降。《华尔街日报》被标记为完全由 AI 生成的评论文章数量最多，高达 148 篇，占 352 篇的 ",
+      "url": "https://www.solidot.org/story?sid=86289",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "香港完成首次2吨级eVTOL公开飞行",
+      "date": "Tue, 29 Dec 2026 12:59:11 GMT",
+      "summary": "峰飞航空V2000CG凯瑞鸥在香港梅窝完成公开飞行演示。这是香港首次2吨级无人驾驶eVTOL航空器公开飞行展示，也是香港特区政府“监管沙盒X”试点项目取得的又一阶段性进展。（界面）",
+      "url": "https://36kr.com/newsflashes/4133308851086848?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "建元信托接手威马汽车旗下亚太智能科技公司",
-      "date": "Tue, 29 Dec 2026 11:52:54 GMT",
-      "summary": "36氪获悉，天眼查App显示，近日，威马亚太智能科技（广州）有限公司发生工商变更，原股东威马智慧出行科技（上海）股份有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司、晖马合远新能源汽车销售（厦门）有限公司、威马新能源汽车零部件（苏州）有限公司。",
-      "url": "https://36kr.com/newsflashes/4133211433494025?f=rss",
+      "title": "TCL中环：子公司拟82亿元投建合肥集成电路用半导体大硅片项目",
+      "date": "Tue, 29 Dec 2026 12:57:32 GMT",
+      "summary": "36氪获悉，TCL中环公告，公司控股子公司中环领先拟与合肥经开区管委会签署投资协议，在合肥实施集成电路用半导体大硅片项目，投资总额约82亿元，主要生产12英寸集成电路用硅单晶抛光片及外延片，适用于逻辑芯片、闪存芯片、动态随机存储芯片、图像传感器、显示驱动芯片、高端封装等领域。规划12英寸抛光片40万片/月、外延片20万片/月产能。中环领先拟与合肥建投、合肥海恒共同设立合资公司作为项目实施主体，注册资本31亿元，其中中环领先出资17亿元持股54.84%，合肥建投、合肥海恒各出资7亿元各持股22.58%。该投资事项与前期深圳项目累计投资金额超过公司最近一期经审计净资产的50%，尚需提交股东会审议。",
+      "url": "https://36kr.com/newsflashes/4133307227006469?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "乘联分会崔东树：2027年汽车“两新”政策支持力度最高，对车市形成有效托底",
-      "date": "Tue, 29 Dec 2026 11:50:42 GMT",
-      "summary": "针对两部门今日发布的“2027年消费品以旧换新政策”，中国汽车流通协会乘联分会负责人崔东树向财联社记者表示，“新政”突出分层激励、精准发力，兼顾汽车大宗消费、民生安全与绿色低碳转型。汽车政策力度最强，区分报废、置换、新购三档梯度补贴，报废更新支持力度最高，有利于加速老旧乘用车、皮卡出清，拉动新能源汽车存量置换需求，对当前偏弱的汽车市场形成有力托底。（财联社）",
-      "url": "https://36kr.com/newsflashes/4133241529656841?f=rss",
+      "title": "美国监管部门升级特斯拉电子门把手调查，涉约370万辆车",
+      "date": "Tue, 29 Dec 2026 12:56:46 GMT",
+      "summary": "美国国家公路交通安全管理局（NHTSA）推进对特斯拉电子门把手的调查。在收到更多相关投诉——门把手失效、可能困住车内人员后，调查范围扩大至更多车型。NHTSA周二表示，目前一共收到34起投诉，其中29起称发生人员被困；涉及车辆约370万辆，涵盖Model S、Model X、Model 3、Model Y以及Cybertruck。而启动初步评估时，投诉数量为23起，其中22起涉及人员被困。NHTSA称，本次调查升级为工程分析，以进一步判断问题影响范围以及潜在安全风险。扩大后的调查覆盖所有配备外部电子门把手、且外部没有可手动应急机械解锁装置的特斯拉车型。（新浪财经）",
+      "url": "https://36kr.com/newsflashes/4133306481616392?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "新兴装备：控股股东拟公开征集转让20.58%股份，控制权或变更",
-      "date": "Tue, 29 Dec 2026 11:49:14 GMT",
-      "summary": "36氪获悉，新兴装备公告，公司控股股东长安汇通集团有限责任公司拟通过公开征集方式转让所持公司24,153,300股股份，占总股本的20.58%，转让完成后长安汇通将不再持有公司股份。该事项可能导致公司控股股东及实际控制人发生变更。",
-      "url": "https://36kr.com/newsflashes/4133209823094531?f=rss",
+      "title": "热门中概股美股盘前涨跌不一，小鹏集团涨超3%",
+      "date": "Tue, 29 Dec 2026 12:55:13 GMT",
+      "summary": "36氪获悉，热门中概股美股盘前涨跌不一，截至发稿，哔哩哔哩跌0.73%，京东跌0.44%，阿里巴巴跌0.21%，百度跌0.11%，拼多多跌0.16%，小鹏集团��超3%，蔚来涨超2%，网易、理想汽车涨超1%。",
+      "url": "https://36kr.com/newsflashes/4133304957101573?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "永信至诚：实际控制人、董事长蔡晶晶被留置",
-      "date": "Tue, 29 Dec 2026 11:45:49 GMT",
-      "summary": "36氪获悉，永信至诚公告，公司近日收到相关监察机关通知，公司实际控制人、董事长蔡晶晶被有关监察机关留置。公司控制权未发生变化，其他董事和高级管理人员均正常履职，生产经营管理情况正常，上述事项不会对公司生产经营管理产生重大影响。",
-      "url": "https://36kr.com/newsflashes/4133236729046529?f=rss",
+      "title": "粤电力A：拟定增募资不超50亿元，用于汕尾电厂扩建等项目",
+      "date": "Tue, 29 Dec 2026 12:54:56 GMT",
+      "summary": "36氪获悉，粤电力A公告，公司拟向特定对象发行A股股票，募集资金总额不超过50亿元，扣除发行费用后拟用于汕尾电厂二期5、6号机组（2×1000MW）扩建工程项目（拟投入35亿元）及补充流动资金（15亿元）。汕尾电厂二期项目总投资79.42亿元，建设两台1000MW超超临界燃煤发电机组，建设期30个月。公司表示，本次募资有利于优化电源结构、增强资本实力及盈利能力。",
+      "url": "https://36kr.com/newsflashes/4133291999798793?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
     },
     {
-      "title": "新增41家机构入围基金投顾业务试点",
-      "date": "Tue, 29 Dec 2026 11:45:31 GMT",
-      "summary": "12月29日，多家证券公司、基金公司、独立销售机构收到入围第三批基金投资顾问业务试点的通知。据统计，共41家入围，包括广发证券、长江证券等24家证券公司，大成基金、兴业基金等15家基金公司，以及天天基金、雪球基金2���独立基金销售机构。基金投顾业务就是具备资质的机构接受客户委托按照约定向客户提供基金投资建议，并且可以代客户执行基金申购、赎回、转换等交易操作的业务。（证券日报）",
-      "url": "https://36kr.com/newsflashes/4133226001065475?f=rss",
+      "title": "拒绝退休的 NetBSD",
+      "date": "Tue, 29 Dec 2026 12:53:21 GMT",
+      "summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。不同的处理器采用不同的字节排列顺序，以不同的方式处理内存，通过不同的接口与外围设备通信。NetBSD 对内核进行合理的组织，使文件系统、网络等通用服务代码能在不同平台之间共享，而与具体架构相关的部分负责处理计算机自身的特殊性。NetBSD 宽松的授权让它对需要在其产品底层使用系统软件的制造商极具吸引力。索尼 PS3、PS4 和 PS5 都使用了多种 NetBSD 组件，其中包括 UDF 文件系统驱动。",
+      "url": "https://www.solidot.org/story?sid=86288",
+      "category": "",
+      "source": "Solidot",
+      "source_name": "solidot"
+    },
+    {
+      "title": "美股大型科技股盘前多数走弱，亚马逊跌0.32%",
+      "date": "Tue, 29 Dec 2026 12:50:49 GMT",
+      "summary": "36氪获悉，美股大型科技股盘前多数走弱，截至发稿，亚马逊跌0.32%，Meta跌0.21%，谷歌跌0.16%，英伟达跌0.12%，特斯拉跌0.11%，微软涨0.32%，苹果涨0.04%。",
+      "url": "https://36kr.com/newsflashes/4133300632790535?f=rss",
       "category": "",
       "source": "36氪",
       "source_name": "36kr"
+    },
+    {
+      "title": "Claude Wrote M ost of an IRS App",
+      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app?utm_cta_source=newsletter_main_claude_wrote_most_of_an_irs_app_1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
+      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
+      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Vibe Check",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
+      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "How to F ine-tune Your Own Model Step-by-step instructions for training a small model to make your product more accurate, faster, and cheaper to run",
+      "url": "https://every.to/guides/how-to-fine-tune-your-own-model?utm_cta_source=newsletter_main_how_to_fine_tune_your_own_modelstep_by_step_instructions_for_training_a_small_model_to_make_your_pro_1",
+      "date": "2026-12-29T12:00:51.889Z",
+      "summary": "",
+      "category": "Every",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Gemini models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Quantum computing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Developer tools",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
+      "date": "2026-12-29T12:00:46.711Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
     },
     {
       "title": "LinkedIn 变成约会平台",
@@ -77,96 +219,6 @@
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
-    },
-    {
-      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长 ",
-      "date": "Tue, 29 Dec 2026 08:51:39 GMT",
-      "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要长达 14 天才能恢复正常。",
-      "url": "https://www.solidot.org/story?sid=86284",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "MIT 工程师将塑料垃圾变成食品原料",
-      "date": "Tue, 29 Dec 2026 07:29:34 GMT",
-      "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细胞后，会参与柠檬酸循环，为细胞提供能量，并转化为合成其他分子的基础原料。团队通过引入不同基因调控细菌代谢，使其能够生产特定营养物质。团队进一步将经过改造的细菌及其营养产物与燕麦、糖等成分混合，制成可食用蛋白棒。不过，该细菌目前尚未获准作为食品原料使用，相关产品进入食品领域前还需经过严格的安全评估，并去除塑料中的染料、重金属等杂质。",
-      "url": "https://www.solidot.org/story?sid=86283",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "The State of AI: A Look at What's Next",
-      "url": "https://every.to/p/the-state-of-ai",
-      "date": "2026-12-29T06:41:01.303Z",
-      "summary": "An in-depth analysis of the current AI landscape and future trends.",
-      "category": "AI Analysis",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Linux Man pages 再次因缺乏资金停止维护",
-      "date": "Tue, 29 Dec 2026 06:04:36 GMT",
-      "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。",
-      "url": "https://www.solidot.org/story?sid=86282",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-      "date": "Tue, 29 Dec 2026 05:37:33 GMT",
-      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。",
-      "url": "https://www.solidot.org/story?sid=86281",
-      "category": "",
-      "source": "Solidot",
-      "source_name": "solidot"
-    },
-    {
-      "title": "How Startups Are Using AI to Disrupt Industries",
-      "url": "https://every.to/source-code/ai-startups",
-      "date": "2026-12-28T06:41:01.303Z",
-      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
-      "category": "Source Code",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "The Future of Work in an AI-Driven World",
-      "url": "https://every.to/context-window/future-of-work",
-      "date": "2026-12-27T06:41:01.303Z",
-      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Building AI Products: Lessons from the Trenches",
-      "url": "https://every.to/p/building-ai-products",
-      "date": "2026-12-26T06:41:01.303Z",
-      "summary": "Practical insights from builders creating AI-powered products.",
-      "category": "Product",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "AI Agents: The Next Evolution of Automation",
-      "url": "https://every.to/source-code/ai-agents",
-      "date": "2026-12-25T06:41:01.303Z",
-      "summary": "Understanding autonomous AI agents and their potential impact on software.",
-      "category": "Source Code",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "The Economics of AI: Costs, Benefits, and ROI",
-      "url": "https://every.to/context-window/ai-economics",
-      "date": "2026-12-24T06:41:01.303Z",
-      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
     },
     {
       "title": "Animating worlds",
