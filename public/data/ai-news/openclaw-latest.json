@@ -1,8 +1,69 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-30T15:40:54.406Z",
-  "articles": [],
-  "status": "error",
-  "error": "GitHub API 请求失败: 403"
+  "fetch_time": "2026-12-30T18:46:21.425Z",
+  "articles": [
+    {
+      "title": "openclaw 2026.12.23",
+      "date": "2026-12-29T06:20:53Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.23\n\n209 commits · 183 pull requests · 69 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.23",
+      "downloadCount": 15796
+    },
+    {
+      "title": "openclaw 2026.12.24-beta.3",
+      "date": "2026-12-28T20:38:42Z",
+      "summary": "## 2026.12.24-beta.3\n\n### Highlights\n\n- On a shared Gateway, reconnecting clears the previous account’s saved chats and New Session shows only your own recent sessions. Fixes #233714. (#233776) (#1787...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.3",
+      "downloadCount": 343
+    },
+    {
+      "title": "openclaw 2026.12.24-beta.2",
+      "date": "2026-12-28T19:23:37Z",
+      "summary": "## 2026.12.24-beta.2\n\n### Highlights\n\n- Device chats keep unsaved files for recovery if the Gateway stops or an update interrupts a command. (#232076) (#232378) Thanks @daniel-lxs.\n- Long chats can re...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.2",
+      "downloadCount": 318
+    },
+    {
+      "title": "openclaw 2026.12.22",
+      "date": "2026-12-28T05:32:38Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.22\n\n292 commits · 259 pull requests · 82 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.22",
+      "downloadCount": 6756
+    },
+    {
+      "title": "openclaw 2026.12.24-beta.1",
+      "date": "2026-12-25T19:32:36Z",
+      "summary": "## 2026.12.24-beta.1\n\n### Highlights\n\n- If an upgrade fails, rolling back now preserves your chats and restores `HEARTBEAT.md`. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BO...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.24-beta.1",
+      "downloadCount": 187
+    },
+    {
+      "title": "openclaw 2026.12.21",
+      "date": "2026-12-25T23:17:27Z",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.21\n\n3,361 commits · 1,894 pull requests · 157 contributors\n\n### Changes included in this release\n\nThe release notes and changelog co...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.21",
+      "downloadCount": 16402
+    }
+  ],
+  "status": "success",
+  "error": null
 }
