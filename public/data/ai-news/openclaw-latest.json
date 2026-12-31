@@ -1,8 +1,18 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-31T11:56:53.024Z",
+  "fetch_time": "2026-12-31T15:54:02.891Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.25",
+      "date": "2026-12-31T12:40:34Z",
+      "summary": "## 2026.12.25\n\n### Highlights\n\n- Completed answers survive a Gateway restart during delivery or a failed summary after a CLI reply. (#235422) (#235367) (Related #235316) Thanks @daniel-lxs, @stealthyb...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.25",
+      "downloadCount": 524
+    },
     {
       "title": "openclaw 2026.12.24",
       "date": "2026-12-31T04:12:57Z",
@@ -11,7 +21,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24",
-      "downloadCount": 3383
+      "downloadCount": 4891
     },
     {
       "title": "openclaw 2026.12.23",
@@ -21,7 +31,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.23",
-      "downloadCount": 19082
+      "downloadCount": 19158
     },
     {
       "title": "openclaw 2026.12.24-beta.3",
@@ -31,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24-beta.3",
-      "downloadCount": 392
+      "downloadCount": 401
     },
     {
       "title": "openclaw 2026.12.24-beta.2",
@@ -41,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24-beta.2",
-      "downloadCount": 382
+      "downloadCount": 401
     },
     {
       "title": "openclaw 2026.12.22",
@@ -51,17 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.22",
-      "downloadCount": 6934
-    },
-    {
-      "title": "openclaw 2026.12.24-beta.1",
-      "date": "2026-12-25T19:32:36Z",
-      "summary": "## 2026.12.24-beta.1\n\n### Highlights\n\n- If an upgrade fails, rolling back now preserves your chats and restores `HEARTBEAT.md`. (#230670) (#214099) (Related #230341) Thanks @RomneyDa, @daniel-lxs, @BO...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.24-beta.1",
-      "downloadCount": 192
+      "downloadCount": 6966
     }
   ],
   "status": "success",
