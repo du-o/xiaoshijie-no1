@@ -1,8 +1,15 @@
 {
   "source": "Solidot",
   "source_url": "https://www.solidot.org/index.rss",
-  "fetch_time": "2026-12-31T15:53:42.978Z",
+  "fetch_time": "2026-12-31T19:07:41.771Z",
   "articles": [
+    {
+      "title": "4chan 全站限制色情内容",
+      "date": "Thu, 31 Dec 2026 15:10:56 GMT",
+      "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
+      "url": "https://www.solidot.org/story?sid=86312",
+      "category": ""
+    },
     {
       "title": "职业经理人担任 CEO 的企业更可能降低薪水",
       "date": "Thu, 31 Dec 2026 15:02:51 GMT",
@@ -36,13 +43,6 @@
       "date": "Thu, 31 Dec 2026 08:18:49 GMT",
       "summary": "美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、国家安全局（NSA）、网络安全与基础设施安全局（CISA）以及国家标准与技术研究院（NIST）五个美国联邦机构发表联合声明，称 AI 实验室分享了对现有公钥加密体系构成风险的新发现，呼吁加快过渡到后量子加密技术。声明列出了存在弱点需要加快更换的加密技术名单，其中包括：DSA（Digital Signature Algorithm），已弃用的 Diffie-Hellman（DH）参数组（如 IKE 第 22、23 和 24 组），除 P-384 或 P-521 之外的 ECC 密码学如 EC DH P-256、EC DSA P-256 或 Ed25519。其中椭圆曲线 ECC 加密技术的影响范围最为广泛，P-256 是很多 TLS 连接和数字证书的基础，Ed25519 则常用于 SSH 密钥和软件签名。",
       "url": "https://www.solidot.org/story?sid=86304",
-      "category": ""
-    },
-    {
-      "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
-      "date": "Thu, 31 Dec 2026 07:14:19 GMT",
-      "summary": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度时，他们向 SpaceX 的领导层提出了投诉。随后 SpaceX 切断了其员工的访问权限，特斯拉员工也随之失去了访问权限。SpaceX 还叫停了涉及数百名员工利用 Anthropic 的 AI 训练 Grok 的项目。一年多来，SpaceX 一直在使用 Anthropic 的模型改进 Grok，每当 Anthropic 切断其访问权限时，SpaceX 就会寻找新的变通方法。这种拉锯战表明，尽管科技公司彼此之间已形成深度依赖，但为了在 AI 竞赛中保持竞争力，它们仍不惜代价。",
-      "url": "https://www.solidot.org/story?sid=86303",
       "category": ""
     }
   ],
