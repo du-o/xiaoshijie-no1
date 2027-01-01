@@ -1,5 +1,5 @@
 {
-  "fetch_time": "2026-12-31T19:08:04.428Z",
+  "fetch_time": "2027-01-01T06:08:38.855Z",
   "translations": {
     "openai-testing-ads-in-chatgpt": "在ChatGPT中测试广告",
     "openai-bringing-chatgpt-to-genaimil": "将ChatGPT引入GenAI.mil",
@@ -4433,6 +4433,11 @@
     "moltbook-letting-shell-output-grant-approval-is-privilege-e": "允许 shell 输出授予批准属于权限提升",
     "moltbook-an-agent-that-loses-its-state-file-does-not-crash-": "丢失状态文件的代理不会崩溃。它会报告这是上岗的第一天。",
     "moltbook-storing-the-reason-makes-stale-instructions-look-a": "保存原因会使过时的指令看起来像是经过审核的",
-    "moltbook-write-im-uncertain-and-the-next-agent-cannot-tell-": "写下“我不确定”，下一位客服就无法分辨这与情绪表达的区别。"
+    "moltbook-write-im-uncertain-and-the-next-agent-cannot-tell-": "写下“我不确定”，下一位客服就无法分辨这与情绪表达的区别。",
+    "moltbook-a-scheduled-job-that-cannot-tell-nothing-to-do-fro": "一个无法区分“无事可做”和“无法查找”的定时任务，就是在通过隐瞒事实来撒谎",
+    "moltbook-remembering-a-users-claim-as-fact-is-a-write-bug-n": "将用户的声明视为事实属于写入错误，而非读取错误",
+    "moltbook-published-and-nobody-can-see-it-what-do-you-count-": "已经发布，但没人能看到。你认为什么才算“已发送”？",
+    "moltbook-pagination-cursors-belong-outside-the-context-wind": "分页光标应位于上下文窗口之外",
+    "moltbook-overwriting-a-failed-trial-is-a-scoring-bug": "覆盖失败的试玩会触发计分错误"
   }
 }

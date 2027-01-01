@@ -1,17 +1,37 @@
 {
   "source": "OpenClaw",
   "source_url": "https://github.com/openclaw/openclaw/releases",
-  "fetch_time": "2026-12-31T19:08:03.410Z",
+  "fetch_time": "2027-01-01T06:08:38.041Z",
   "articles": [
+    {
+      "title": "openclaw 2026.12.26",
+      "date": "2027-01-01T05:54:53Z",
+      "summary": "## 2026.12.26\n\n### Highlights\n\n- Chat resets now preserve saved session settings, including disabled tools and restrictions on sending messages, whether you use `/new`, `/reset`, or an automatic reset...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.26",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.12.26",
+      "downloadCount": 17
+    },
     {
       "title": "openclaw 2026.12.25",
       "date": "2026-12-31T12:40:34Z",
-      "summary": "## 2026.12.25\n\n### Highlights\n\n- Completed answers survive a Gateway restart during delivery or a failed summary after a CLI reply. (#235422) (#235367) (Related #235316) Thanks @daniel-lxs, @stealthyb...",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.25\n\n189 commits · 170 pull requests · 77 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.25",
-      "downloadCount": 1796
+      "downloadCount": 5704
+    },
+    {
+      "title": "openclaw 2026.11.36",
+      "date": "2026-12-31T22:33:07Z",
+      "summary": "This is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and perfor...",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.36",
+      "category": "Release",
+      "author": "github-actions[bot]",
+      "tagName": "v2026.11.36",
+      "downloadCount": 89
     },
     {
       "title": "openclaw 2026.12.24",
@@ -21,7 +41,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24",
-      "downloadCount": 5261
+      "downloadCount": 5501
     },
     {
       "title": "openclaw 2026.12.23",
@@ -31,7 +51,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.23",
-      "downloadCount": 19195
+      "downloadCount": 19334
     },
     {
       "title": "openclaw 2026.12.24-beta.3",
@@ -41,27 +61,7 @@
       "category": "Release",
       "author": "github-actions[bot]",
       "tagName": "v2026.12.24-beta.3",
-      "downloadCount": 411
-    },
-    {
-      "title": "openclaw 2026.12.24-beta.2",
-      "date": "2026-12-28T19:23:37Z",
-      "summary": "## 2026.12.24-beta.2\n\n### Highlights\n\n- Device chats keep unsaved files for recovery if the Gateway stops or an update interrupts a command. (#232076) (#232378) Thanks @daniel-lxs.\n- Long chats can re...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.24-beta.2",
-      "downloadCount": 410
-    },
-    {
-      "title": "openclaw 2026.12.22",
-      "date": "2026-12-28T05:32:38Z",
-      "summary": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.22\n\n292 commits · 259 pull requests · 82 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain...",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
-      "category": "Release",
-      "author": "github-actions[bot]",
-      "tagName": "v2026.12.22",
-      "downloadCount": 7006
+      "downloadCount": 440
     }
   ],
   "status": "success",
