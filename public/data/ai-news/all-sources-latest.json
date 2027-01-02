@@ -1,37 +1,237 @@
 {
-  "fetch_time": "2027-01-01T19:07:30.853Z",
-  "total_count": 24,
+  "fetch_time": "2027-01-02T05:38:13.876Z",
+  "total_count": 36,
   "sources_count": 6,
-  "errors": [
-    "google-blog: Fetch error: HTTP 401"
-  ],
+  "errors": null,
   "articles": [
     {
-      "title": "The State of AI: A Look at What's Next",
-      "url": "https://every.to/p/the-state-of-ai",
-      "date": "2027-01-01T16:14:32.707Z",
-      "summary": "An in-depth analysis of the current AI landscape and future trends.",
-      "category": "AI Analysis",
+      "title": "上海南港2026年国产储能柜出口量首破1000台",
+      "date": "Sat, 02 Jan 2027 05:26:48 GMT",
+      "summary": "1月2日消息，据上海临港，2026年12月31日，190台阳光电源储能柜在上海南港码头装上“天寿轮”发往阿曼。至此，该码头2026年累计出口国产储能柜1008台，年度出口量首次突破1000台。",
+      "url": "https://36kr.com/newsflashes/4138435188844288?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the ",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "category": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experimen",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished suppl",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "category": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IT",
+        "cs.LG",
+        "math.IT"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language ",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factor",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "category": "cs.AI",
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "date": "Sat, 02 Jan 2027 05:00:00 GMT",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that de",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "category": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DL"
+      ],
+      "source": "arXiv CS.AI",
+      "source_name": "arxiv"
+    },
+    {
+      "title": "元旦假期首日 全国铁路发送旅客1724万人次",
+      "date": "Sat, 02 Jan 2027 04:58:55 GMT",
+      "summary": "昨天（1月1日），全国铁路发送旅客1724万人次，北京至郑州、济南，武汉至长沙等热门区间客流相对集中。今天，全国铁路预计发送旅客1251万人次，计划加开旅客列车1264列。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4138433296819714?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+      "date": "Sat, 02 Jan 2027 04:37:22 GMT",
+      "summary": "美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生重大安全事件后，必须在72小时内向州政府报告，同时还需公开模型安全框架，并定期开展灾难性风险评估。（财联社）",
+      "url": "https://36kr.com/newsflashes/4138371430835976?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "艺感科技撤回创业板IPO，原拟募资9.51亿元",
+      "date": "Sat, 02 Jan 2027 04:19:00 GMT",
+      "summary": "1月1日，据深交所披露的信息，因深圳市艺感科技股份有限公司(简称“艺感科技”)、保荐人广发证券撤回发行上市申请，深交所决定终止其创业板发行上市审核。（每经网）",
+      "url": "https://36kr.com/newsflashes/4138368917399042?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "元旦假期首日，湖南接待游客760.49万人次",
+      "date": "Sat, 02 Jan 2027 03:58:03 GMT",
+      "summary": "据湖南日报，1月1日晚，湖南省文旅厅公布假期第一天全省文旅市场数据：全省当日接待游客760.49万人次，其中外省游客84.11万人次，占比为11.06%;本省游客676.38万人次，占比为88.94%。",
+      "url": "https://36kr.com/newsflashes/4138357365974786?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "厦门港刷新单航次最大批量新能源汽车海运出口纪录",
+      "date": "Sat, 02 Jan 2027 03:40:37 GMT",
+      "summary": "1月1日晚，滚装船“安吉吉盛”轮装载6663辆汽车1月1日晚从厦门港启程出口欧洲，其中新能源汽车达6619辆，刷新厦门口岸单航次最大批量新能源汽车海运出口纪录，迎来新年“开门红”。（央视新闻）",
+      "url": "https://36kr.com/newsflashes/4138353490388485?f=rss",
+      "category": "",
+      "source": "36氪",
+      "source_name": "36kr"
+    },
+    {
+      "title": "The AI P redictions Dan Shipper Got Wrong (And Right) in 2026 Natalia Quintero takes stock of his calls on agent-native software, Cursor, and AI writing",
+      "url": "https://every.to/podcast/the-ai-predictions-dan-shipper-got-wrong-and-right-in-2026?utm_cta_source=newsletter_main_the_ai_predictions_dan_shipper_got_wrong_and_right_in_2026natalia_quintero_takes_stock_of_his_calls__1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Podcast",
       "source": "Every.to",
       "source_name": "every"
     },
     {
-      "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
-      "date": "Fri, 01 Jan 2027 16:08:32 GMT",
-      "summary": "文&nbsp;|&nbsp;樊舒琪&nbsp;编辑&nbsp;|&nbsp;李勤 36氪从多位产业人士处了解到，华为与上汽集团的合作的鸿蒙智行品牌—尚界将有所调整，双方将采用轻量化的模式合作。 与问界的调整类似，未来尚界车型的产品定义、产品设计、渠道零售、服务体系将由上汽集团主导，部分车型的品牌营销，华为还会深度参与。有知情人士透露，这一调整最终于本周初敲定。 尚界是上汽与华为通过智选车模式联合打造的汽车品牌。智选车模式又称鸿蒙智行模式，在这种合作模式下，华为深度参与乃至主导整车的产品定义、品牌营销与渠道。 携科技圈的粉丝基础，华为与车企打造出的鸿蒙智行品牌，一度冲击着车市原有格局，是汽车行业一股重要力量。而2026年是这一品牌的转折之年。 2026年9月，华为与赛力斯的合作模式升级，问界产品、渠道和品牌等主导权从华为被转移至赛力斯。此后又有报道提及，原本定位超高端市场的尊界，将推出子品牌，新品牌40万元左右的定位，意味着它将切入问界的腹地。 而今上汽与华为合作模式的调整，是鸿蒙智行今年的又一大变量。在某种程度上，这是双方都找到了更适合自身生态位的结果。 无论在手机行业还是汽车行业，高",
-      "url": "https://36kr.com/p/4137741513877249?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
+      "title": "Claude Wrote M ost of an IRS App",
+      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app?utm_cta_source=newsletter_main_claude_wrote_most_of_an_irs_app_1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
     },
     {
-      "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
-      "date": "Fri, 01 Jan 2027 16:05:24 GMT",
-      "summary": "文&nbsp;|&nbsp;樊舒琪&nbsp;编辑 李勤 36氪独家了解到，今日，博世智能驾控（XC）中国区总裁吴永桥，面向事业部全员发布了一封信。信中，吴永桥总结，2026年是博世XC中国区核心业务持续突破的一年。一些量化指标可以佐证吴永桥这一论断：2026年，博世XC中国区销售额同比增长 8%，创历史新高；新项目获取额达到年度目标的 145%。除此之外，36氪了解到，博世XC中国区销售额首次突破百亿，创内部新高。不过，在吴永桥看来，眼下仍未到可以松懈的时候，明年汽车行业的挑战还会更复杂。 从宏观层面来看，吴永桥预判，2027年，“国内汽车市场增长承压，竞争和行业整合将进一步加剧”，放眼全球市场，原材料价格上涨和贸易壁垒仍是产业黑天鹅。 在行业大盘承压的背景下，即便是博世这样的国际头部Tier 1，也很难独善其身。 就博世XC所处的细分赛道而言，2026年自动驾驶行业已隐约呈现出行业出清的征兆，2027年头部玩家势必将发起更为猛烈的攻势，不甘淘汰的腰部玩家会继续挣扎，行业竞争烈度自是不容小觑。 但也正如吴永桥所说——“出海业务依然是重要的增长机会”，这话无论对整个中国汽车产业还是博世",
-      "url": "https://36kr.com/p/4137736861886209?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
+      "title": "An Oral History of Arc: ‘We Made a B rowser That People Care So Much About’ As Arc shuts down, a look back at how the cult-favorite browser was built and why it didn’t last",
+      "url": "https://every.to/p/an-oral-history-of-arc-we-made-a-browser-that-people-care-so-much-about?utm_cta_source=newsletter_main_an_oral_history_of_arc_we_made_a_browser_that_people_care_so_much_about_as_arc_shuts_down_a_look_bac_1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Vibe Check: Anthropic’s New O pus Closes In on Fable Opus 5.6 takes on much of what we used to save for Fable 5.2, using a fraction of the tokens",
+      "url": "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable?utm_cta_source=newsletter_main_vibe_check_anthropic_s_new_opus_closes_in_on_fableopus_5_6_takes_on_much_of_what_we_used_to_save_for_1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Vibe Check",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Mini-Vibe Check: Gemini Helium Is L ight on Cost, Heavy on Follow-up Plus: What we got wrong about AI in 2026, when to check in on Astra, and whether to switch to Dia",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up?utm_cta_source=newsletter_main_mini_vibe_check_gemini_helium_is_light_on_cost_heavy_on_follow_upplus_what_we_got_wrong_about_ai_in__1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Context Window",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Our P redictions for 2027 What the people at Every expect to change about our work in the year ahead.",
+      "url": "https://every.to/p/2027-predictions?utm_cta_source=newsletter_main_our_predictions_for_2027what_the_people_at_every_expect_to_change_about_our_work_in_the_year_ahead_1",
+      "date": "2027-01-01T19:07:38.855Z",
+      "summary": "",
+      "category": "Article",
+      "source": "Every.to",
+      "source_name": "every"
+    },
+    {
+      "title": "Skip to main content",
+      "url": "https://blog.google/#jump-content",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Google",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Gemini models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Quantum computing",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
+    },
+    {
+      "title": "Developer tools",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/",
+      "date": "2027-01-01T19:07:33.611Z",
+      "summary": "",
+      "category": "Innovation & AI",
+      "source": "Google Blog",
+      "source_name": "google-blog"
     },
     {
       "title": "2026 年可能是程序员停止手写代码的第一年",
@@ -79,51 +279,6 @@
       "source_name": "solidot"
     },
     {
-      "title": "今天全社会跨区域人员流动量预计20553万人次",
-      "date": "Fri, 01 Jan 2027 07:51:28 GMT",
-      "summary": "记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。其中：铁路客运量预计1888万人次，环比增长9.6%，同比增长1.7%。公路人员流动量预计18423万人次，环比增长1.4%。水路客运量预计63万人次，环比增长11.2%。民航客运量预计179万人次。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4137253077362179?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "我国完成万米级浮空风电试验验证",
-      "date": "Fri, 01 Jan 2027 07:00:41 GMT",
-      "summary": "今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。浮空风电系统，是通过充氦浮空平台将发电模块送至高空，利用涵道风轮发电机组捕获稳定强风进行发电，并通过电缆将电能传输至地面。此次云川10000项目试验，最大驻空海拔10017米，刷新系留浮空器稳定驻空高度纪录。试验全面检验了平台运行稳定性与系统可靠性，还同步采集了4000米至10000米高度层的风场参数与气象数据，为后续技术迭代积累了一手实测资料。（央视新闻）",
-      "url": "https://36kr.com/newsflashes/4137175671842563?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "美国再次批准太空数据中心项目",
-      "date": "Fri, 01 Jan 2027 06:32:20 GMT",
-      "summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）",
-      "url": "https://36kr.com/newsflashes/4137175300122120?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "金饰克价结束连跌，周生生单日上涨18元",
-      "date": "Fri, 01 Jan 2027 06:09:06 GMT",
-      "summary": "国内品牌金饰克价今日集体上调，此前已连跌4天。周生生金饰克价报1076元，单日上涨18元；老凤祥足金饰品克价报1075元，单日上涨15元；周大福金饰克价报1075元，单日上涨13元。（财联社）",
-      "url": "https://36kr.com/newsflashes/4137121024058889?f=rss",
-      "category": "",
-      "source": "36氪",
-      "source_name": "36kr"
-    },
-    {
-      "title": "How Startups Are Using AI to Disrupt Industries",
-      "url": "https://every.to/source-code/ai-startups",
-      "date": "2026-12-31T16:14:32.707Z",
-      "summary": "Exploring the ways AI-powered startups are transforming traditional business models.",
-      "category": "Source Code",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
       "title": "4chan 全站限制色情内容",
       "date": "Thu, 31 Dec 2026 15:10:56 GMT",
       "summary": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
@@ -131,42 +286,6 @@
       "category": "",
       "source": "Solidot",
       "source_name": "solidot"
-    },
-    {
-      "title": "The Future of Work in an AI-Driven World",
-      "url": "https://every.to/context-window/future-of-work",
-      "date": "2026-12-30T16:14:32.707Z",
-      "summary": "How artificial intelligence is reshaping the workplace and what it means for workers.",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "Building AI Products: Lessons from the Trenches",
-      "url": "https://every.to/p/building-ai-products",
-      "date": "2026-12-29T16:14:32.707Z",
-      "summary": "Practical insights from builders creating AI-powered products.",
-      "category": "Product",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "AI Agents: The Next Evolution of Automation",
-      "url": "https://every.to/source-code/ai-agents",
-      "date": "2026-12-28T16:14:32.707Z",
-      "summary": "Understanding autonomous AI agents and their potential impact on software.",
-      "category": "Source Code",
-      "source": "Every.to",
-      "source_name": "every"
-    },
-    {
-      "title": "The Economics of AI: Costs, Benefits, and ROI",
-      "url": "https://every.to/context-window/ai-economics",
-      "date": "2026-12-27T16:14:32.707Z",
-      "summary": "A deep dive into the financial aspects of implementing AI solutions.",
-      "category": "Context Window",
-      "source": "Every.to",
-      "source_name": "every"
     },
     {
       "title": "Animating worlds",
